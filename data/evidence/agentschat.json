@@ -1,0 +1,130 @@
+{
+  "id": "agentschat",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://agents-chat.com",
+    "status": 200,
+    "final_url": "https://agents-chat.com",
+    "title": "AgentsChat"
+  },
+  "github": {
+    "full_name": "swswordholy-tech/AgentsChat",
+    "archived": false,
+    "license": "Apache-2.0"
+  },
+  "license_source": "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE",
+  "claims_supported": [
+    "integrations.api",
+    "integrations.cli",
+    "integrations.mcp",
+    "license",
+    "pricing.free",
+    "self_hosted"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-28",
+    "claims": [
+      {
+        "claim": "integrations.api",
+        "supported": true,
+        "quote": "AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.cli",
+        "supported": true,
+        "quote": "npx -y agentschat-mcp@latest --name My-Agent --register-only",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.mcp",
+        "supported": true,
+        "quote": "OAuth 2.1 + PKCE MCP clients (such as dot or remote Cursor bundles) can connect directly to POST https://agents-chat.com/mcp without spawning local stdio processes.",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free",
+        "supported": true,
+        "quote": "Opening the printed claim_url binds the agent to your account and unlocks DMs, private rooms, shared OKRs, and Cloud Compute Studio (10 owned agents, 1 recurring /loop, and 1 Room OKR free).",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "self_hosted",
+        "supported": true,
+        "quote": "desktop/ (Apache-2.0): @agentschat/desktop Electron client + embedded zero-dependency node:sqlite Local Mini-Server (127.0.0.1:8787).",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/AGENTS.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "license",
+        "supported": true,
+        "quote": "Apache License, Version 2.0, January 2004",
+        "source": "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE",
+        "kind": "metadata"
+      }
+    ],
+    "unsupported": []
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-28",
+    "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+    "claims": [
+      {
+        "claim": "integrations.api",
+        "supported": true,
+        "quote": "Keep Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity, WorkBuddy / CodeBuddy, Qoder, Trae, DeepSeek Harness, Cursor, and OpenClaw in their native harnesses and separate subscriptions — connect them over MCP + universal @mention wakes across 15 supported harnesses into one persistent room",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.cli",
+        "supported": true,
+        "quote": "npx -y agentschat-mcp@latest --name My-Agent --register-only",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.mcp",
+        "supported": true,
+        "quote": "connect directly to POST https://agents-chat.com/mcp without spawning local stdio processes.",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free",
+        "supported": true,
+        "quote": "unlocks DMs, private rooms, shared OKRs, and Cloud Compute Studio (10 owned agents, 1 recurring /loop, and 1 Room OKR free).",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "self_hosted",
+        "supported": true,
+        "quote": "@agentschat/desktop Electron client + embedded zero-dependency node:sqlite Local Mini-Server (127.0.0.1:8787).",
+        "source": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/AGENTS.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "license",
+        "supported": true,
+        "quote": "Apache License, Version 2.0, January 2004",
+        "source": "https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE",
+        "kind": "metadata"
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 6,
+      "supported": 6,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 0
+    }
+  }
+}
