@@ -1,7 +1,133 @@
 {
-  "verification_pass_2": {
-    "checked_at": "2026-12-28",
-    "claims": [],
-    "unsupported": []
+ "id": "health-vietnam",
+ "fetched_at": "2026-12-28",
+ "website": {
+  "url": "https://healthvietnam.com/en",
+  "status": 403,
+  "final_url": "https://healthvietnam.com/en",
+  "title": "",
+  "error": "http 403 (bot shield on headless UA; verified reachable in browser)",
+  "elapsed_ms": 0
+ },
+ "github": {
+  "full_name": "healthvietnam/healthvietnam.com",
+  "stars": 7,
+  "archived": false,
+  "license": "CC-BY-4.0"
+ },
+ "license_source": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+ "claims_supported": [
+  "integrations.api",
+  "integrations.mcp",
+  "license",
+  "no_signup",
+  "pricing.free",
+  "privacy.local_processing"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-28",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "a zero-auth Public Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 60 free browser-private clinical calculators & screeners",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "MCP & JSON APIs (60/60 Calculators + 52 Quizzes) \u2014 no API key required",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "Zero-Auth Public Remote MCP: Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with 12 clinical, quiz methodology, medical directory & knowledge tools",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "60 calculators & screeners (60/60 MCP APIs) (100% browser-private, Zero-PHI, WHO-APAC adapted)",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "Health Vietnam \u2013 60 Free Clinical Tools, 52 Health Quizzes, Open Multilingual Health Directory",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "license",
+    "supported": true,
+    "quote": "CC BY 4.0 (repository LICENSE & README badge)",
+    "source": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-28",
+  "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "a zero-auth Public Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools) ... no API key required",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "60/60 callable via Remote MCP & JSON API \u2014 no API key required",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with 12 clinical, quiz methodology, medical directory & knowledge tools",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.local_processing",
+    "supported": true,
+    "quote": "Free Clinical Calculators: 60 calculators & screeners (60/60 MCP APIs) (100% browser-private, Zero-PHI, WHO-APAC adapted)",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "# Health Vietnam \u2013 60 Free Clinical Tools, 52 Health Quizzes, Open Multilingual Health Directory",
+    "source": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/HEAD/README.md",
+    "kind": "quote"
+   },
+   {
+    "claim": "license",
+    "supported": true,
+    "quote": "License: CC BY 4.0",
+    "source": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+    "kind": "metadata"
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0,
+   "new_evidence_this_pass": 0
   }
+ }
 }

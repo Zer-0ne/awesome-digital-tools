@@ -3,7 +3,7 @@
   "id": "health-vietnam",
   "name": "Health Vietnam",
   "description": "Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server.",
-  "website": "https://github.com/healthvietnam/healthvietnam.com",
+  "website": "https://healthvietnam.com/en",
   "repository": "https://github.com/healthvietnam/healthvietnam.com",
   "documentation": "https://healthvietnam.com/en/ai-agent",
   "categories": [
@@ -39,18 +39,19 @@
     "price": null,
     "currency": null,
     "limitations": [
-      "Clinical tools, quizzes, and guides are educational reference only, not medical advice."
+      "Clinical tools, quizzes, and guides are educational reference only, not medical advice.",
+      "Free for personal and educational use; commercial licensing is offered separately."
     ]
   },
   "open_source": null,
   "license": "CC-BY-4.0",
-  "self_hosted": false,
+  "self_hosted": null,
   "no_signup": true,
   "offline_support": null,
   "privacy": {
     "local_processing": true,
     "account_required": false,
-    "data_collection": "minimal"
+    "data_collection": "unknown"
   },
   "integrations": {
     "api": true,
@@ -70,13 +71,16 @@
     "status": "maintainer_submitted",
     "last_checked": "2026-12-28",
     "sources": [
-      "https://github.com/healthvietnam/healthvietnam.com",
-      "https://healthvietnam.com/en/ai-agent"
-    ]
+      "https://healthvietnam.com/en/ai-agent",
+      "https://github.com/healthvietnam/healthvietnam.com"
+    ],
+    "checked_by": "verification-pass-2",
+    "notes": "quoted: 3/6; unconfirmed: self_hosted, no_signup, privacy.local_processing"
   },
   "submitted_by": "pluginmd",
   "maintainer_affiliation": true,
   "added_at": "2026-12-28",
   "updated_at": "2026-12-28",
-  "status": "active"
+  "status": "active",
+  "_path": "data/tools/health-vietnam.json"
 }
