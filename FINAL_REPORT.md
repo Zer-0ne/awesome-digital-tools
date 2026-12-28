@@ -1,9 +1,53 @@
-# Final report — Awesome Digital Tools (post-remediation)
+# Final report — Awesome Digital Tools (PUBLIC LAUNCHED)
 
-**Report date:** 2026-12-28 · **State:** private repository, Pages disabled, nothing published.
-Tested source revision: baseline `a724006` plus the remediation commits on `main` (run
-`git log --oneline a724006..HEAD`); the final pushed SHA is reported in the accompanying message so
-this file does not have to name its own commit.
+**Report date:** 2026-12-28 · **State:** repository **PUBLIC**, GitHub Pages **deployed**, MCP package
+not published, no registries submitted, no promotional messages sent.
+
+| | |
+|---|---|
+| Repository | https://github.com/Zer-0ne/awesome-digital-tools (**public**) |
+| Website | https://zer-0ne.github.io/awesome-digital-tools/ (**live**, HTTP 200) |
+| Pages source | `gh-pages` branch (root), `https_enforced: true`, build_type legacy |
+| Default branch | `main` (protected) |
+| Local preview | `python3 -m http.server 8000 --directory website` |
+| Licence | code MIT · data CC0-1.0 · cost **$0/month** |
+
+## Public launch results (2026-12-28)
+
+| Check | Result | Evidence |
+|---|---|---|
+| Pre-publication safety | PASS | tree clean at `bd5aec9`; 0 secrets in working tree; history: 0 `ghp_`/`sk-`/PAT hits, 2 `AKIA` hits = a public third-party **access key ID** in an expired presigned S3 link (no secret key; redacted at HEAD); security + remediation suites 41 tests OK |
+| Licences | PASS | `LICENSE` MIT, `DATA_LICENSE` CC0-1.0 |
+| Deploy/publish controls | PASS | no package published, no registry submission, no promotion; `pages.yml` stays manual-only |
+| Workflow scope | **BLOCKED** | token is `repo` scope only; push of `.github/workflows/validate.yml` rejected again → 0 workflows installed, 0 Actions runs, no run URLs |
+| Repository public | PASS | API `private:false`, `visibility:public` |
+| Branch protection `main` | PASS (partial scope) | API: required PR reviews = 1 (code owner review required), conversation resolution, linear history, force-push and deletion disallowed. **Required status checks not set** — no workflow runs exist yet (B-12); `enforce_admins:false` because the repository has a single admin |
+| Pages deployment | PASS | `gh-pages` branch at `website/` content; `/pages` status `built`; home, `/tools/`, `/tools/bruno.html`, `/catalog.json`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/assets/style.css`, `/search-index.json`, `/assets/og.png` all 200; unknown URL returns 404 |
+| Live rendering | PASS | Playwright on the live URL: title + H1 correct, search `?q=pdf` → 10 tools, pagination → `page-2.html` with 72 rows, tool page facts 15, dark theme (`rgb(15, 20, 19)`), mobile 390 px no overflow, mobile menu opens/closes, mobile search 10 tools, **0 third-party requests, 0 console errors** |
+| Canonical / OG origin | PASS | canonical + `og:url` = `https://zer-0ne.github.io/awesome-digital-tools/...`; sitemap/robots use the deployed origin and subpath |
+| Search engines | PREPARED, not verified | sitemap live and valid, robots allows 6 named AI crawlers + `*`; Search Console/Bing verification not possible (no account access) — instructions in `LAUNCH_CHECKLIST.md` |
+| Tests / coverage | PASS | 128 tests, 81% coverage (unchanged from pre-launch; no code logic changed except the deploy helper) |
+| WebKit | **NOT TESTED** | Playwright WebKit still cannot launch (missing host libs, needs root) |
+
+### Automation consequence of the workflow blocker
+
+Because `.github/workflows/**` cannot be written with the current token, GitHub Pages is served
+from the `gh-pages` branch (branch source, `https_enforced: true`). Publishing an update is either
+the `pages.yml` workflow (once a token with `workflow` scope installs it — then switch Pages to
+"GitHub Actions") or `python3 scripts/deploy_pages.py`, which builds from a clean `main` and pushes
+`website/` to `gh-pages`. Owner-side unblock:
+
+```bash
+gh auth refresh -s workflow          # or create a fine-grained PAT with "Workflows: write"
+mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/
+git add .github/workflows && git commit -m "ci: install workflows" && git push
+```
+
+---
+
+# Pre-launch remediation record (baseline `a724006` → launch)
+
+
 
 | | |
 |---|---|

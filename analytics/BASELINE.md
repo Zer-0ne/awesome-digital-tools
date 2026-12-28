@@ -21,7 +21,7 @@ This file separates three things that are easy to confuse:
 | Site pages built | 294 (+404) | `scripts/build_site.py` |
 | Unconfirmed claims listed | 138 across 91 listings | `verification_pass_3.unconfirmed` |
 | Tests | 128, all passing (1 skipped outside .venv) | `python3 -m unittest discover -s tests` |
-| Research repos measured | 23, plus 20 low-star active, plus 10 search queries | `research/raw/` |
+| Research repos measured | 23, plus 20 low-star active, plus 10 search queries | `research/*.md` (raw captures were local-only, not published) |
 
 ## 1b. First real GitHub measurement (2026-12-28)
 

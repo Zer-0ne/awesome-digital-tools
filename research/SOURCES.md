@@ -1,6 +1,6 @@
 # Sources
 
-All pages below were accessed on **2026-12-28** unless noted. Raw API responses are cached under `research/raw/` so any number in the research docs can be re-derived offline.
+All pages below were accessed on **2026-12-28** unless noted. Raw API responses and captured READMEs were stored locally under `research/raw/` during the build; they are **not published** in the public repository (removed at launch cleanup, path is git-ignored). Raw API responses are cached under `research/raw/` so any number in the research docs can be re-derived offline.
 
 ## GitHub REST API (primary quantitative source)
 

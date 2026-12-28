@@ -1,5 +1,9 @@
 # Launch checklist
 
+**STATUS 2026-12-28:** repository is PUBLIC, website is LIVE at
+https://zer-0ne.github.io/awesome-digital-tools/ (Pages source: `gh-pages` branch, enforced HTTPS).
+MCP publication, registry submissions and promotion are still **not authorized** and have not happened.
+
 **Nothing in the public sections may be done without explicit owner approval.** State: repository
 private, Pages disabled, no packages published, no promotional posts.
 
@@ -57,3 +61,21 @@ private, Pages disabled, no packages published, no promotional posts.
 
 No purchased stars/followers, sockpuppets, automated voting, mass unsolicited messages, forced
 backlinks, fabricated reviews or statistics.
+
+
+## E. Executed at launch (2026-12-28)
+
+- [x] Pre-publication safety: clean tree, no secrets in tree, history reviewed (third-party key ID only), licences verified, 41 security/remediation tests pass
+- [x] Repository made public; description and 20 topics in place
+- [x] Branch protection on `main`: pull requests required (1 review, code owner review), conversation resolution, linear history, no force-push, no deletion; `enforce_admins:false` (single admin)
+- [x] Site published from `gh-pages` branch, HTTPS enforced, build status `built`
+- [x] Live verification: home/tools/tool/catalog/sitemap/robots/llms/css/og all 200; search, pagination, dark mode, mobile menu & toggle, 0 console errors, 0 third-party requests; unknown URL → 404
+- [x] Canonical/OG/sitemap URLs use the deployed origin and subpath
+
+## F. Still open after launch
+
+- [ ] **B-12** install workflows with a `workflow`-scoped token (see `BLOCKERS.md`); then switch Pages to "GitHub Actions" and add required checks `catalogue` + `submission check` (B-17)
+- [ ] **B-2** add the site to Google Search Console and Bing Webmaster Tools, verify, submit `sitemap.xml` (and optionally `INDEXNOW_KEY=… python3 scripts/indexnow.py --send`)
+- [ ] **B-15** enable "require pinned actions" in repo settings
+- [ ] MCP package/registry (B-3/B-4) — only with explicit approval
+- [ ] Until B-12 is resolved, deploy updates with `python3 scripts/deploy_pages.py` (builds from clean `main`, pushes `website/` to `gh-pages`); after that, `pages.yml` handles it on merge

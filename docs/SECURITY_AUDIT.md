@@ -9,7 +9,7 @@ Not in scope: the 204 listed third-party products, external hosting, GitHub itse
 |---|---|---|
 | Dependencies | `requirements-dev.txt` (jsonschema) — `pip-audit` reports **no known vulnerabilities** | PASS |
 | Secrets in tree | `tests/test_security.py` scans every text file for `ghp_`, `github_pat_`, `sk-`, `AKIA…`, private-key blocks; **0 hits** | PASS |
-| Secrets in git history | `git log -p` scan found **one informational hit**: a public AWS key *ID* inside an expired S3 link in a captured third-party README (`research/raw/`). It was redacted in the working tree; the earlier commit still contains it. Not a credential of this project, and it was already public before capture | NOTE |
+| Secrets in git history | `git log -p` scan found **one informational hit**: a public AWS key *ID* inside an expired S3 link in a captured third-party README (local `research/raw/`, no longer published). It is an access-key ID only (no secret key), already public before capture; the file was removed from the tree at launch cleanup, the earlier commit still contains it | NOTE |
 | Workflow permissions | Every workflow declares `permissions:`; only `submission.yml` (issues) writes contents/PRs, `pages.yml` writes `pages: write`, `id-token: write` | PASS |
 | Pinned actions | All `uses:` pinned to 40-char commit SHAs (test-enforced) | PASS |
 | Unsafe triggers | No `pull_request_target` anywhere (test-enforced); contributor data is never checked out as code | PASS |
@@ -49,7 +49,7 @@ Not in scope: the 204 listed third-party products, external hosting, GitHub itse
 2. **Workflow probe**: a throwaway branch confirmed GitHub still rejects `.github/workflows/**`
    pushes without `workflow` scope (`refusing to allow a Personal Access Token to create or update
    workflow`). Nothing was merged; the branch was deleted.
-3. **Third-party AWS key ID** in `research/raw/` redacted, with a note in `research/SOURCES.md`.
+3. **Third-party AWS key ID** in the local `research/raw/` capture was redacted during the build; that capture directory is not published in the public repository.
 4. **`secrets` usage**: workflows use only `github.token` and the default context; no PATs, no
    repository secrets are required to run them.
 5. **SSRF tests** expanded to 15 blocked URLs including metadata endpoints and IPv6 loopback.

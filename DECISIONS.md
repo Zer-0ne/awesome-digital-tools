@@ -144,3 +144,18 @@ fails CI.
   per-tool pages; documented as a Pages ceiling with scaling options rather than a fake pass.
 - **Coverage config measures subprocesses** (`.coveragerc` without relative `source`, plus
   `COVERAGE_PROCESS_START`); 81% versus 19% measured before.
+
+
+## 2026-12-28 — public launch
+
+- **Made the repository public and enabled GitHub Pages from a `gh-pages` branch** instead of the
+  `pages.yml` workflow, because the token cannot write `.github/workflows/**` (no `workflow` scope).
+  The branch contains exactly `website/` at its root; `https_enforced` is on; `.nojekyll` is present.
+  `scripts/deploy_pages.py` is the interim deploy path; the workflow remains the target once the
+  scope is available.
+- **Branch protection was enabled immediately after going public**: PR required with 1 approving
+  review from a code owner, conversation resolution, linear history, force-push and deletion blocked.
+  Required status checks are intentionally not set yet — no check runs exist without workflows, and
+  requiring absent checks would block every merge. `enforce_admins` is false because the repository
+  has a single admin (otherwise no PR could ever merge).
+- **No package, registry or promotion action** was taken; those stay unauthorized.

@@ -157,3 +157,18 @@ without re-doing work: each entry says what was done, what was verified, and wha
   VERIFICATION, METHODOLOGY, ACCESSIBILITY, PERFORMANCE, SECURITY_AUDIT, this ledger.
 - **Next**: owner approval gate. Owner actions: `workflow` scope (B-12), visibility (B-1), then
   branch protection (B-13), 50k hosting decision (B-16).
+
+
+## Entry 022 — 2026-12-28 — public launch
+
+- Safety: clean tree at `bd5aec9`; tree secret scan 0; history scan 0 tokens (2 `AKIA` = public
+  third-party access key ID, no secret key); licences verified; 41 security/remediation tests pass.
+- Workflow scope probe rejected again → 6 workflows remain staged; 0 installed; 0 runs.
+- Repository set public via API; branch protection created immediately (PR + 1 code-owner review,
+  linear history, no force-push/deletion, conversation resolution; no required checks yet; admins not
+  enforced).
+- Pages: `website/` split to `gh-pages` (subtree split, commit 8298dbf), Pages source gh-pages `/`,
+  status `built`, HTTPS enforced. Live URL https://zer-0ne.github.io/awesome-digital-tools/ verified
+  with curl (200s) and Playwright (search, pagination, dark, mobile, 0 errors, 0 third-party).
+- Added `scripts/deploy_pages.py` (build from clean main → push gh-pages) as interim deployment.
+- Updated FINAL_REPORT, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS, this ledger.

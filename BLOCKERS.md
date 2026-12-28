@@ -1,32 +1,25 @@
 # Blockers and open issues
 
-Items that cannot be finished without the owner, an external account, or a paid GitHub plan.
-Updated 2026-12-28 after remediation.
+Updated 2026-12-28 after the public launch. Repository is **public**, Pages is **live**. MCP package
+publication, registry submissions and promotion remain unauthorized.
 
-| # | Item | Why it is blocked | What unblocks it | Owner action? |
+| # | Item | State | Why / what unblocks | Owner action? |
 |---|---|---|---|---|
-| B-1 | Public launch, repo visibility, Pages | Requires explicit owner approval | Approval → flip visibility, install workflows, run deploy | **yes** |
-| B-2 | Indexing in Google / Bing | Needs a verified Search Console / Webmaster account and a live URL | Verify domain, submit `sitemap.xml` (or `scripts/indexnow.py --send`) | **yes** |
-| B-3 | Official MCP Registry listing | Registry (preview) needs a public package (PyPI) or public remote endpoint | Make repo public, publish `awesome-digital-tools-mcp` to PyPI, fill `packages[]`, `mcp-publisher publish` | **yes** (PyPI account) |
-| B-4 | Glama / Smithery / PulseMCP | They index public repositories | B-1 first | **yes** |
-| B-5 | AI citation baseline | Cannot cite a private repo; 120 prompts recorded as `null` with reasons | After B-1, sample manually | no |
-| B-6 | `screaming-frog` held back | Vendor site returns 403 to automated clients | Manual review | no |
-| B-7 | 33 listings have `license: null` | No source states a licence | Contributor updates | no |
-| B-8 | 91 listings `maintainer_submitted` (138 unconfirmed claims) | Official text does not mention the claim (mostly `privacy.local_processing` 58, `no_signup` 30, `offline_support` 15) | Vendor clarification or manual review | no |
-| B-9 | `pricing.price` null for all 204 | Prices change monthly; not read one by one | Out of scope for v1 | no |
-| B-10 | GitHub public search position | Private repo invisible publicly | B-1 | no |
-| B-11 | Billing / sponsored listings | By design | Out of scope | **yes** if wanted |
-| B-12 | Workflows staged in `ci/workflows/`, not installed | Token has `repo` scope only. Re-confirmed 2026-12-28: pushing a branch containing `.github/workflows/validate.yml` → `refusing to allow a Personal Access Token to create or update workflow … without workflow scope` | Grant `workflow` scope, then copy `ci/workflows/*.yml` → `.github/workflows/`, commit, push, watch the first runs | **yes** (token scope) |
-| B-13 | Branch protection on `main` | GitHub 403: "Upgrade to GitHub Pro or make this repository public" | Enable after B-1 (public free repos support protection) or a paid plan | **yes** (B-1) |
-| B-14 | WebKit/Safari testing | Playwright WebKit refuses to launch: "Host system is missing dependencies to run browsers"; installing them needs root (`playwright install-deps`) | Run the cross-browser script on macOS or a runner where deps are installed | no (needs root) |
-| B-15 | Repo setting `sha_pinning_required: false`, `allowed_actions: all` | Needs repo admin UI/plan; enforcement is currently by convention + tests | Enable in Settings → Actions after launch | **yes** |
-| B-16 | 50k website is 907.6 MB vs 500 MB target | Reaching it would mean dropping per-tool pages or structured data; GitHub Pages 1 GB cap → practical ceiling ~50k | Decide hosting (Cloudflare Pages) or accept the ceiling; see `docs/PERFORMANCE.md` | **yes** (strategy) |
+| B-1 | Public launch, repo visibility, Pages | **RESOLVED** | repo public, Pages live at https://zer-0ne.github.io/awesome-digital-tools/ | — |
+| B-12 | Six workflows cannot be installed (`workflow` scope) | **BLOCKED — launch follow-up** | Token is `repo` scope only; push of `.github/workflows/validate.yml` rejected. Consequence: 0 Actions runs; `pages.yml` not usable; required status checks cannot be enabled; site is published from `gh-pages` branch (manual `scripts/deploy_pages.py`) | Run `gh auth refresh -s workflow` (or a fine-grained PAT with Workflows: write), then `mkdir -p .github/workflows && cp ci/workflows/*.yml .github/workflows/ && git add .github/workflows && git commit -m "ci: install workflows" && git push`, switch Pages source to "GitHub Actions", and add required checks `catalogue` + `submission check` to branch protection |
+| B-17 | Required status checks on `main` | **BLOCKED by B-12** | No check runs exist until workflows are installed | after B-12 |
+| B-2 | Search Console / Bing verification & sitemap submission | **open (owner)** | Needs a verified Search Console / Webmaster account; site is now live at the canonical URL | Add property, verify (meta env vars `ADT_GOOGLE_SITE_VERIFICATION` / `ADT_BING_SITE_VERIFICATION` then rebuild+redeploy), submit `sitemap.xml`; optional `INDEXNOW_KEY=… python3 scripts/indexnow.py --send` |
+| B-3 | Official MCP Registry listing | **unauthorized** + needs public PyPI package | Owner has not authorized package publication | After approval: publish `awesome-digital-tools-mcp` to PyPI, fill `packages[]`, `mcp-publisher publish` |
+| B-4 | Glama / Smithery / PulseMCP | **unauthorized** | They index public repos; repo is now public, submission still not approved | Owner decision |
+| B-14 | WebKit/Safari testing | open | Playwright WebKit: "Host system is missing dependencies to run browsers"; installing needs root | run on macOS or after `playwright install-deps` |
+| B-15 | `sha_pinning_required:false`, `allowed_actions: all` | open | Repo setting; not changed by API token policy here | Settings → Actions → enable "Require actions to be pinned to a full-length commit SHA" |
+| B-16 | 50k website 907.6 MB vs 500 MB target | accepted for v1 | GitHub Pages ~1 GB cap; documented in `docs/PERFORMANCE.md` | decide hosting if >25k listings |
+| B-5 | AI citation baseline | pending | 120 prompts recorded `null` with reasons; needs manual sampling now that the site is public | maintainer sampling |
+| B-6/B-7/B-8 | 1 candidate held, 33 no licence, 91 `maintainer_submitted` (138 unconfirmed claims) | data state | disclosed; contributor updates welcome | no |
+| B-9 | `pricing.price` null | by design | prices change monthly | no |
 
-## Not blockers, but known limits
+### Launch follow-up order
 
-- Workflows have never executed on GitHub (B-12). The scripts they call are covered by 128 tests
-  including an isolated end-to-end lifecycle test.
-- No screen-reader audit; axe-core + keyboard checks only.
-- Meta CSP needs `'unsafe-inline'` for JSON-LD blocks; GitHub Pages cannot set headers.
-- One public third-party AWS key *ID* remains in git history (redacted at HEAD); not a credential of
-  this project.
+1. B-12 (`workflow` scope) → install workflows → switch Pages to Actions → add required checks (B-17).
+2. B-2 Search Console + Bing verification and sitemap submission.
+3. B-3/B-4 only after explicit approval.

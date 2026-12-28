@@ -12,7 +12,7 @@ the remediation). This is not a screen-reader audit; the limits are listed at th
 
 ## Layout and interaction checks
 
-`python3 scripts/screenshot_site.py` — 15 screenshots (Chromium, light/dark, 390/1280/2560 px):
+`python3 scripts/screenshot_site.py` — 15 screenshots (written to a git-ignored `assets/screenshots/`; not published) (Chromium, light/dark, 390/1280/2560 px):
 0 console errors, one H1 per page, parseable JSON-LD, **no document-level horizontal overflow**.
 
 Independent audit script (11 widths 320 → 2560 × 13 pages = 143 combinations): **document
