@@ -79,3 +79,18 @@ backlinks, fabricated reviews or statistics.
 - [ ] **B-15** enable "require pinned actions" in repo settings
 - [ ] MCP package/registry (B-3/B-4) — only with explicit approval
 - [ ] Until B-12 is resolved, deploy updates with `python3 scripts/deploy_pages.py` (builds from clean `main`, pushes `website/` to `gh-pages`); after that, `pages.yml` handles it on merge
+
+
+## G. Automation & growth pass (2026-12-28)
+
+- [x] Branch protection revised: PR required, `enforce_admins: true`, 0 required approvals (solo maintainer), conversation resolution, linear history, no force-push/deletion; CODEOWNERS extended to `ci/` and `tests/`
+- [x] Repo settings: homepage = live site, 21 topics, `sha_pinning_required: true`
+- [x] Live discoverability verified (sitemap 294/294 200, robots, canonical/OG, JSON-LD, exports/assets hash-equal to local, 404 behaviour)
+- [x] Incremental verification re-check of all 91 `maintainer_submitted` listings (0 upgrades, counts unchanged: 113 / 91 / 138)
+- [x] `server.json` validated against schema `2025-12-11`; registry/PyPI/Glama/Smithery/PulseMCP publication steps documented (`mcp-server/registry.md`)
+- [x] Distribution register (20 channels) + 4 new submission drafts
+- [x] Contributor tasks opened: issues #2 (licences), #3 (privacy/no-signup claims), #4 (WebKit), #5 (documentation links)
+- [x] Growth measurement: `scripts/growth_report.py` + `analytics/report_2026-12-28.md`; 90-day plan `analytics/GROWTH_90_DAY.md`
+- [ ] **B-12**: install workflows with a `workflow`-scoped token → first CI runs → Pages to "GitHub Actions" → required checks (B-17)
+- [ ] **B-2**: GSC + Bing verification and sitemap submission (`docs/SEARCH_ENGINE_VERIFICATION.md`)
+- [ ] Remaining external actions — see approval list in `FINAL_REPORT.md` §"Approval request"

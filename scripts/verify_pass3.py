@@ -164,6 +164,8 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--only-unconfirmed", action="store_true",
+                    help="process only listings whose verification.status is not verified")
     args = ap.parse_args(argv)
     cached = {}
     cache_file = V2.REPO_CACHE
@@ -180,6 +182,8 @@ def main(argv: list[str] | None = None) -> int:
         entry = json.loads(path.read_text(encoding="utf-8"))
         ev_path = adt.ROOT / "data" / "evidence" / f"{entry['id']}.json"
         if not ev_path.exists():
+            continue
+        if args.only_unconfirmed and entry.get("verification", {}).get("status") == "verified":
             continue
         ev = json.loads(ev_path.read_text(encoding="utf-8"))
         jobs.append((entry, ev))

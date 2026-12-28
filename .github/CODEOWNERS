@@ -2,6 +2,8 @@
 * @Zer-0ne
 
 # Data changes can be reviewed by any maintainer; infrastructure needs the owner.
+/ci/ @Zer-0ne
+/tests/ @Zer-0ne
 /scripts/ @Zer-0ne
 /.github/ @Zer-0ne
 /schema/ @Zer-0ne

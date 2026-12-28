@@ -13,3 +13,19 @@ Rules that shaped these drafts (checked 2026-12-28, see `research/GROWTH_OPPORTU
   self-hosters can be posted on Wednesdays with the right flair; disclose affiliation; no VPS ads.
 - **Dev.to / Hashnode**: teaching posts, not link drops.
 - **No** fake stars, vote solicitation, mass messages, or automated PRs into other repositories.
+
+## Drafts in this folder
+
+| File | For |
+|---|---|
+| `devto-post.md` | Dev.to technical article (Hashnode cross-post with canonical) |
+| `awesome-list-submission.md` | Long-horizon awesome-list submission (sindresorhus/awesome, after 3 months) |
+| `hn-submission.md` | Hacker News regular submission (only with a real engineering story; no Show HN) |
+| `newsletter-pitch.md` | 3–5 personalised plain-text newsletter pitches |
+| `reddit-selfhosted-megathread.md` | r/selfhosted New Project Megathread (rules re-read on the day) |
+| `awesome-mcp-servers-pr.md` | PR line for punkpeye/awesome-mcp-servers |
+| `huggingface-dataset-card.md` | HF dataset card for the CC0 exports |
+| `indiehackers-post.md` | Indie Hackers process story |
+| `product-hunt.md` | Product Hunt launch draft (low priority) |
+
+Channel register with URLs, eligibility, cost and status: `research/DISTRIBUTION_REGISTER.md`.

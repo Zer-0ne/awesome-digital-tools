@@ -12,6 +12,26 @@ not published, no registries submitted, no promotional messages sent.
 | Local preview | `python3 -m http.server 8000 --directory website` |
 | Licence | code MIT · data CC0-1.0 · cost **$0/month** |
 
+## Automation, discovery & organic-growth pass (2026-12-28, post-launch)
+
+| Area | Status | Evidence |
+|---|---|---|
+| Workflow install / Actions | **BLOCKED** | token still `repo` scope only (probe push of `.github/workflows/validate.yml` rejected again). 0 of 6 workflows installed. Only Actions run so far is GitHub's own Pages build: <https://github.com/Zer-0ne/awesome-digital-tools/actions/runs/52285287172> (success). Owner action in `BLOCKERS.md` B-12 |
+| Pages deployment | **PASS (interim path)** | served from `gh-pages` branch (`https_enforced: true`); automatic deploys after main merges stay blocked by B-12; interim: `python3 scripts/deploy_pages.py` (builds from clean `main`, force-pushes `website/` to `gh-pages`) |
+| Branch protection | **PASS (revised)** | API: PR required; `enforce_admins: true` (no direct pushes by anyone, including owner); 0 required approvals (single maintainer; raise to 1 + code-owner review when a second maintainer exists); conversation resolution; linear history; force-push & deletion blocked. Required status checks **not set** (no check runs exist without workflows — B-17). CODEOWNERS now covers `.github/`, `ci/`, `tests/`, `scripts/`, `schema/`, `mcp-server/` |
+| Repo settings | **PASS** | homepage set to the live site; 21 topics (added `awesome-digital-tools`); `sha_pinning_required: true` now enforced at repo level |
+| Live discoverability | **PASS** | `evidence/live_discoverability.json`: sitemap 294 URLs, 294/294 HTTP 200; robots 200 + Sitemap; canonical/OG use deployed origin+subpath on all sampled pages; JSON-LD valid (1–3 blocks/page); `catalog.json|jsonl|csv`, `search-index.json`, `llms.txt`, `llms-full.txt`, `feed.xml`, `404.html`, CSS/JS/OG/badge 200 and **byte-identical to local outputs**; unknown URL → 404; no noindex tags |
+| Search Console / Bing | **BLOCKED (owner account)** | `docs/SEARCH_ENGINE_VERIFICATION.md` (URL-prefix + meta-tag method; env vars `ADT_GOOGLE_SITE_VERIFICATION` / `ADT_BING_SITE_VERIFICATION` already supported; no deprecated ping endpoint; IndexNow key-file flow documented) |
+| Catalog verification (incremental) | **PASS (honest, no upgrades)** | `verify_pass3.py --only-unconfirmed` re-checked all 91 `maintainer_submitted` listings in 78 s with fresh official fetches: **0** could be upgraded; **113 verified / 91 maintainer_submitted / 138 unconfirmed claims** unchanged. No structural inference or HTTP-200 used |
+| SEO / AEO / GEO | **PASS (targeted)** | repo homepage+topics; `server.json` now validates against schema `2025-12-11` (description cut to 73 chars, `websiteUrl` added); `mcp-name` ownership line added to `mcp-server/README.md`; machine-readable docs unchanged (site + `llms.txt` + `AGENTS.md`) |
+| MCP publication readiness | **PASS (prepared, not published)** | `mcp-server/registry.md` rewritten from current official docs: PyPI ownership rule, exact `packages[]` block, `mcp-publisher login github / validate / publish`, Glama claim, Smithery/PulseMCP/awesome-mcp-servers list. Packages/registries remain **not published** (unauthorized) |
+| Distribution | **PASS (prepared, not sent)** | `research/DISTRIBUTION_REGISTER.md` — 20 platforms with URL, submission URL, eligibility/rules, cost, fit, benefit, status, draft; 4 new drafts (HF dataset card, awesome-mcp-servers PR, Product Hunt, Indie Hackers) alongside the 5 existing. Priority order + universal anti-spam rules |
+| Contributor growth | **PASS** | 4 genuine `good first issue`/`help wanted` tasks opened: #2 licence gaps (33), #3 unconfirmed privacy+no-signup claims (88 claims / 74 listings), #4 WebKit test, #5 documentation links (204 null). Submission flow, templates, feeds, widget, changelog verified by the 128-test suite |
+| Measurement | **PASS** | new `scripts/growth_report.py` (weekly/monthly, measured-only, `null` + reason where unmeasurable, deltas vs previous). First post-launch report: `analytics/report_2026-12-28.md` — 0 stars/forks/views, 1 contributor, 1 merged PR, 0 submissions, GitHub search positions `awesome digital tools` #50/108, `in:name` #4/8, `digital tools directory` #17/102 |
+| 90-day strategy | **PASS** | `analytics/GROWTH_90_DAY.md` — week 1 automation/indexing, weeks 2–4 distribution+contributors, month 2 catalogue/content/backlinks, month 3 community/AI visibility; KPIs, cadence, gates, failure modes; no fabricated forecasts |
+| Cleanliness | **PASS** | no screenshots/raw captures/credentials/datasets committed; 128 tests pass; `validate.py` 0 errors; site untouched (no redeploy needed this pass) |
+| Cost | **$0/month** | GitHub Free + Pages + local scripts; no paid API, DB or tracking |
+
 ## Public launch results (2026-12-28)
 
 | Check | Result | Evidence |
@@ -194,3 +214,24 @@ Everything executable without a public launch is done, tested and committed. The
 3. publish the MCP package / list it in the registry after review.
 
 **No visibility change, deploy, publish or post will happen until you approve.**
+
+## Approval request — external publication & distribution (nothing sent)
+
+One combined decision is needed; each item is reversible/independent and fully drafted:
+
+1. **PyPI package** `awesome-digital-tools-mcp` → then **Official MCP Registry** publish
+   (`mcp-server/registry.md`; needs a PyPI token you hold).
+2. **MCP directories**: claim **Glama** listing, submit **Smithery** + **PulseMCP**, PR to
+   **punkpeye/awesome-mcp-servers** (draft in `docs/community/awesome-mcp-servers-pr.md`).
+3. **Hugging Face dataset** of the CC0 exports (`docs/community/huggingface-dataset-card.md`).
+4. **Technical article** on Dev.to (and Hashnode cross-post) from `docs/community/devto-post.md`.
+5. **Reddit**: r/selfhosted New Project Megathread + r/coolgithubprojects (rules re-read on the day).
+6. **Indie Hackers** story post; **Product Hunt** (low priority); **3–5 newsletter pitches**.
+7. **Search engines / IndexNow**: GSC + Bing verification (needs your account login), then submit
+   sitemap; IndexNow send after the key file is deployed.
+8. **Workflow scope (not external, just permissions)**: `gh auth refresh -s workflow` so the six
+   hardened workflows can be installed (B-12) — unlocks CI runs, required checks, automatic Pages
+   deploys.
+
+Not requested and not proposed: paid ads, purchased stars/followers, vote solicitation, automated
+PRs/spam, tracking scripts, paid databases.

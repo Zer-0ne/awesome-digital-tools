@@ -1,5 +1,7 @@
 # Growth opportunities and distribution (research + prepared drafts)
 
+> **Structured register (platform, submission URL, eligibility, cost, status, draft):** `research/DISTRIBUTION_REGISTER.md`. 90-day plan: `analytics/GROWTH_90_DAY.md`.
+
 **Research date:** 2026-12-28. Channel rules were read from the communities' own pages / recent secondary summaries; **every rule must be re-read on the day of posting** — moderators change them, and the limits often live in sidebars and wikis rather than the rules page. Nothing has been posted anywhere. Drafts live in `docs/community/` and require owner approval before use.
 
 ## 1. Channel-by-channel findings

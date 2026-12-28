@@ -159,3 +159,24 @@ fails CI.
   requiring absent checks would block every merge. `enforce_admins` is false because the repository
   has a single admin (otherwise no PR could ever merge).
 - **No package, registry or promotion action** was taken; those stay unauthorized.
+
+
+## 2026-12-28 — automation, discovery & growth pass
+
+- **Single-maintainer branch protection model:** `enforce_admins: true` (no direct pushes at all,
+  including the owner) with `required_approving_review_count: 0` and code-owner review off. With one
+  maintainer, requiring an independent approval would make every change unmergeable, and using admin
+  bypass to merge would contradict "do not bypass required reviews". When a second maintainer joins,
+  switch to 1 approval + code-owner review. Required status checks are added only after workflows can
+  run (B-12), otherwise every PR is blocked by absent checks.
+- **Repository settings via API:** homepage set to the live site, 21 topics, and
+  `sha_pinning_required: true` enabled (supported by the API and confirmed by read-back).
+- **Deployment stays on `gh-pages` branch** until the `pages.yml` workflow can be installed; the site
+  build itself is unchanged, so no redeploy was needed this pass.
+- **Verification re-check without upgrades:** re-running `verify_pass3.py --only-unconfirmed` on all
+  91 listings produced 0 upgrades; the honest 113 / 91 split and 138 unconfirmed claims stay.
+- **Growth measurement is measured-only:** `growth_report.py` writes `null` + reason for GSC/Bing,
+  backlinks, AI visibility and acceptance rate until real data exists; targets live separately in the
+  90-day plan and are labelled targets.
+- **External publication stays gated:** MCP package/registry, Glama/Smithery/PulseMCP, HF dataset,
+  community posts and newsletters are fully drafted but not sent (see approval request).

@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-28",
+ "period": "weekly",
+ "github": {
+  "stars": 0,
+  "forks": 0,
+  "watchers_subscribers": 0,
+  "open_issues_and_prs": 0,
+  "pushed_at": "2026-12-28T11:31:38Z",
+  "created_at": "2026-12-28T07:32:21Z",
+  "homepage": "https://zer-0ne.github.io/awesome-digital-tools/",
+  "topics": [
+   "agent-tools",
+   "ai-agents",
+   "ai-tools",
+   "automation",
+   "awesome",
+   "awesome-list",
+   "developer-productivity",
+   "developer-tools",
+   "digital-tools",
+   "free-tools",
+   "mcp",
+   "mcp-servers",
+   "open-data",
+   "open-source",
+   "public-apis",
+   "saas",
+   "self-hosted",
+   "software-directory",
+   "tool-directory",
+   "web-tools"
+  ],
+  "contributors": 1,
+  "latest_release": null,
+  "merged_prs": 1,
+  "submissions_total": 0,
+  "submissions_open": 0,
+  "submissions_closed": 0,
+  "median_first_response_hours": null,
+  "views_14d": 0,
+  "views_14d_uniques": 0,
+  "clones_14d": 0,
+  "referring_sites": [],
+  "top_paths": [],
+  "github_search": [
+   {
+    "query": "awesome digital tools",
+    "position": 50,
+    "total_count": 108
+   },
+   {
+    "query": "awesome digital tools in:name",
+    "position": 4,
+    "total_count": 8
+   },
+   {
+    "query": "digital tools directory",
+    "position": 17,
+    "total_count": 102
+   },
+   {
+    "query": "awesome free tools",
+    "position": null,
+    "total_count": 762
+   },
+   {
+    "query": "self-hosted software list",
+    "position": null,
+    "total_count": 60
+   },
+   {
+    "query": "agent tools directory",
+    "position": null,
+    "total_count": 440
+   },
+   {
+    "query": "mcp server directory",
+    "position": null,
+    "total_count": 901
+   },
+   {
+    "query": "open source alternatives",
+    "position": null,
+    "total_count": 11078
+   }
+  ]
+ },
+ "catalog": {
+  "listings": 204,
+  "by_status": {
+   "verified": 113,
+   "maintainer_submitted": 91
+  },
+  "unmaintained": 5,
+  "verification_coverage_pct": 55.4,
+  "unconfirmed_claims": 138,
+  "listings_with_unconfirmed_claims": 91,
+  "unconfirmed_by_field": {
+   "privacy.local_processing": 58,
+   "no_signup": 30,
+   "offline_support": 15,
+   "integrations.api": 14,
+   "integrations.cli": 13,
+   "self_hosted": 3,
+   "pricing.free": 2,
+   "pricing.freemium": 2,
+   "pricing.open_source": 1
+  },
+  "categories_defined": 94,
+  "categories_used": 61,
+  "candidates_held": 1,
+  "site_pages": 295
+ },
+ "ai_discovery": {
+  "prompts_total": 120,
+  "prompts_sampled": 0,
+  "note": "AI consumer answers are non-deterministic and not scraped; sample manually and store dated raw answers"
+ },
+ "search_engines": {
+  "impressions": null,
+  "clicks": null,
+  "indexed_pages": null,
+  "note": "Google Search Console / Bing Webmaster have no authorised access yet"
+ },
+ "notes": {
+  "submissions": "issue-form submissions (label: submission); issue count capped at 100 per page"
+ }
+}

@@ -172,3 +172,23 @@ without re-doing work: each entry says what was done, what was verified, and wha
   with curl (200s) and Playwright (search, pagination, dark, mobile, 0 errors, 0 third-party).
 - Added `scripts/deploy_pages.py` (build from clean main → push gh-pages) as interim deployment.
 - Updated FINAL_REPORT, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS, this ledger.
+
+
+## Entry 023 — 2026-12-28 — automation, discovery & organic growth
+
+- Automation: token still `repo` scope → workflows cannot be installed (0 installed; only Pages run
+  52285287172, success). Documented exact owner action (B-12).
+- Branch protection: `enforce_admins: true`, PR required, 0 approvals (solo maintainer), linear
+  history, no force-push/delete, conversation resolution; CODEOWNERS +ci /tests; API read-back.
+- Repo settings: homepage, 21 topics, `sha_pinning_required: true`.
+- Live discoverability: 294/294 sitemap URLs 200; robots/canonical/OG/JSON-LD validated; exports +
+  assets byte-equal to local; 404 works (`evidence/live_discoverability.json`).
+- Catalog: pass-3 re-check of all 91 unconfirmed listings (78 s) → 0 upgrades; 113/91/138 unchanged.
+- MCP prep: `server.json` validates against 2025-12-11 (desc 73 chars, websiteUrl); `mcp-name` line
+  added; `mcp-server/registry.md` rewritten with current PyPI/registry/Glama requirements.
+- Distribution: `research/DISTRIBUTION_REGISTER.md` (20 channels) + 4 new drafts in docs/community/.
+- Contributors: issues #2–#5 opened (licences, unconfirmed claims, WebKit, docs links).
+- Measurement: `scripts/growth_report.py`; `analytics/report_2026-12-28.{md,json}`; BASELINE +
+  analytics README updated. 90-day plan `analytics/GROWTH_90_DAY.md`.
+- Docs: FINAL_REPORT, BLOCKERS, LAUNCH_CHECKLIST, DECISIONS, this ledger, `docs/SEARCH_ENGINE_VERIFICATION.md`.
+- Tests: 128 pass; validation 0 errors; no site files changed.

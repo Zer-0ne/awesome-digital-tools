@@ -1,5 +1,8 @@
 # MCP server
 
+<!-- mcp-name: io.github.Zer-0ne/awesome-digital-tools -->
+
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server over the catalogue.
 It lets an MCP client (Claude Desktop, Cursor, VS Code, Zed, a custom agent) search the directory
 without downloading 300 HTML pages.

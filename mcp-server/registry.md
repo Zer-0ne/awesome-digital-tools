@@ -1,54 +1,81 @@
-# Registry metadata — prepared, not submitted
+# MCP publication readiness — prepared, NOT submitted
 
-Everything here is ready so publication is a few commands **after** the owner approves a public
-repository and (if needed) a package.
+State: repository **public** since 2026-12-28 · package **not published** · registry **not submitted**
+· nothing here is authorised until the owner explicitly approves package/registry publication.
 
-Checked against the official docs on **2026-12-28**.
+Requirements re-checked against the official docs on **2026-12-28**:
+- <https://modelcontextprotocol.io/registry/quickstart>
+- <https://modelcontextprotocol.io/registry/package-types>
+- <https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/server-json/official-registry-requirements.md>
 
 ## Official MCP Registry (preview)
 
-- Registry URL: <https://registry.modelcontextprotocol.io> · docs: <https://modelcontextprotocol.io/registry/quickstart>
-- The registry is **in preview** ("breaking changes or data resets may occur").
-- Names are reverse-DNS and the namespace must be owned: `io.github.Zer-0ne/awesome-digital-tools`.
-- It hosts **metadata only**, not artifacts. A server is published either
-  1. **as a package** (npm, PyPI, NuGet, OCI, MCPB) with ownership evidence in the package
-     metadata, or
-  2. **as a remote** (`remotes[]` with a public `streamable-http` URL).
-- Publishing uses the `mcp-publisher` CLI. GitHub authentication is supported.
+- URL: <https://registry.modelcontextprotocol.io> · name: `io.github.Zer-0ne/awesome-digital-tools`
+- Hosts **metadata only**; each version needs at least one `packages[]` entry, one `remotes[]`
+  entry, or an HTTPS `websiteUrl`. `description` is limited to 100 characters.
+- GitHub namespace ownership is proven by `mcp-publisher login github` (device flow).
+- **PyPI package ownership** is proven by a literal `mcp-name: io.github.Zer-0ne/awesome-digital-tools`
+  string in the package README (it becomes the PyPI description). That line is already in
+  `mcp-server/README.md` as an HTML comment, so the published package will carry it.
+- Supported package registries: npm, PyPI (`registryType: "pypi"`), NuGet, Cargo, OCI, MCPB.
+  This server is stdlib-only Python, so **PyPI** is the natural route.
 
-### Status for this server
+### What is ready
 
-| Requirement | State |
+| Item | State |
 |---|---|
-| `server.json` | Written: `mcp-server/server.json` (schema `2025-12-11`) |
-| Public repository | **No** — repo is private until launch (B-1) |
-| Package on PyPI/npm | **No** — `mcp-server/pyproject.toml` is ready (`awesome-digital-tools-mcp`), nothing uploaded |
-| Public remote endpoint | **No** — this server is stdio only by design |
+| `mcp-server/server.json` | **validates** against schema `2025-12-11` (0 errors); 73-char description; `websiteUrl` set; `packages: []`, `remotes: []` on purpose |
+| `mcp-server/pyproject.toml` | Ready: `awesome-digital-tools-mcp` 1.0.0, no dependencies, MIT, entry point `awesome-digital-tools-mcp = server:main` |
+| `mcp-server/README.md` | Install + config + tool list; contains the `mcp-name:` ownership line |
+| `mcp-server/glama.json` | `maintainers: ["Zer-0ne"]` for claiming the Glama listing |
+| Public repository | **Yes** — https://github.com/Zer-0ne/awesome-digital-tools |
+| PyPI package | **No** — needs a PyPI account/API token + owner approval |
 
-So the registry step is blocked on: make the repo public → publish the Python package to PyPI
-(from a machine with a PyPI token) → fill `packages[]` in `server.json` with the PyPI entry →
-`mcp-publisher publish`.
+### Exact commands once the owner approves (needs a PyPI token)
+
+1. In `mcp-server/server.json`, replace `"packages": []` with:
+
+```json
+"packages": [{
+  "registryType": "pypi",
+  "identifier": "awesome-digital-tools-mcp",
+  "version": "1.0.0",
+  "transport": { "type": "stdio" },
+  "runtimeHint": "uvx"
+}]
+```
+
+2. Publish the package (from `mcp-server/`): `python -m build && twine upload dist/*` (token in
+   `~/.pypirc` or `TWINE_PASSWORD`; never in the repo). PEP 639 note: the current `license = {text}`
+   form is accepted by setuptools; if a newer setuptools warns, switch to `license = "MIT"` +
+   `license-files = ["LICENSE"]`.
+3. `mcp-publisher login github` (device flow as `Zer-0ne`) → `mcp-publisher validate` →
+   `mcp-publisher publish`.
+
+**Manual-setup alternative (no package):** omit `packages`/`remotes` and rely on `websiteUrl`
+(already set) — the registry allows this for servers that need manual setup. Lower discoverability
+for clients that auto-install, so the PyPI package is recommended.
 
 ## Glama
 
-- <https://glama.ai/mcp/servers> — 154,160 servers listed on 2026-12-26 (their counter).
-- Glama indexes public GitHub repositories and scores licence, quality and maintenance. It has an
-  API for the directory (`https://glama.ai/mcp/reference`).
-- `mcp-server/glama.json` (`maintainers: ["Zer-0ne"]`) lets the owner claim the listing.
+- <https://glama.ai/mcp/servers> — indexes public GitHub repositories; scores licence, quality and
+  maintenance.
+- Repository is now public, so the repo can be indexed. **Claiming** the listing needs a Glama
+  account logged in through GitHub (owner action; not done here).
+- `mcp-server/glama.json` identifies the maintainer for the claim. Reference API:
+  <https://glama.ai/mcp/reference>.
 
-Blocked on the repository becoming public.
+## Other legitimate MCP directories (all require owner action / external submission)
 
-## Other legitimate directories
-
-| Directory | What it needs | Status |
+| Directory | Requirement | Prepared |
 |---|---|---|
-| Smithery (`smithery.ai`) | Public repo or hosted URL; builds an image from the repo | Blocked on B-1 |
-| PulseMCP | Public repo / public endpoint | Blocked on B-1 |
-| awesome-mcp-servers (punkpeye) | PR adding one line to the list | Draft ready in `docs/community/`; do not send before launch |
-| MCP Registry aggregators | They mirror the official registry | Automatic after the registry entry exists |
+| Smithery (<https://smithery.ai>) | Public repo or hosted URL; builds an image from the repo | README + stdio server ready |
+| PulseMCP (<https://pulsemcp.com>) | Mirrors the official registry + manual submissions | after the registry entry exists |
+| mcp.so / MCP directories that mirror the registry | Feed from `registry.modelcontextprotocol.io` | automatic once published |
+| punkpeye/awesome-mcp-servers | PR adding one line | draft in `docs/community/awesome-list-submission.md`; do not send without approval |
 
 ## What is deliberately not done
 
-- Nothing is published to PyPI, npm, Glama, Smithery, PulseMCP or the official registry.
-- `server.json` has empty `packages` and `remotes` on purpose: an empty entry would be rejected and a
-  fake remote would be dishonest.
+- No PyPI/npm publish, no `mcp-publisher publish`, no Glama claim, no PR to any awesome list.
+- `packages` and `remotes` stay empty until a real package exists — an empty entry would be rejected
+  and a fake remote would be dishonest.

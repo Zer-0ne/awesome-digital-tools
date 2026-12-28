@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "_comment": "PREPARED, NOT PUBLISHED. Do not submit without owner approval. See mcp-server/README.md and BLOCKERS.md.",
   "name": "io.github.Zer-0ne/awesome-digital-tools",
   "title": "Awesome Digital Tools",
-  "description": "Read-only search over a curated directory of digital tool listings with licence, pricing and verification data.",
+  "description": "Search curated digital tools with licence, pricing and verification data.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/Zer-0ne/awesome-digital-tools",
     "source": "github"
   },
   "packages": [],
-  "remotes": []
+  "remotes": [],
+  "websiteUrl": "https://zer-0ne.github.io/awesome-digital-tools/"
 }
