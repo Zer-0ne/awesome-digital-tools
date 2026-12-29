@@ -1,0 +1,143 @@
+{
+  "id": "bestjson",
+  "fetched_at": "2026-12-29",
+  "website": {
+    "url": "https://bestjson.com",
+    "status": 200,
+    "final_url": "https://bestjson.com",
+    "title": "JSON Formatter & Beautifier Online | BestJSON",
+    "error": "",
+    "elapsed_ms": 210
+  },
+  "github": {},
+  "license_source": "https://bestjson.com/terms",
+  "claims_supported": [
+    "no_signup",
+    "privacy.local_processing",
+    "privacy.account_required",
+    "privacy.data_collection",
+    "pricing.free",
+    "open_source",
+    "description.number_tokens"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-29",
+    "claims": [
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "No signup or upload required",
+        "source": "https://bestjson.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "quote": "Files, pasted JSON, query expressions and generated results are processed on your device. The tools do not send this source data to a conversion server.",
+        "source": "https://bestjson.com/privacy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "No signup or upload required",
+        "source": "https://bestjson.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "quote": "BestJSON uses Google Analytics 4 to measure daily visitors, page visits and tool activity. Google Analytics uses first-party cookies with a six-month lifetime to distinguish browsers and sessions.",
+        "source": "https://bestjson.com/privacy",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free",
+        "supported": true,
+        "quote": "BestJSON provides free browser-based utilities for working with data you are authorized to process.",
+        "source": "https://bestjson.com/terms",
+        "kind": "quote"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "quote": "Hosted proprietary product; no source repository or licence file is linked from the site, and the submitter declares it is not open source.",
+        "source": "https://bestjson.com/about",
+        "kind": "metadata"
+      },
+      {
+        "claim": "description.number_tokens",
+        "supported": true,
+        "quote": "Formatting preserves original JSON number tokens. Structural conversions reject unsupported numeric precision instead of silently changing identifiers.",
+        "source": "https://bestjson.com/about",
+        "kind": "quote"
+      }
+    ],
+    "unsupported": []
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-29",
+    "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+    "claims": [
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com",
+        "quote": "No signup or upload required"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com/privacy",
+        "quote": "Files, pasted JSON, query expressions and generated results are processed on your device. The tools do not send this source data to a conversion server."
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com",
+        "quote": "No signup or upload required"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com/privacy",
+        "quote": "BestJSON uses Google Analytics 4 to measure daily visitors, page visits and tool activity. Google Analytics uses first-party cookies with a six-month lifetime to distinguish browsers and sessions."
+      },
+      {
+        "claim": "pricing.free",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com/terms",
+        "quote": "BestJSON provides free browser-based utilities for working with data you are authorized to process."
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "kind": "metadata",
+        "source": "https://bestjson.com/about",
+        "quote": "Hosted proprietary product; no source repository or licence file is linked from the site, and the submitter declares it is not open source."
+      },
+      {
+        "claim": "description.number_tokens",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://bestjson.com/about",
+        "quote": "Formatting preserves original JSON number tokens. Structural conversions reject unsupported numeric precision instead of silently changing identifiers."
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 7,
+      "supported": 7,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 7
+    }
+  }
+}

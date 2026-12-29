@@ -1,0 +1,81 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "bestjson",
+  "name": "BestJSON",
+  "description": "Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original number tokens, with an explicit precision warning before structural conversion.",
+  "website": "https://bestjson.com",
+  "repository": null,
+  "documentation": "https://bestjson.com/learn/json-large-numbers",
+  "categories": [
+    "browser-utilities"
+  ],
+  "tags": [
+    "json",
+    "formatter",
+    "json5"
+  ],
+  "capabilities": [
+    "file-conversion",
+    "diffing",
+    "local-processing"
+  ],
+  "use_cases": [
+    "debugging",
+    "data-cleaning"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Hosted proprietary product; the website uses Google Analytics 4 with first-party cookies.",
+      "Quote unsafe integer identifiers before structural conversion; structural tools reject unsupported numeric precision.",
+      "Browser-only; local files up to 20 MB are supported."
+    ]
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "telemetry"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Hosted proprietary product; the website uses Google Analytics 4 with first-party cookies.",
+    "Quote unsafe integer identifiers before structural conversion; structural tools reject unsupported numeric precision.",
+    "Browser-only; local files up to 20 MB are supported."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-29",
+    "sources": [
+      "https://bestjson.com",
+      "https://bestjson.com/privacy",
+      "https://bestjson.com/about",
+      "https://bestjson.com/learn/json-large-numbers"
+    ],
+    "checked_by": "verification-pass-3",
+    "notes": "pass 3: non-null claims quoted from bestjson.com (home, privacy, about, large-numbers guide); maintainer_submitted kept for an affiliated self-submission."
+  },
+  "submitted_by": "songwenlei",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-29",
+  "updated_at": "2026-12-29",
+  "status": "active"
+}
