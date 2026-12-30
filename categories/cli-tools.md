@@ -4,7 +4,7 @@ Part of **Developer Tools**.
 
 Terminal utilities and command-line applications.
 
-31 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+32 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Terminal utilities and command-line applications.
 | [ImageMagick](https://imagemagick.org) | Command-line suite for converting, resizing, cropping and compositing images in more than 200 formats. | — | open\_source | unknown |
 | [jq](https://jqlang.github.io/jq) | Command-line JSON processor for filtering, transforming and formatting JSON. | MIT | open\_source | unknown |
 | [just](https://just.systems) | Command runner that saves project recipes in a Justfile and runs them with tab completion. | CC0-1.0 | open\_source | unknown |
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium | unknown |
 | [Lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for staging hunks, resolving conflicts, rebasing and browsing Git history. | MIT | open\_source | unknown |
 | [micro](https://micro-editor.github.io) | Terminal editor with familiar keyboard shortcuts, mouse support and a plugin system. | MIT | open\_source | unknown |
 | [Neovim](https://neovim.io) | Terminal text editor derived from Vim with Lua configuration, an LSP client and a remote API. | — | open\_source | unknown |

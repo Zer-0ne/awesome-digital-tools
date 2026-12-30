@@ -1,0 +1,157 @@
+{
+ "claims_supported": [
+  "no_signup",
+  "pricing.free",
+  "open_source",
+  "description",
+  "limitations.affiliate",
+  "limitations.countries",
+  "limitations.not_legal_advice",
+  "limitations.prices_checked",
+  "pricing.limitations"
+ ],
+ "claims_unsupported": [],
+ "fetched_at": "2026-12-30",
+ "github": {},
+ "id": "eu-epr-cost-calculator",
+ "verification_pass_2": {
+  "checked_at": "2026-12-30",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "kind": "metadata",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Homepage renders all five country prices on load with no sign-in, account or paywall UI present."
+   },
+   {
+    "claim": "pricing.free",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"EUR\"}"
+   },
+   {
+    "claim": "open_source",
+    "kind": "metadata",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Homepage links no source repository or licence file; listing records open_source=false."
+   },
+   {
+    "claim": "description",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Calculate EU packaging EPR costs per country: Germany €149/yr, France €190/yr, Spain €199/yr published all-in prices"
+   },
+   {
+    "claim": "description.prices_basis",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Prices here are the lowest published all-in figures we could verify."
+   },
+   {
+    "claim": "limitations.countries",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Five countries, plain numbers"
+   },
+   {
+    "claim": "limitations.prices_checked",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Prices: EPR EU Rep (DE/FR/ES), ARA tariff (AT), Eldris (IT). Checked 18 Dec 2026."
+   },
+   {
+    "claim": "limitations.not_legal_advice",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Not legal advice."
+   },
+   {
+    "claim": "limitations.affiliate",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Referral fee may apply."
+   },
+   {
+    "claim": "pricing.limitations",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Prices exclude VAT (reverse charge with an EU VAT number; ARA €150 excl. VAT)."
+   }
+  ],
+  "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-30",
+  "method": "quote/metadata only; structural inference does not count as verification",
+  "claims": [
+   {
+    "claim": "no_signup",
+    "kind": "metadata",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Homepage renders all five country prices on load with no sign-in, account or paywall UI present."
+   },
+   {
+    "claim": "pricing.free",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"EUR\"}"
+   },
+   {
+    "claim": "open_source",
+    "kind": "metadata",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Homepage links no source repository or licence file; listing records open_source=false."
+   },
+   {
+    "claim": "description",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Calculate EU packaging EPR costs per country: Germany €149/yr, France €190/yr, Spain €199/yr published all-in prices"
+   },
+   {
+    "claim": "limitations.affiliate",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Referral fee may apply."
+   },
+   {
+    "claim": "pricing.limitations",
+    "kind": "quote",
+    "supported": true,
+    "source": "https://eu-epr-cost-calculator-azure.vercel.app",
+    "quote": "Prices exclude VAT (reverse charge with an EU VAT number; ARA €150 excl. VAT)."
+   }
+  ],
+  "structural_claims_not_counted": [],
+  "unconfirmed": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "new_evidence_this_pass": 6,
+   "unconfirmed": 0
+  }
+ },
+ "verification_status": "maintainer_submitted",
+ "website": {
+  "error": "",
+  "final_url": "https://eu-epr-cost-calculator-azure.vercel.app",
+  "status": 200,
+  "title": "EU EPR Cost Calculator — Germany €149/yr, France €190/yr, Spain €199/yr",
+  "url": "https://eu-epr-cost-calculator-azure.vercel.app"
+ }
+}

@@ -4,10 +4,11 @@ Part of **Business and Startup Tools**.
 
 Campaign tools, email marketing and landing pages.
 
-3 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+4 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium | no |
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source | yes |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source | yes |

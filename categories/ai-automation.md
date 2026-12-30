@@ -4,7 +4,7 @@ Part of **Artificial Intelligence**.
 
 Workflow builders that call models as a step.
 
-5 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+5 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

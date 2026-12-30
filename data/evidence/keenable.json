@@ -1,0 +1,65 @@
+{
+  "id": "keenable",
+  "fetched_at": "2026-12-30",
+  "website": {
+    "url": "https://keenable.ai",
+    "status": 200,
+    "final_url": "https://keenable.ai",
+    "title": "Keenable.ai \u2014 Independent Web Search API for AI"
+  },
+  "github": {
+    "full_name": "keenableai/keenable-sdk",
+    "archived": false,
+    "license": "MIT"
+  },
+  "claims_supported": [
+    "description",
+    "integrations.mcp",
+    "integrations.cli",
+    "integrations.api",
+    "no_signup"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-30",
+    "claims": [
+      {
+        "claim": "description",
+        "supported": true,
+        "quote": "One Streamable HTTP endpoint gives any MCP client two tools:",
+        "source": "https://raw.githubusercontent.com/keenableai/keenable-mcp/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.mcp",
+        "supported": true,
+        "quote": "One Streamable HTTP endpoint gives any MCP client two tools:",
+        "source": "https://raw.githubusercontent.com/keenableai/keenable-mcp/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.cli",
+        "supported": true,
+        "quote": "brew install keenableai/tap/keenable-cli",
+        "source": "https://raw.githubusercontent.com/keenableai/keenable-cli/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.api",
+        "supported": true,
+        "quote": "[REST API](https://docs.keenable.ai/api-reference)",
+        "source": "https://raw.githubusercontent.com/keenableai/keenable-sdk/HEAD/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Search and fetch work with no account and no key,",
+        "source": "https://raw.githubusercontent.com/keenableai/keenable-sdk/HEAD/README.md",
+        "kind": "quote"
+      }
+    ],
+    "unsupported": []
+  }
+}

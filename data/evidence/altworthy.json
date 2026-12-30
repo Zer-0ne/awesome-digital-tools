@@ -1,0 +1,215 @@
+{
+ "id": "altworthy",
+ "fetched_at": "2026-12-30",
+ "website": {
+  "url": "https://altworthy.com",
+  "status": 200,
+  "final_url": "https://altworthy.com/",
+  "title": "Altworthy: alternatives to Big Tech, with proof"
+ },
+ "github": {
+  "full_name": "robertkeus/altworthy-mcp",
+  "license": null,
+  "archived": false,
+  "stars": 0,
+  "pushed_at": "2026-12-30",
+  "topics": [
+   "gemini-cli-extension",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "remote-mcp-server",
+   "software-alternatives",
+   "streamable-http"
+  ],
+  "homepage": "https://altworthy.com/agents",
+  "description": "Official setup for the hosted Altworthy MCP server. Compare alternatives to Big Tech apps and verify software ownership with dated sources.",
+  "is_template": false,
+  "language": null
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "description",
+  "website",
+  "documentation",
+  "integrations.mcp",
+  "integrations.mcp_endpoint",
+  "integrations.api",
+  "pricing.free",
+  "pricing.limitations",
+  "privacy.account_required",
+  "no_signup",
+  "self_hosted",
+  "open_source",
+  "limitations"
+ ],
+ "claims_unsupported": [
+  "license"
+ ],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-30",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "quote": "Leave Big Tech, one app at a time.",
+    "source": "https://altworthy.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "description",
+    "supported": true,
+    "quote": "You can compare up to four products",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "website",
+    "supported": true,
+    "quote": "Altworthy: alternatives to Big Tech, with proof",
+    "source": "https://altworthy.com",
+    "kind": "quote"
+   },
+   {
+    "claim": "documentation",
+    "supported": true,
+    "quote": "Works in Claude and other apps that use MCP.",
+    "source": "https://altworthy.com/agents",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "One MCP server with every product, company, owner, source and date.",
+    "source": "https://altworthy.com/agents",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp_endpoint",
+    "supported": true,
+    "quote": "https://altworthy.com/mcp",
+    "source": "https://altworthy.com/agents",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "Every page as Markdown: add .md to its address",
+    "source": "https://altworthy.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "Reading is free and needs no key, up to 1,000 products a day",
+    "source": "https://altworthy.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.limitations",
+    "supported": true,
+    "quote": "The daily allowance is 1,000 products per person or address.",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.account_required",
+    "supported": true,
+    "quote": "Reading is free and needs no account.",
+    "source": "https://altworthy.com/agents",
+    "kind": "quote"
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "quote": "Lookups are free and need no account or API key.",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "The service runs on Altworthy’s infrastructure. There is no local server to build.",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "This repository contains the official connection guide, client settings and registry manifest.",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "limitations",
+    "supported": true,
+    "quote": "Only the last row requires OAuth.",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "limitations",
+    "supported": true,
+    "quote": "Paid spots are marked as paid and never change the ranking.",
+    "source": "https://altworthy.com/pricing",
+    "kind": "quote"
+   }
+  ]
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-30",
+  "method": "Maintainer check of data-only PR against live site (root, /agents, /pricing, /llms.txt) and public setup repo README at 2026-12-30.",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://altworthy.com",
+    "quote": "Leave Big Tech, one app at a time."
+   },
+   {
+    "claim": "integrations.mcp_endpoint",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://altworthy.com/agents",
+    "quote": "https://altworthy.com/mcp"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://altworthy.com/llms.txt",
+    "quote": "Reading is free and needs no key, up to 1,000 products a day"
+   },
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "quote": "The service runs on Altworthy’s infrastructure. There is no local server to build."
+   },
+   {
+    "claim": "no_signup",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://github.com/robertkeus/altworthy-mcp",
+    "quote": "Lookups are free and need no account or API key."
+   },
+   {
+    "claim": "limitations",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://altworthy.com/pricing",
+    "quote": "Paid spots are marked as paid and never change the ranking."
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0
+  }
+ }
+}

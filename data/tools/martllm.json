@@ -1,0 +1,88 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "martllm",
+  "name": "MartLLM",
+  "description": "Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents.",
+  "website": "https://martllm.com",
+  "repository": null,
+  "documentation": "https://martllm.com/docs",
+  "categories": [
+    "llm-infrastructure",
+    "ai-video",
+    "ai-image",
+    "mcp-servers"
+  ],
+  "tags": [
+    "llm-api",
+    "video-generation",
+    "image-generation",
+    "speech",
+    "openai-compatible",
+    "mcp"
+  ],
+  "capabilities": [
+    "text-generation",
+    "chat",
+    "image-generation",
+    "image-editing",
+    "text-to-speech",
+    "speech-to-text",
+    "mcp-server"
+  ],
+  "use_cases": [
+    "api-development",
+    "agent-orchestration",
+    "prototyping"
+  ],
+  "supported_platforms": [
+    "web",
+    "api"
+  ],
+  "pricing": {
+    "model": "paid",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Prepaid credit, added from $5; each request is billed from the balance."
+    ]
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": false,
+  "offline_support": false,
+  "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": "https://martllm.com/docs",
+    "mcp": true,
+    "mcp_endpoint": "https://api.martllm.com/mcp",
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Requests are served by third-party providers, not by MartLLM's own models.",
+    "The keyless MCP endpoint https://api.martllm.com/mcp/public only lists models and prices; making anything needs an account, a key and prepaid credit."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+      "https://martllm.com/llms.txt",
+      "https://martllm.com/docs/mcp"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the MartLLM team (agent-assisted)."
+  },
+  "submitted_by": "al-global-tech",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "status": "active"
+}

@@ -1,0 +1,60 @@
+
+{
+  "$schema_version": "1.0.0",
+  "id": "bulkpublish",
+  "name": "BulkPublish",
+  "description": "Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics.",
+  "website": "https://bulkpublish.com",
+  "repository": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+  "categories": ["marketing", "mcp-servers", "saas"],
+  "tags": ["social-media", "scheduling", "publishing", "analytics", "mcp"],
+  "capabilities": ["mcp-server", "workflow-automation"],
+  "use_cases": ["marketing", "analytics", "automation"],
+  "supported_platforms": ["web", "api"],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": "Paid plans from $13.99/month",
+    "currency": "USD",
+    "limitations": [
+      "Free plan: 3 connected accounts, 1 post per day and 3 posts waiting in the queue.",
+      "The social inbox and comment replies need a paid plan."
+    ]
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": false,
+  "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "personal_data"
+  },
+  "integrations": {
+    "api": true,
+    "mcp": true,
+    "mcp_endpoint": "https://mcp.bulkpublish.com/mcp",
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The linked repository holds the MIT-licensed plugin and agent skills. The hosted service itself is not open source."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+      "https://bulkpublish.com",
+      "https://github.com/bulkpublish/bulkpublish-ai-toolkit"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the maker."
+  },
+  "submitted_by": "azeemkafridi",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "status": "active"
+}
+

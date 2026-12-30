@@ -1,0 +1,69 @@
+{
+  "id": "martllm",
+  "fetched_at": "2026-12-30",
+  "website": {
+    "url": "https://martllm.com",
+    "status": 200,
+    "final_url": "https://martllm.com",
+    "title": "MartLLM: cheap LLM, image, video and audio API marketplace"
+  },
+  "github": {},
+  "license_source": "unknown",
+  "claims_supported": [
+    "description",
+    "integrations.api",
+    "integrations.mcp",
+    "pricing.paid",
+    "privacy.account_required"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-30",
+    "claims": [
+      {
+        "claim": "description",
+        "supported": true,
+        "quote": "MartLLM (formerly UberLLM) is one OpenAI- and Anthropic-compatible API key for text, image, video, music, speech, 3D and text tool models,",
+        "source": "https://martllm.com/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.api",
+        "supported": true,
+        "quote": "Base URL: https://api.martllm.com/v1  (OpenAI-compatible: /v1/chat/completions and the Responses API /v1/responses; also /v1/messages for Anthropic SDKs)",
+        "source": "https://martllm.com/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.mcp",
+        "supported": true,
+        "quote": "MCP server: https://api.martllm.com/mcp (Streamable HTTP, same API key). Guide: https://martllm.com/docs/mcp",
+        "source": "https://martllm.com/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.paid",
+        "supported": true,
+        "quote": "then add prepaid credit by card, PayPal or crypto (USDC), from $5.",
+        "source": "https://martllm.com/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "sign up with your email (a 6-digit code) or with Google",
+        "source": "https://martllm.com/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations",
+        "supported": true,
+        "quote": "mcp/public needs no key and has list_models, get_model and quote. It cannot make anything or spend money.",
+        "source": "https://martllm.com/docs/mcp",
+        "kind": "quote"
+      }
+    ],
+    "unsupported": []
+  }
+}

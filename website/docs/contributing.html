@@ -47,9 +47,11 @@
 <p>Thank you for adding to the directory. Two paths, pick either.</p>
 <h2>Path 1 — the issue form (about two minutes)</h2>
 <p>Open <strong><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml">Submit a tool</a></strong> and fill five fields: name, website, description, category, and whether you are the maintainer. The rest is optional.</p>
-<p>A workflow turns your issue into <code>data/tools/&lt;id&gt;.json</code> and runs the validator. The bot comments with one of three outcomes:</p>
-<ul><li><strong>ready</strong> — a maintainer will review it; a pull request is opened for you and linked here;</li><li><strong>needs changes</strong> — the comment lists the exact fields to fix, each with the reason;</li><li><strong>not eligible</strong> — the policy below explains which rule applies.</li></ul>
-<p>You do not need to fork, clone or run anything.</p>
+<p>A workflow pre-checks your issue with the validator and the bot comments with one of three outcomes:</p>
+<ul><li><strong>looks ready</strong> — the comment shows the parsed <code>data/tools/&lt;id&gt;.json</code> entry; <strong>you</strong> then open the</li></ul>
+<p>pull request (fork → add the file → PR; the GitHub web editor works, no local Git needed);</p>
+<ul><li><strong>needs changes</strong> — the comment lists the exact fields to fix, each with the reason;</li><li><strong>not eligible</strong> — the policy below explains which rule applies.</li></ul>
+<p>We do <strong>not</strong> add listings or open a pull request on someone else&#x27;s behalf — the submitter opens the PR.</p>
 <h2>Path 2 — a pull request</h2>
 <p>Cloning is fine too.</p>
 <pre><code>gh repo fork Zer-0ne/awesome-digital-tools --clone &amp;&amp; cd awesome-digital-tools
@@ -118,7 +120,7 @@ python3 scripts/check_links.py --entry data/tools/your-file.json</code></pre>
       <div class="fcol">
         <h2>Awesome Digital Tools</h2>
         <p>An independent, open directory of digital tools for curious minds, developers and modern creators.</p>
-        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-29 from 209 JSON listings.</p>
+        <p class="tiny">Listings CC0-1.0 · code MIT · built 2026-12-30 from 216 JSON listings.</p>
       </div>
       <div class="fcol">
         <h2>Browse</h2>
@@ -151,7 +153,7 @@ python3 scripts/check_links.py --entry data/tools/your-file.json</code></pre>
         </ul>
       </div>
     </div>
-    <a class="footer-mega" href="../tools/">Browse all 209 tools <span aria-hidden="true">&rarr;</span></a>
+    <a class="footer-mega" href="../tools/">Browse all 216 tools <span aria-hidden="true">&rarr;</span></a>
     <div class="footer-base">
       <span>&copy; <span data-year>2026</span> Awesome Digital Tools · independent and unsponsored</span>
       <span class="legal"><a href="https://github.com/Zer-0ne/awesome-digital-tools">Source</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">Feed</a></span>

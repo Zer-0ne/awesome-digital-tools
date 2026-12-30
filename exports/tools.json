@@ -3,8 +3,8 @@
  "description": "Curated directory of digital tools, open-source software, developer utilities, AI agents, MCP servers, APIs and self-hosted apps.",
  "version": "1.0.0",
  "schema_version": "1.0.0",
- "generated_at": "2026-12-29T00:00:00Z",
- "count": 209,
+ "generated_at": "2026-12-30T00:00:00Z",
+ "count": 216,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -383,6 +383,83 @@
    "maintainer_affiliation": false,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "altworthy",
+   "name": "Altworthy",
+   "description": "People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources.",
+   "website": "https://altworthy.com",
+   "repository": "https://github.com/robertkeus/altworthy-mcp",
+   "documentation": "https://altworthy.com/agents",
+   "categories": [
+    "tool-registries",
+    "mcp-servers"
+   ],
+   "tags": [
+    "software-alternatives",
+    "ownership"
+   ],
+   "capabilities": [
+    "search",
+    "mcp-server"
+   ],
+   "use_cases": [
+    "research"
+   ],
+   "supported_platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+     "MCP lookups return up to 1,000 products per day per person or address."
+    ]
+   },
+   "open_source": false,
+   "license": null,
+   "self_hosted": false,
+   "no_signup": true,
+   "offline_support": null,
+   "privacy": {
+    "local_processing": false,
+    "account_required": false,
+    "data_collection": "unknown"
+   },
+   "integrations": {
+    "api": true,
+    "api_documentation": "https://altworthy.com/agents",
+    "mcp": true,
+    "mcp_endpoint": "https://altworthy.com/mcp",
+    "cli": null,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "Submitting a product or correction and checking submission status require OAuth.",
+    "Makers can pay for clearly labeled placements."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://altworthy.com",
+     "https://altworthy.com/agents",
+     "https://altworthy.com/pricing",
+     "https://github.com/robertkeus/altworthy-mcp"
+    ],
+    "checked_by": null,
+    "notes": "The public repository contains connection instructions and client settings. The server is hosted. All ten lookup tools are available without signing in."
+   },
+   "submitted_by": "robertkeus",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
    "status": "active"
   },
   {
@@ -1524,6 +1601,84 @@
    "maintainer_affiliation": false,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "bulkpublish",
+   "name": "BulkPublish",
+   "description": "Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics.",
+   "website": "https://bulkpublish.com",
+   "repository": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+   "categories": [
+    "marketing",
+    "mcp-servers",
+    "saas"
+   ],
+   "tags": [
+    "social-media",
+    "scheduling",
+    "publishing",
+    "analytics",
+    "mcp"
+   ],
+   "capabilities": [
+    "mcp-server",
+    "workflow-automation"
+   ],
+   "use_cases": [
+    "marketing",
+    "analytics",
+    "automation"
+   ],
+   "supported_platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": "Paid plans from $13.99/month",
+    "currency": "USD",
+    "limitations": [
+     "Free plan: 3 connected accounts, 1 post per day and 3 posts waiting in the queue.",
+     "The social inbox and comment replies need a paid plan."
+    ]
+   },
+   "open_source": false,
+   "license": null,
+   "self_hosted": false,
+   "no_signup": false,
+   "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "personal_data"
+   },
+   "integrations": {
+    "api": true,
+    "mcp": true,
+    "mcp_endpoint": "https://mcp.bulkpublish.com/mcp",
+    "cli": null,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "The linked repository holds the MIT-licensed plugin and agent skills. The hosted service itself is not open source."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://bulkpublish.com",
+     "https://github.com/bulkpublish/bulkpublish-ai-toolkit"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the maker."
+   },
+   "submitted_by": "azeemkafridi",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
    "status": "active"
   },
   {
@@ -3818,6 +3973,135 @@
    "maintainer_affiliation": false,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "added_at": "2026-12-30",
+   "alternatives_to": [],
+   "capabilities": [],
+   "categories": [
+    "calculators",
+    "ecommerce"
+   ],
+   "description": "Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links.",
+   "documentation": null,
+   "id": "eu-epr-cost-calculator",
+   "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "cli": false,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "webhooks": null
+   },
+   "license": null,
+   "limitations": [
+    "Covers packaging EPR fixed-cost registration for five EU countries (Germany, France, Spain, Austria, Italy); eco-fees vary by packaging weight and material.",
+    "Prices are the site's published all-in figures (checked 2026-12-18) and exclude VAT; not legal advice.",
+    "Site carries disclosed affiliate/referral links to a paid EU representative service and may earn a referral fee."
+   ],
+   "maintainer_affiliation": true,
+   "name": "EU EPR Cost Calculator",
+   "no_signup": true,
+   "offline_support": null,
+   "open_source": false,
+   "pricing": {
+    "currency": null,
+    "free_plan": null,
+    "limitations": [
+     "Prices exclude VAT (reverse charge with an EU VAT number applies)."
+    ],
+    "model": "free",
+    "price": null
+   },
+   "privacy": {
+    "account_required": null,
+    "data_collection": "unknown",
+    "local_processing": null
+   },
+   "repository": null,
+   "self_hosted": false,
+   "status": "active",
+   "submitted_by": "KEithwy1030",
+   "supported_platforms": [
+    "web"
+   ],
+   "tags": [],
+   "updated_at": "2026-12-30",
+   "use_cases": [],
+   "verification": {
+    "checked_by": "submitter (KEithwy1030)",
+    "last_checked": "2026-12-30",
+    "notes": "Submitted through the issue form; limitations split to schema limits and evidence quotes checked against the live homepage by the maintainer (2026-12-30).",
+    "sources": [
+     "https://eu-epr-cost-calculator-azure.vercel.app"
+    ],
+    "status": "maintainer_submitted"
+   },
+   "website": "https://eu-epr-cost-calculator-azure.vercel.app"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "eventtia-mcp",
+   "name": "Eventtia MCP",
+   "description": "Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.",
+   "website": "https://eventtia.com/mcp-server",
+   "repository": "https://github.com/Eventtia/connect-mcp-server",
+   "documentation": "https://eventtia.com/mcp-server",
+   "categories": [
+    "mcp-servers",
+    "business-startup"
+   ],
+   "tags": [],
+   "capabilities": [
+    "mcp-server"
+   ],
+   "use_cases": [],
+   "supported_platforms": [],
+   "pricing": {
+    "model": "unknown",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+     "An Eventtia account is required."
+    ]
+   },
+   "open_source": false,
+   "license": null,
+   "self_hosted": false,
+   "no_signup": false,
+   "offline_support": null,
+   "privacy": {
+    "local_processing": null,
+    "account_required": true,
+    "data_collection": "unknown"
+   },
+   "integrations": {
+    "api": true,
+    "api_documentation": null,
+    "mcp": true,
+    "mcp_endpoint": "https://connect-mcp.eventtia.com/mcp",
+    "cli": null,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "An Eventtia account is required; sign-in uses OAuth 2.1."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://eventtia.com/mcp-server",
+     "https://github.com/Eventtia/connect-mcp-server"
+    ]
+   },
+   "submitted_by": "eventtia-tech",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
    "status": "active"
   },
   {
@@ -6772,6 +7056,97 @@
   },
   {
    "$schema_version": "1.0.0",
+   "id": "keenable",
+   "name": "Keenable",
+   "description": "Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP.",
+   "website": "https://keenable.ai",
+   "repository": "https://github.com/keenableai/keenable-sdk",
+   "documentation": "https://docs.keenable.ai",
+   "categories": [
+    "public-apis",
+    "mcp-servers",
+    "cli-tools"
+   ],
+   "tags": [
+    "web-search",
+    "page-fetch",
+    "markdown",
+    "ai-agents",
+    "mcp",
+    "python",
+    "typescript"
+   ],
+   "capabilities": [
+    "search",
+    "mcp-server",
+    "cli-access"
+   ],
+   "use_cases": [
+    "research",
+    "web-scraping",
+    "agent-orchestration"
+   ],
+   "supported_platforms": [
+    "api",
+    "cli",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+     "Free monthly allowance with an API key; requests beyond it are prepaid. See the pricing documentation."
+    ]
+   },
+   "open_source": null,
+   "license": null,
+   "self_hosted": null,
+   "no_signup": true,
+   "offline_support": false,
+   "privacy": {
+    "local_processing": false,
+    "account_required": false,
+    "data_collection": "unknown"
+   },
+   "integrations": {
+    "api": true,
+    "api_documentation": "https://docs.keenable.ai/api-reference",
+    "mcp": true,
+    "mcp_endpoint": "https://api.keenable.ai/mcp",
+    "cli": true,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "The search service is hosted; the official SDKs, CLI and MCP stdio bridge are MIT-licensed.",
+    "Keyed and keyless requests are both logged on the default data policy; only Enterprise zero data retention differs."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://docs.keenable.ai",
+     "https://github.com/keenableai/keenable-sdk",
+     "https://github.com/keenableai/keenable-cli",
+     "https://github.com/keenableai/keenable-mcp",
+     "https://docs.keenable.ai/pricing",
+     "https://docs.keenable.ai/data-privacy"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by a Keenable engineer who maintains its third-party integrations."
+   },
+   "submitted_by": "KGKallasmaa",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
    "id": "keepassxc",
    "name": "KeePassXC",
    "description": "Offline password manager that stores credentials in a local encrypted KDBX file, with browser integration.",
@@ -7811,6 +8186,94 @@
    "maintainer_affiliation": false,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "martllm",
+   "name": "MartLLM",
+   "description": "Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents.",
+   "website": "https://martllm.com",
+   "repository": null,
+   "documentation": "https://martllm.com/docs",
+   "categories": [
+    "llm-infrastructure",
+    "ai-video",
+    "ai-image",
+    "mcp-servers"
+   ],
+   "tags": [
+    "llm-api",
+    "video-generation",
+    "image-generation",
+    "speech",
+    "openai-compatible",
+    "mcp"
+   ],
+   "capabilities": [
+    "text-generation",
+    "chat",
+    "image-generation",
+    "image-editing",
+    "text-to-speech",
+    "speech-to-text",
+    "mcp-server"
+   ],
+   "use_cases": [
+    "api-development",
+    "agent-orchestration",
+    "prototyping"
+   ],
+   "supported_platforms": [
+    "web",
+    "api"
+   ],
+   "pricing": {
+    "model": "paid",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": [
+     "Prepaid credit, added from $5; each request is billed from the balance."
+    ]
+   },
+   "open_source": false,
+   "license": null,
+   "self_hosted": false,
+   "no_signup": false,
+   "offline_support": false,
+   "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "unknown"
+   },
+   "integrations": {
+    "api": true,
+    "api_documentation": "https://martllm.com/docs",
+    "mcp": true,
+    "mcp_endpoint": "https://api.martllm.com/mcp",
+    "cli": null,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "Requests are served by third-party providers, not by MartLLM's own models.",
+    "The keyless MCP endpoint https://api.martllm.com/mcp/public only lists models and prices; making anything needs an account, a key and prepaid credit."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://martllm.com/llms.txt",
+     "https://martllm.com/docs/mcp"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the MartLLM team (agent-assisted)."
+   },
+   "submitted_by": "al-global-tech",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
    "status": "active"
   },
   {
@@ -10412,6 +10875,87 @@
    "maintainer_affiliation": false,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "prism",
+   "name": "Prism",
+   "description": "Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders.",
+   "website": "https://thamaraiselvans2005.github.io/prism",
+   "repository": "https://github.com/ThamaraiselvanS2005/prism",
+   "documentation": "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md",
+   "categories": [
+    "testing",
+    "developer-tools"
+   ],
+   "tags": [
+    "translation",
+    "accessibility",
+    "i18n",
+    "playwright"
+   ],
+   "capabilities": [
+    "testing",
+    "cli-access",
+    "offline-use",
+    "local-processing"
+   ],
+   "use_cases": [
+    "testing"
+   ],
+   "supported_platforms": [
+    "web",
+    "windows",
+    "linux",
+    "cli"
+   ],
+   "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+   },
+   "open_source": true,
+   "license": "MIT",
+   "self_hosted": null,
+   "no_signup": true,
+   "offline_support": true,
+   "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+   },
+   "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+   },
+   "alternatives_to": [],
+   "limitations": [
+    "Public beta (0.5.0): website mode does not run page scripts and only accepts public HTTPS pages with same-origin assets; check the screenshot before trusting results.",
+    "Local JSON comparison accepts UTF-8 files up to 1 MiB each; complex ICU messages and plural forms require manual review.",
+    "Headless CI checks need Node.js 22 or newer, and automated checks are not WCAG certification."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://thamaraiselvans2005.github.io/prism",
+     "https://github.com/ThamaraiselvanS2005/prism",
+     "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md"
+    ],
+    "checked_by": "verification-pass-3",
+    "notes": "pass 3: non-null claims quoted from the Prism homepage and repository README/docs; maintainer_submitted kept for an affiliated self-submission."
+   },
+   "submitted_by": "ThamaraiselvanS2005",
+   "maintainer_affiliation": true,
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30",
    "status": "active"
   },
   {

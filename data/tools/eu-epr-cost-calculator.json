@@ -1,0 +1,66 @@
+{
+  "$schema_version": "1.0.0",
+  "added_at": "2026-12-30",
+  "alternatives_to": [],
+  "capabilities": [],
+  "categories": [
+    "calculators",
+    "ecommerce"
+  ],
+  "description": "Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links.",
+  "documentation": null,
+  "id": "eu-epr-cost-calculator",
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "cli": false,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "webhooks": null
+  },
+  "license": null,
+  "limitations": [
+    "Covers packaging EPR fixed-cost registration for five EU countries (Germany, France, Spain, Austria, Italy); eco-fees vary by packaging weight and material.",
+    "Prices are the site's published all-in figures (checked 2026-12-18) and exclude VAT; not legal advice.",
+    "Site carries disclosed affiliate/referral links to a paid EU representative service and may earn a referral fee."
+  ],
+  "maintainer_affiliation": true,
+  "name": "EU EPR Cost Calculator",
+  "no_signup": true,
+  "offline_support": null,
+  "open_source": false,
+  "pricing": {
+    "currency": null,
+    "free_plan": null,
+    "limitations": [
+      "Prices exclude VAT (reverse charge with an EU VAT number applies)."
+    ],
+    "model": "free",
+    "price": null
+  },
+  "privacy": {
+    "account_required": null,
+    "data_collection": "unknown",
+    "local_processing": null
+  },
+  "repository": null,
+  "self_hosted": false,
+  "status": "active",
+  "submitted_by": "KEithwy1030",
+  "supported_platforms": [
+    "web"
+  ],
+  "tags": [],
+  "updated_at": "2026-12-30",
+  "use_cases": [],
+  "verification": {
+    "checked_by": "submitter (KEithwy1030)",
+    "last_checked": "2026-12-30",
+    "notes": "Submitted through the issue form; limitations split to schema limits and evidence quotes checked against the live homepage by the maintainer (2026-12-30).",
+    "sources": [
+      "https://eu-epr-cost-calculator-azure.vercel.app"
+    ],
+    "status": "maintainer_submitted"
+  },
+  "website": "https://eu-epr-cost-calculator-azure.vercel.app"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "bulkpublish",
+ "fetched_at": "2026-12-30",
+ "website": {
+  "url": "https://bulkpublish.com",
+  "status": 200,
+  "final_url": "https://www.bulkpublish.com/",
+  "title": "Social Media Scheduler & Publishing Platform for Humans & AI"
+ },
+ "github": {
+  "full_name": "bulkpublish/bulkpublish-ai-toolkit",
+  "archived": false,
+  "license": "MIT"
+ },
+ "license_source": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+ "claims_supported": [
+  "description",
+  "integrations.api",
+  "integrations.mcp",
+  "pricing.free",
+  "privacy.account_required"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-30",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "quote": "BulkPublish is a social media scheduling and bulk-publishing tool: compose once and publish across Facebook, Instagram, X / Twitter, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business, LinkedIn, Mastodon, Discord, Telegram, Tumblr, Snapchat, and Webflow CMS.",
+    "source": "https://www.bulkpublish.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "A social media API for publishing to every supported network, with REST, Node and Python SDKs and a hosted MCP server for AI agents.",
+    "source": "https://www.bulkpublish.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "connect over MCP at https://mcp.bulkpublish.com/mcp (OAuth; the sign-in page asks for a BulkPublish API key once)",
+    "source": "https://www.bulkpublish.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free",
+    "supported": true,
+    "quote": "**Free**: $0, 3 accounts, 30 posts a month, an API key. No card.",
+    "source": "https://www.bulkpublish.com/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "limitations",
+    "supported": true,
+    "quote": "(Social inbox: Free no, Pro yes, Business yes, Agency yes)",
+    "source": "https://www.bulkpublish.com/llms.txt",
+    "kind": "quote"
+   }
+  ],
+  "unsupported": []
+ }
+}

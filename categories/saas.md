@@ -4,11 +4,12 @@ Part of **Business and Startup Tools**.
 
 Hosted subscription software.
 
-9 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+10 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
 | [Baserow](https://baserow.io) | Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment. | MIT | open\_source | yes |
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium | no |
 | [Cal.com](https://cal.com) | Scheduling infrastructure with booking pages, calendar sync and a self-hostable server. | MIT | open\_source | yes |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |
 | [Mintlify](https://mintlify.com) | Hosted documentation platform that generates API references from OpenAPI and MDX content. | — | freemium | unknown |

@@ -33,9 +33,19 @@ def main(argv: list[str] | None = None) -> int:
     if problems:
         lines += ["### Needs changes before review", ""] + [f"- {esc(p)}" for p in problems[:20]]
     else:
-        lines += ["### Ready for review", "",
+        snippet = json.dumps(entry, indent=2, ensure_ascii=False).replace("```", chr(39) * 3)
+        lines += ["### Looks ready — open the pull request yourself", "",
                   f"Parsed as `{esc(entry.get('id'), 60)}`: {esc(entry.get('name'))} → {esc(', '.join(entry.get('categories') or []))}.",
-                  "", "The validator will run on the pull request; a maintainer reviews it there."]
+                  "",
+                  "We do not open listing pull requests on someone's behalf. To get it listed, fork this repo, "
+                  "add the file below as `data/tools/<id>.json`, and open a pull request (see CONTRIBUTING.md; "
+                  "the GitHub web editor works, no local Git needed):",
+                  "",
+                  "```json",
+                  snippet,
+                  "```",
+                  "",
+                  "The validator runs on the pull request and a maintainer reviews it there."]
     Path(args.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
     return 0
 

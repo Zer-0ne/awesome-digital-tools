@@ -71,7 +71,7 @@
     "ai-agents"
    ],
    "description": "Image generation, editing and upscaling.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "ai-video",
@@ -86,7 +86,7 @@
     "ai-agents"
    ],
    "description": "Video generation, editing and lip-sync.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "ai-audio",
@@ -136,7 +136,7 @@
     "ai-agents"
    ],
    "description": "Serving, routing, caching and evaluating models.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "rag-tools",
@@ -192,7 +192,7 @@
    "aliases": [],
    "related": [],
    "description": "Everything used to write, test, debug, ship and document software.",
-   "count": 15
+   "count": 16
   },
   {
    "id": "api-testing",
@@ -269,7 +269,7 @@
     "automation"
    ],
    "description": "Terminal utilities and command-line applications.",
-   "count": 31
+   "count": 32
   },
   {
    "id": "sdks",
@@ -316,7 +316,7 @@
     "api-development"
    ],
    "description": "Test runners, fixtures and browser automation.",
-   "count": 8
+   "count": 9
   },
   {
    "id": "developer-productivity",
@@ -747,7 +747,7 @@
     "file-converters"
    ],
    "description": "Online calculators and unit converters.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "browser-utilities",
@@ -803,7 +803,7 @@
    "aliases": [],
    "related": [],
    "description": "Tools for building, selling, marketing and running a small company.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "saas",
@@ -818,7 +818,7 @@
     "crm"
    ],
    "description": "Hosted subscription software.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "startup-resources",
@@ -864,7 +864,7 @@
     "startup-resources"
    ],
    "description": "Campaign tools, email marketing and landing pages.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "analytics",
@@ -1002,7 +1002,7 @@
     "startup-resources"
    ],
    "description": "Storefronts, payments and product catalogues.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "privacy-security",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 9
+   "count": 14
   },
   {
    "id": "agent-frameworks",
@@ -1240,7 +1240,7 @@
     "agent-frameworks"
    ],
    "description": "Publicly available APIs with free tiers.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "browser-agents",
@@ -1271,7 +1271,7 @@
     "agent-frameworks"
    ],
    "description": "Registries and indexes of tools, servers and APIs.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "other",

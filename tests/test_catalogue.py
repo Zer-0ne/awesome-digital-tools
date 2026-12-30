@@ -73,6 +73,64 @@ class TestIssueFormRegression(unittest.TestCase):
         self.assertEqual(set(entry["supported_platforms"]), {"linux", "docker", "self-hosted"})
         self.assertNotIn("self_hosted", " ".join(problems))
 
+    def test_unchecked_platform_options_are_ignored(self):
+        import issue_to_entry as I
+        body = ("### Tool name\nExample Tool\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 80)
+                + "\n### Primary category\ncli-tools\n### Supported platforms\n"
+                  "- [x] Web\n- [ ] Windows\n- [x] CLI\n- [ ] Browser extension\n")
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertEqual(entry["supported_platforms"], ["web", "cli"])
+        self.assertEqual(problems, [])
+
+    def test_long_limitation_paragraph_is_split_to_schema_items(self):
+        import issue_to_entry as I
+        import validate as V
+        paragraph = (
+            "Covers packaging EPR fixed costs for five EU countries (Germany, France, Spain, Austria, "
+            "Italy); eco-fees vary by packaging weight and material and are explained separately. "
+            "Prices are published figures checked 2026-12-16, not legal advice. Disclosure: the site "
+            "carries a disclosed affiliate/referral link (epreurep.com/kaimomedia) and I may earn a "
+            "referral fee if a reader signs up through it; the website URL above is the clean homepage "
+            "with no tracking parameters."
+        )
+        self.assertGreater(len(paragraph), 200)
+        body = ("### Tool name\nExample Tool\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 80)
+                + "\n### Primary category\ncli-tools\n### Pricing model\nfree\n"
+                  "### Limitations\n" + paragraph + "\n"
+                  "### Supported platforms\n- [x] Web\n")
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertEqual(problems, [])
+        self.assertTrue(all(len(item) <= 200 for item in entry["limitations"]), entry["limitations"])
+        self.assertEqual(" ".join(entry["limitations"]), paragraph)
+        errors = [f for f in V.validate_entry(entry, I.adt.load_categories(), I.adt.vocab_ids())
+                  if f["severity"] == "error"]
+        self.assertEqual(errors, [])
+
+    def test_too_many_limitations_are_reported(self):
+        import issue_to_entry as I
+        lines = "\n".join(f"Limit number {n}." for n in range(1, 11))
+        body = ("### Tool name\nExample Tool\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 80)
+                + "\n### Primary category\ncli-tools\n### Limitations\n" + lines + "\n"
+                  "### Supported platforms\n- [x] Web\n")
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertEqual(len(entry["limitations"]), 8)
+        self.assertTrue(any("Limitations" in p for p in problems), problems)
+
+    def test_overlong_description_is_reported_as_a_problem(self):
+        import issue_to_entry as I
+        body = ("### Tool name\nExample Tool\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 400)
+                + "\n### Primary category\ncli-tools\n### Supported platforms\n- [x] Web\n")
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertTrue(any("description" in p for p in problems), problems)
+
 
 class TestVerificationIntegrity(unittest.TestCase):
     def test_verified_listings_have_no_structural_only_claims(self):

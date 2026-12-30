@@ -1,18 +1,18 @@
 # Catalog
 
-Generated index of 209 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 216 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (49)
-- [Developer Tools](#developer-tools) (125)
+- [Artificial Intelligence](#artificial-intelligence) (52)
+- [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (40)
-- [Business and Startup Tools](#business-startup) (29)
+- [Everyday Digital Tools](#everyday-tools) (41)
+- [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (40)
+- [Agent Ecosystem](#agent-ecosystem) (47)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -47,8 +47,17 @@ Image generation, editing and upscaling.
 |---|---|---|---|
 | [ComfyUI](https://comfy.org) | Node-based interface for image diffusion workflows that run locally and can be scripted through an API. | GPL-3.0 | open\_source |
 | [InvokeAI](https://invoke.com) | Local image generation studio with a unified canvas, model management and a web interface. | Apache-2.0 | open\_source |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API. | AGPL-3.0 | open\_source |
 | [Tesseract OCR](https://tesseract-ocr.github.io) | Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages. | Apache-2.0 | open\_source |
+
+### AI Video Tools
+
+Video generation, editing and lip-sync.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 
 ### AI Audio Tools
 
@@ -88,6 +97,7 @@ Serving, routing, caching and evaluating models.
 | [Hugging Face Hub](https://huggingface.co) | Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing. | — | freemium |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ inference library for running quantised LLMs on CPUs, GPUs and Apple silicon, with a server mode and CLI. | MIT | open\_source |
 | [LocalAI](https://localai.io) | Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings. | MIT | open\_source |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [Ollama](https://ollama.com) | Runs open-weight language models locally with one command, a local API and a model library. | MIT | open\_source |
 | [vLLM](https://vllm.ai) | High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible API. | Apache-2.0 | open\_source |
 
@@ -146,6 +156,7 @@ Everything used to write, test, debug, ship and document software.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | mcp-servers, developer-tools | Apache-2.0 |
 | [ntfy](https://ntfy.sh) | Push notification service you can self-host: publish a message over a request and subscribe from a phone or browser. | self-hosted, developer-tools | Apache-2.0 |
 | [pnpm](https://pnpm.io) | npm-compatible package manager with a content-addressed store and a strict node\_modules layout. | package-management, developer-tools | MIT |
+| [Prism](https://thamaraiselvans2005.github.io/prism) | Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders. | testing, developer-tools | MIT |
 | [pytest](https://pytest.org) | Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem. | testing, developer-tools | MIT |
 | [Resend](https://resend.com) | Transactional email API for developers with React-based templates and delivery logs. | developer-tools, saas | — |
 | [Stagehand](https://stagehand.dev) | Browser automation framework that mixes deterministic Playwright actions with model-driven ones. | browser-agents, developer-tools | MIT |
@@ -229,6 +240,7 @@ Terminal utilities and command-line applications.
 | [ImageMagick](https://imagemagick.org) | Command-line suite for converting, resizing, cropping and compositing images in more than 200 formats. | — | open\_source |
 | [jq](https://jqlang.github.io/jq) | Command-line JSON processor for filtering, transforming and formatting JSON. | MIT | open\_source |
 | [just](https://just.systems) | Command runner that saves project recipes in a Justfile and runs them with tab completion. | CC0-1.0 | open\_source |
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [Lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for staging hunks, resolving conflicts, rebasing and browsing Git history. | MIT | open\_source |
 | [micro](https://micro-editor.github.io) | Terminal editor with familiar keyboard shortcuts, mouse support and a plugin system. | MIT | open\_source |
 | [Neovim](https://neovim.io) | Terminal text editor derived from Vim with Lua configuration, an LSP client and a remote API. | — | open\_source |
@@ -250,6 +262,7 @@ Test runners, fixtures and browser automation.
 | [hyperfine](https://github.com/sharkdp/hyperfine) | Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON. | Apache-2.0 | open\_source |
 | [k6](https://k6.io) | Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud. | AGPL-3.0 | open\_source |
 | [Playwright](https://playwright.dev) | Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen. | Apache-2.0 | open\_source |
+| [Prism](https://thamaraiselvans2005.github.io/prism) | Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders. | MIT | open\_source |
 | [pytest](https://pytest.org) | Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem. | MIT | open\_source |
 | [ShellCheck](https://shellcheck.net) | Static analysis for shell scripts that flags quoting, portability and common logic bugs. | GPL-3.0 | open\_source |
 | [Vitest](https://vitest.dev) | Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode. | MIT | open\_source |
@@ -585,6 +598,7 @@ Online calculators and unit converters.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app) | Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links. | — | free |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 
 ### Browser Utilities
@@ -632,6 +646,10 @@ Sending files directly or through short-lived links.
 
 Tools for building, selling, marketing and running a small company.
 
+| Tool | Description | Categories | Licence |
+|---|---|---|---|
+| [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | mcp-servers, business-startup | — |
+
 ### SaaS Products
 
 Hosted subscription software.
@@ -639,6 +657,7 @@ Hosted subscription software.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [Baserow](https://baserow.io) | Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment. | MIT | open\_source |
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Cal.com](https://cal.com) | Scheduling infrastructure with booking pages, calendar sync and a self-hostable server. | MIT | open\_source |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
 | [Mintlify](https://mintlify.com) | Hosted documentation platform that generates API references from OpenAPI and MDX content. | — | freemium |
@@ -662,6 +681,7 @@ Campaign tools, email marketing and landing pages.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source |
@@ -723,6 +743,14 @@ Connecting apps and automating steps.
 |---|---|---|---|
 | [Activepieces](https://activepieces.com) | MIT-licensed workflow automation with pieces for common SaaS tools and an AI step. | MIT | open\_source |
 | [n8n](https://n8n.io) | Node-based workflow automation that connects APIs and can call models, runnable self-hosted or as a hosted service. | Sustainable Use License | freemium |
+
+### E-commerce
+
+Storefronts, payments and product catalogues.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app) | Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links. | — | free |
 
 ## Privacy and Security
 
@@ -814,11 +842,16 @@ Servers exposing tools and data to MCP clients.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium |
+| [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source |
+| [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | — | unknown |
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |
@@ -884,6 +917,7 @@ Publicly available APIs with free tiers.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source |
 
 ### Browser Agents
@@ -905,6 +939,7 @@ Registries and indexes of tools, servers and APIs.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source |

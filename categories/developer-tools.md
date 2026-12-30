@@ -2,7 +2,7 @@
 
 Everything used to write, test, debug, ship and document software.
 
-15 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+16 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Everything used to write, test, debug, ship and document software.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source | unknown |
 | [ntfy](https://ntfy.sh) | Push notification service you can self-host: publish a message over a request and subscribe from a phone or browser. | Apache-2.0 | open\_source | yes |
 | [pnpm](https://pnpm.io) | npm-compatible package manager with a content-addressed store and a strict node\_modules layout. | MIT | open\_source | unknown |
+| [Prism](https://thamaraiselvans2005.github.io/prism) | Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders. | MIT | open\_source | unknown |
 | [pytest](https://pytest.org) | Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem. | MIT | open\_source | unknown |
 | [Resend](https://resend.com) | Transactional email API for developers with React-based templates and delivery logs. | — | freemium | unknown |
 | [Stagehand](https://stagehand.dev) | Browser automation framework that mixes deterministic Playwright actions with model-driven ones. | MIT | open\_source | unknown |

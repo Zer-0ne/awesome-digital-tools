@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2026-12-29. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2026-12-30. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -48,6 +48,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Terminal pair-programming tool that edits files in a Git repository and commits changes with model-written messages.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## Altworthy
+- id: altworthy
+- website: https://altworthy.com
+- repository: https://github.com/robertkeus/altworthy-mcp
+- categories: tool-registries, mcp-servers
+- summary: People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
 
 ## AnythingLLM
 - id: anythingllm
@@ -192,6 +201,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: API client that keeps collections as plain files on disk instead of syncing them to a cloud account.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## BulkPublish
+- id: bulkpublish
+- website: https://bulkpublish.com
+- repository: https://github.com/bulkpublish/bulkpublish-ai-toolkit
+- categories: marketing, mcp-servers, saas
+- summary: Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics.
+- pricing: freemium; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Bun
 - id: bun
@@ -489,6 +507,24 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Duplicate file finder with fuzzy matching modes for music, pictures and documents.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
+
+## EU EPR Cost Calculator
+- id: eu-epr-cost-calculator
+- website: https://eu-epr-cost-calculator-azure.vercel.app
+- repository: none
+- categories: calculators, ecommerce
+- summary: Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: False; MCP: False
+- verification: maintainer_submitted as of 2026-12-30
+
+## Eventtia MCP
+- id: eventtia-mcp
+- website: https://eventtia.com/mcp-server
+- repository: https://github.com/Eventtia/connect-mcp-server
+- categories: mcp-servers, business-startup
+- summary: Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.
+- pricing: unknown; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Excalidraw
 - id: excalidraw
@@ -868,6 +904,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## Keenable
+- id: keenable
+- website: https://keenable.ai
+- repository: https://github.com/keenableai/keenable-sdk
+- categories: public-apis, mcp-servers, cli-tools
+- summary: Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
 ## KeePassXC
 - id: keepassxc
 - website: https://keepassxc.org
@@ -1002,6 +1047,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Trims video and audio losslessly at keyframes without re-encoding, with a waveform timeline.
 - pricing: open_source; licence: GPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
+
+## MartLLM
+- id: martllm
+- website: https://martllm.com
+- repository: none
+- categories: llm-infrastructure, ai-video, ai-image, mcp-servers
+- summary: Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents.
+- pricing: paid; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Matomo
 - id: matomo
@@ -1335,6 +1389,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Framework for running linters, formatters and custom hooks automatically before each commit.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## Prism
+- id: prism
+- website: https://thamaraiselvans2005.github.io/prism
+- repository: https://github.com/ThamaraiselvanS2005/prism
+- categories: testing, developer-tools
+- summary: Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Privacy Badger
 - id: privacy-badger

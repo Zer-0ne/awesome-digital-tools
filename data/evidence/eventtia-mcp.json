@@ -1,0 +1,134 @@
+{
+ "id": "eventtia-mcp",
+ "fetched_at": "2026-12-30",
+ "website": {
+  "url": "https://eventtia.com/mcp-server",
+  "status": 200,
+  "final_url": "https://www.eventtia.com/mcp-server/",
+  "title": "Eventtia MCP Server | Build Your Own AI Assistant for Events"
+ },
+ "github": {
+  "full_name": "Eventtia/connect-mcp-server",
+  "license": "MIT",
+  "license_raw": "MIT License",
+  "archived": false,
+  "stars": 0,
+  "pushed_at": "2026-12-04",
+  "topics": [
+   "ai",
+   "event-management",
+   "eventtia",
+   "gemini-cli-extension",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "remote-mcp"
+  ],
+  "homepage": "https://www.eventtia.com/mcp-server/",
+  "description": "Official docs for Eventtia's hosted remote MCP server: manage events, attendees and check-ins from any AI assistant.",
+  "is_template": false,
+  "language": null
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "description",
+  "description.official",
+  "integrations.mcp",
+  "integrations.mcp_endpoint",
+  "integrations.api",
+  "privacy.account_required",
+  "limitations",
+  "self_hosted",
+  "open_source",
+  "pricing.limitations",
+  "website"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-30",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "quote": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "description.official",
+    "supported": true,
+    "quote": "The Eventtia MCP Server is Eventtia's official remote",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "The Eventtia MCP Server is Eventtia's official remote",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp_endpoint",
+    "supported": true,
+    "quote": "https://connect-mcp.eventtia.com/mcp",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "It exposes **51 tools** (26 read, 22 write, 3 delete) built on top of the Eventtia REST API.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "privacy.account_required",
+    "supported": true,
+    "quote": "Users sign in with **their own Eventtia account**.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "limitations",
+    "supported": true,
+    "quote": "The server uses **OAuth 2.1** with **PKCE (S256)** and **dynamic client registration**.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "self_hosted",
+    "supported": true,
+    "quote": "The Eventtia MCP Server is a hosted service operated by Eventtia, so there is nothing to install or run.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "open_source",
+    "supported": true,
+    "quote": "This repository contains documentation only.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.limitations",
+    "supported": true,
+    "quote": "The server is included in every Eventtia plan at no extra cost.",
+    "source": "https://github.com/Eventtia/connect-mcp-server",
+    "kind": "quote"
+   },
+   {
+    "claim": "website",
+    "supported": true,
+    "quote": "Eventtia MCP Server | Build Your Own AI Assistant for Events",
+    "source": "https://eventtia.com/mcp-server",
+    "kind": "quote"
+   }
+  ],
+  "unsupported": [
+   "pricing.model (left unknown: no published price for the MCP server itself)"
+  ]
+ },
+ "notes": "Vendor-submitted listing (maintainer_affiliation true). The linked repository is documentation only under MIT; the MCP server itself is a hosted service with no installable source, so license stays null and open_source false. Pricing model left unknown: the service is included in every Eventtia plan at no extra cost."
+}

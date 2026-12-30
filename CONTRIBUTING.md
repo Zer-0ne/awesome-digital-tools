@@ -7,14 +7,14 @@ Thank you for adding to the directory. Two paths, pick either.
 Open **[Submit a tool](https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml)** and fill
 five fields: name, website, description, category, and whether you are the maintainer. The rest is optional.
 
-A workflow turns your issue into `data/tools/<id>.json` and runs the validator. The bot comments with
-one of three outcomes:
+A workflow pre-checks your issue with the validator and the bot comments with one of three outcomes:
 
-- **ready** — a maintainer will review it; a pull request is opened for you and linked here;
+- **looks ready** — the comment shows the parsed `data/tools/<id>.json` entry; **you** then open the
+  pull request (fork → add the file → PR; the GitHub web editor works, no local Git needed);
 - **needs changes** — the comment lists the exact fields to fix, each with the reason;
 - **not eligible** — the policy below explains which rule applies.
 
-You do not need to fork, clone or run anything.
+We do **not** add listings or open a pull request on someone else's behalf — the submitter opens the PR.
 
 ## Path 2 — a pull request
 

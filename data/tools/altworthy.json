@@ -1,0 +1,77 @@
+{
+ "$schema_version": "1.0.0",
+ "id": "altworthy",
+ "name": "Altworthy",
+ "description": "People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources.",
+ "website": "https://altworthy.com",
+ "repository": "https://github.com/robertkeus/altworthy-mcp",
+ "documentation": "https://altworthy.com/agents",
+ "categories": [
+  "tool-registries",
+  "mcp-servers"
+ ],
+ "tags": [
+  "software-alternatives",
+  "ownership"
+ ],
+ "capabilities": [
+  "search",
+  "mcp-server"
+ ],
+ "use_cases": [
+  "research"
+ ],
+ "supported_platforms": [
+  "web",
+  "api"
+ ],
+ "pricing": {
+  "model": "free",
+  "free_plan": true,
+  "price": null,
+  "currency": null,
+  "limitations": [
+   "MCP lookups return up to 1,000 products per day per person or address."
+  ]
+ },
+ "open_source": false,
+ "license": null,
+ "self_hosted": false,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": false,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": "https://altworthy.com/agents",
+  "mcp": true,
+  "mcp_endpoint": "https://altworthy.com/mcp",
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Submitting a product or correction and checking submission status require OAuth.",
+  "Makers can pay for clearly labeled placements."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-30",
+  "sources": [
+   "https://altworthy.com",
+   "https://altworthy.com/agents",
+   "https://altworthy.com/pricing",
+   "https://github.com/robertkeus/altworthy-mcp"
+  ],
+  "checked_by": null,
+  "notes": "The public repository contains connection instructions and client settings. The server is hosted. All ten lookup tools are available without signing in."
+ },
+ "submitted_by": "robertkeus",
+ "maintainer_affiliation": true,
+ "added_at": "2026-12-30",
+ "updated_at": "2026-12-30",
+ "status": "active"
+}

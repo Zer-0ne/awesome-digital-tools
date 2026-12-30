@@ -27,31 +27,31 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**209 reviewed tools** · 169 open source · 73 self-hostable · 10 free to use · 7 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**216 reviewed tools** · 170 open source · 73 self-hostable · 12 free to use · 12 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
-| [Artificial Intelligence](categories/artificial-intelligence.md) | 49 | AI assistants, agents, generators, local models and the infrastructure around them. |
-| [Developer Tools](categories/developer-tools.md) | 125 | Everything used to write, test, debug, ship and document software. |
+| [Artificial Intelligence](categories/artificial-intelligence.md) | 52 | AI assistants, agents, generators, local models and the infrastructure around them. |
+| [Developer Tools](categories/developer-tools.md) | 128 | Everything used to write, test, debug, ship and document software. |
 | [Infrastructure](categories/infrastructure.md) | 93 | Self-hosting, containers, databases, observability and deployment. |
-| [Everyday Digital Tools](categories/everyday-tools.md) | 40 | Practical utilities for documents, media and files — mostly free, many browser-based. |
-| [Business and Startup Tools](categories/business-startup.md) | 29 | Tools for building, selling, marketing and running a small company. |
+| [Everyday Digital Tools](categories/everyday-tools.md) | 41 | Practical utilities for documents, media and files — mostly free, many browser-based. |
+| [Business and Startup Tools](categories/business-startup.md) | 33 | Tools for building, selling, marketing and running a small company. |
 | [Privacy and Security](categories/privacy-security.md) | 23 | Encryption, authentication, auditing and tools that keep data on your device. |
-| [Agent Ecosystem](categories/agent-ecosystem.md) | 40 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
+| [Agent Ecosystem](categories/agent-ecosystem.md) | 47 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 42 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 209 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 216 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
+- [Prism](data/tools/prism.json) — Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags c
+- [MartLLM](data/tools/martllm.json) — Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with
+- [Keenable](data/tools/keenable.json) — Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdo
+- [Eventtia MCP](data/tools/eventtia-mcp.json) — Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins
+- [EU EPR Cost Calculator](data/tools/eu-epr-cost-calculator.json) — Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping p
+- [BulkPublish](data/tools/bulkpublish.json) — Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shar
+- [Altworthy](data/tools/altworthy.json) — People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Ea
 - [BestJSON](data/tools/bestjson.json) — Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original n
-- [yq](data/tools/yq.json) — Command-line YAML, JSON and XML processor with jq-style syntax.
-- [whisper.cpp](data/tools/whisper-cpp.json) — C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.
-- [vLLM](data/tools/vllm.json) — High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible
-- [uv](data/tools/uv.json) — Python package and project manager written in Rust with lockfiles, virtualenvs and managed interpreters.
-- [uBlock Origin](data/tools/ublock-origin.json) — Wide-spectrum content blocker for browsers that blocks ads, trackers and malware domains using filter lists.
-- [tokei](data/tools/tokei.json) — Counts lines of code, comments and blank lines by language across a repository.
-- [tldraw](data/tools/tldraw.json) — Infinite-canvas whiteboard with an embeddable SDK for building custom drawing apps.
 
 ### Collections with a stated criterion
 
