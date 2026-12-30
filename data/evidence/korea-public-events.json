@@ -1,0 +1,100 @@
+{
+  "id": "korea-public-events",
+  "fetched_at": "2026-12-30",
+  "website": {
+    "url": "https://maldives7700-commits.github.io",
+    "status": 200,
+    "final_url": "https://maldives7700-commits.github.io",
+    "title": "공공기관 경품 이벤트 모음 — 대한민국 공공기관·지자체 퀴즈·설문·경품 (2026-12-30)"
+  },
+  "github": null,
+  "license_source": "https://maldives7700-commits.github.io/openapi.json",
+  "claims_supported": [
+    "website",
+    "documentation",
+    "integrations.api",
+    "pricing.free",
+    "no_signup",
+    "supported_platforms",
+    "use_cases",
+    "license"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-30",
+    "claims": [
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "공공기관 경품 이벤트 모음 — 대한민국 공공기관·지자체 퀴즈·설문·경품 (2026-12-30)",
+        "source": "https://maldives7700-commits.github.io/",
+        "kind": "metadata"
+      },
+      {
+        "claim": "documentation",
+        "supported": true,
+        "quote": "\"openapi\": \"3.1.0\"",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.api",
+        "supported": true,
+        "quote": "대한민국 공공기관·지자체 경품 이벤트와 생활·AI 개발 가이드를 빌드 시점에 정적 JSON으로 구운 무료 공개 API입니다. 인증이 없고 GitHub Pages 가 CORS(* )를 허용합니다.",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free",
+        "supported": true,
+        "quote": "빌드 시점에 정적 JSON으로 구운 무료 공개 API입니다.",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "인증이 없고 GitHub Pages 가 CORS(* )를 허용합니다.",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "<meta property=\"og:type\" content=\"website\">",
+        "source": "https://maldives7700-commits.github.io/",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "\"servers\": [\n    {\n      \"url\": \"https://maldives7700-commits.github.io\"\n    }\n  ],",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      },
+      {
+        "claim": "use_cases",
+        "supported": true,
+        "quote": "대한민국 공공기관·지자체가 여는 퀴즈·설문·투표·공모 경품 이벤트를 마감일·경품·당첨 인원·참여 조건·확인된 정답과 함께 정리한 목록입니다.",
+        "source": "https://maldives7700-commits.github.io/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "license",
+        "supported": true,
+        "quote": "구조화 데이터 메타데이터·편집물은 CC BY 4.0 라이선스이고",
+        "source": "https://maldives7700-commits.github.io/openapi.json",
+        "kind": "quote"
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 9,
+      "supported": 9,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 0
+    }
+  }
+}
