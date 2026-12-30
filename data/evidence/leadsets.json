@@ -1,0 +1,186 @@
+{
+ "id": "leadsets",
+ "fetched_at": "2026-12-30",
+ "website": {
+  "url": "https://leadsets.ai",
+  "status": 200,
+  "final_url": "https://www.leadsets.ai/",
+  "title": "Leadsets: B2B Contact Data API and MCP Server for AI Agents"
+ },
+ "github": {
+  "full_name": "leadsets/leadsets-mcp",
+  "license": "MIT",
+  "archived": false,
+  "stars": 0,
+  "pushed_at": "2026-12-07",
+  "topics": [
+   "ai-agents",
+   "b2b-data",
+   "chatgpt",
+   "claude",
+   "cursor",
+   "data-enrichment",
+   "email-verification",
+   "gemini-cli-extension",
+   "lead-generation",
+   "leadsets",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "remote-mcp",
+   "sales",
+   "sales-prospecting"
+  ],
+  "homepage": "https://www.leadsets.ai/docs/mcp",
+  "description": "Leadsets remote MCP server: give Claude, ChatGPT, Cursor and any MCP client B2B people and company search, enrichment, email verification and website scraping.",
+  "is_template": false,
+  "language": null
+ },
+ "license_source": "github-api",
+ "claims_supported": [
+  "description",
+  "website",
+  "documentation",
+  "integrations.api",
+  "integrations.api_documentation",
+  "integrations.mcp",
+  "integrations.mcp_endpoint",
+  "pricing.freemium",
+  "pricing.free_plan",
+  "categories"
+ ],
+ "claims_unsupported": [],
+ "verification_status": "maintainer_submitted",
+ "verification_pass_2": {
+  "checked_at": "2026-12-30",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "quote": "B2B contact data for AI agents. Search people and companies, enrich records and verify work emails over MCP or REST.",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "website",
+    "supported": true,
+    "quote": "Leadsets: B2B Contact Data API and MCP Server for AI Agents",
+    "source": "https://www.leadsets.ai/",
+    "kind": "quote"
+   },
+   {
+    "claim": "documentation",
+    "supported": true,
+    "quote": "Leadsets is a remote MCP server. Add one URL to your client and your agent gets eight data tools.",
+    "source": "https://www.leadsets.ai/docs/mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp",
+    "supported": true,
+    "quote": "Remote MCP server: https://mcp.leadsets.ai",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.mcp_endpoint",
+    "supported": true,
+    "quote": "https://mcp.leadsets.ai",
+    "source": "https://www.leadsets.ai/docs/mcp",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "quote": "REST API: https://api.leadsets.ai/v1, with TypeScript and Python SDKs.",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "integrations.api_documentation",
+    "supported": true,
+    "quote": "Use it through MCP or the REST API.",
+    "source": "https://www.leadsets.ai/docs",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "quote": "Leadsets has four flat monthly plans: Solo $29, Pro $99, Team $399 and Max $999.",
+    "source": "https://www.leadsets.ai/pricing",
+    "kind": "quote"
+   },
+   {
+    "claim": "pricing.free_plan",
+    "supported": true,
+    "quote": "Free plan: 1,000 free enrichments plus 100 free search records, no card.",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "kind": "quote"
+   },
+   {
+    "claim": "categories",
+    "supported": true,
+    "quote": "Listed as a remote MCP server with eight data tools; category mcp-servers.",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "kind": "metadata"
+   }
+  ],
+  "unsupported": []
+ },
+ "verification_pass_3": {
+  "checked_at": "2026-12-30",
+  "method": "Maintainer check of the data-only PR against the live site (root, /docs, /docs/mcp, /pricing, /llms.txt) and the public connection-guide repository at 2026-12-30.",
+  "claims": [
+   {
+    "claim": "description",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "quote": "B2B contact data for AI agents. Search people and companies, enrich records and verify work emails over MCP or REST."
+   },
+   {
+    "claim": "integrations.mcp_endpoint",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/docs/mcp",
+    "quote": "https://mcp.leadsets.ai"
+   },
+   {
+    "claim": "integrations.api",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "quote": "REST API: https://api.leadsets.ai/v1, with TypeScript and Python SDKs."
+   },
+   {
+    "claim": "pricing.freemium",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/pricing",
+    "quote": "Leadsets has four flat monthly plans: Solo $29, Pro $99, Team $399 and Max $999."
+   },
+   {
+    "claim": "pricing.free_plan",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/llms.txt",
+    "quote": "Free plan: 1,000 free enrichments plus 100 free search records, no card."
+   },
+   {
+    "claim": "documentation",
+    "supported": true,
+    "kind": "quote",
+    "source": "https://www.leadsets.ai/docs/mcp",
+    "quote": "Leadsets is a remote MCP server. Add one URL to your client and your agent gets eight data tools."
+   }
+  ],
+  "unconfirmed": [],
+  "structural_claims_not_counted": [],
+  "totals": {
+   "claims": 6,
+   "supported": 6,
+   "unconfirmed": 0
+  }
+ },
+ "notes": "Hosted service; the public repository holds connection guides only (no server code to run). Free plan is 1,000 enrichments plus 100 search records, lifetime; paid plans from $29/month."
+}
