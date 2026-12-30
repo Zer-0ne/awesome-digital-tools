@@ -1,0 +1,81 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "prism",
+  "name": "Prism",
+  "description": "Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders.",
+  "website": "https://thamaraiselvans2005.github.io/prism",
+  "repository": "https://github.com/ThamaraiselvanS2005/prism",
+  "documentation": "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md",
+  "categories": [
+    "testing",
+    "developer-tools"
+  ],
+  "tags": [
+    "translation",
+    "accessibility",
+    "i18n",
+    "playwright"
+  ],
+  "capabilities": [
+    "testing",
+    "cli-access",
+    "offline-use",
+    "local-processing"
+  ],
+  "use_cases": [
+    "testing"
+  ],
+  "supported_platforms": [
+    "web",
+    "windows",
+    "linux",
+    "cli"
+  ],
+  "pricing": {
+    "model": "open_source",
+    "free_plan": null,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": true,
+  "license": "MIT",
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": true,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": null,
+    "api_documentation": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Public beta (0.5.0): website mode does not run page scripts and only accepts public HTTPS pages with same-origin assets; check the screenshot before trusting results.",
+    "Local JSON comparison accepts UTF-8 files up to 1 MiB each; complex ICU messages and plural forms require manual review.",
+    "Headless CI checks need Node.js 22 or newer, and automated checks are not WCAG certification."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+      "https://thamaraiselvans2005.github.io/prism",
+      "https://github.com/ThamaraiselvanS2005/prism",
+      "https://github.com/ThamaraiselvanS2005/prism/blob/main/docs/TRANSLATION-CI.md"
+    ],
+    "checked_by": "verification-pass-3",
+    "notes": "pass 3: non-null claims quoted from the Prism homepage and repository README/docs; maintainer_submitted kept for an affiliated self-submission."
+  },
+  "submitted_by": "ThamaraiselvanS2005",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "status": "active"
+}

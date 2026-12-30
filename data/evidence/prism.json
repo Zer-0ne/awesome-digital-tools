@@ -1,0 +1,180 @@
+{
+  "id": "prism",
+  "fetched_at": "2026-12-30",
+  "website": {
+    "url": "https://thamaraiselvans2005.github.io/prism",
+    "status": 200,
+    "final_url": "https://thamaraiselvans2005.github.io/prism/",
+    "title": "Will the checkout label fit? · Prism",
+    "error": "",
+    "elapsed_ms": 240
+  },
+  "github": {
+    "full_name": "ThamaraiselvanS2005/prism",
+    "description": "Local accessibility and localization testing with Playwright and axe-core. Find clipped translations at 200% text size, trace keyboard focus and compare two reports offline.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "accessibility",
+      "accessibility-testing",
+      "axe-core",
+      "i18n",
+      "internationalization",
+      "javascript",
+      "keyboard-navigation",
+      "localization",
+      "playwright",
+      "regression-testing",
+      "right-to-left",
+      "tamil",
+      "visual-testing"
+    ],
+    "archived": false,
+    "default_branch": "main"
+  },
+  "license_source": "https://github.com/ThamaraiselvanS2005/prism/blob/main/LICENSE",
+  "claims_supported": [
+    "no_signup",
+    "offline_support",
+    "integrations.cli",
+    "privacy.local_processing",
+    "privacy.account_required",
+    "privacy.data_collection",
+    "pricing.open_source",
+    "open_source"
+  ],
+  "claims_unsupported": [],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-30",
+    "claims": [
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "No npm install, account or API key needed.",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "offline_support",
+        "supported": true,
+        "quote": "Turn on airplane mode and reopen Prism. Try the five checkout labels or compare two local translation JSON files (up to 1 MiB each). The app caches only its page, manifest and icons. Files stay on your device.",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "integrations.cli",
+        "supported": true,
+        "quote": "Use Node.js 22 or newer from the repository root. No browser, npm install, service or login is needed for this command.",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/docs/TRANSLATION-CI.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "quote": "Selected JSON files stay in this tab. No uploads or analytics. GitHub Pages logs visits for security.",
+        "source": "https://thamaraiselvans2005.github.io/prism",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "No npm install, account or API key needed.",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "quote": "Selected JSON files stay in this tab. No uploads or analytics. GitHub Pages logs visits for security.",
+        "source": "https://thamaraiselvans2005.github.io/prism",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.open_source",
+        "supported": true,
+        "quote": "Prism is MIT-licensed. Local checks have no monthly scan quota and require no credit card or account.",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "kind": "quote"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "quote": "license=MIT repository=https://github.com/ThamaraiselvanS2005/prism",
+        "source": "https://github.com/ThamaraiselvanS2005/prism",
+        "kind": "metadata"
+      }
+    ],
+    "unsupported": []
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-30",
+    "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+    "claims": [
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "quote": "No npm install, account or API key needed."
+      },
+      {
+        "claim": "offline_support",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "quote": "Turn on airplane mode and reopen Prism. Try the five checkout labels or compare two local translation JSON files (up to 1 MiB each). The app caches only its page, manifest and icons. Files stay on your device."
+      },
+      {
+        "claim": "integrations.cli",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/docs/TRANSLATION-CI.md",
+        "quote": "Use Node.js 22 or newer from the repository root. No browser, npm install, service or login is needed for this command."
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://thamaraiselvans2005.github.io/prism",
+        "quote": "Selected JSON files stay in this tab. No uploads or analytics. GitHub Pages logs visits for security."
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "quote": "No npm install, account or API key needed."
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://thamaraiselvans2005.github.io/prism",
+        "quote": "Selected JSON files stay in this tab. No uploads or analytics. GitHub Pages logs visits for security."
+      },
+      {
+        "claim": "pricing.open_source",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://raw.githubusercontent.com/ThamaraiselvanS2005/prism/main/README.md",
+        "quote": "Prism is MIT-licensed. Local checks have no monthly scan quota and require no credit card or account."
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "kind": "metadata",
+        "source": "https://github.com/ThamaraiselvanS2005/prism",
+        "quote": "license=MIT repository=https://github.com/ThamaraiselvanS2005/prism"
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 8,
+      "supported": 8,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 8
+    }
+  }
+}
