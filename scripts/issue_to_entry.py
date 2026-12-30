@@ -82,6 +82,44 @@ def parse_issue_body(body: str) -> dict[str, str]:
     return out
 
 
+MAX_LIMIT_CHARS = 200
+MAX_LIMIT_ITEMS = 8
+
+
+def split_limitations(value: str) -> tuple[list[str], bool]:
+    """Split the free-text Limitations field into schema-sized items.
+
+    The schema caps every item at 200 characters and the array at 8 items. A submitter who
+    writes one paragraph (or one long line) used to produce a single over-long item that
+    failed validation, so break on sentence ends first, then on word boundaries, then hard.
+    Returns (items, truncated) where truncated means items past MAX_LIMIT_ITEMS were dropped.
+    """
+    items: list[str] = []
+    for line in (value or "").splitlines():
+        line = line.strip(" -•\t")
+        if not line:
+            continue
+        buf = ""
+        for sentence in re.split(r"(?<=[.!?])\s+", line):
+            candidate = f"{buf} {sentence}".strip()
+            if len(candidate) <= MAX_LIMIT_CHARS:
+                buf = candidate
+                continue
+            if buf:
+                items.append(buf)
+            sentence = sentence.strip()
+            while len(sentence) > MAX_LIMIT_CHARS:
+                cut = sentence.rfind(" ", 0, MAX_LIMIT_CHARS + 1)
+                if cut <= 0:
+                    cut = MAX_LIMIT_CHARS
+                items.append(sentence[:cut].strip())
+                sentence = sentence[cut:].strip()
+            buf = sentence
+        if buf:
+            items.append(buf)
+    return items[:MAX_LIMIT_ITEMS], len(items) > MAX_LIMIT_ITEMS
+
+
 def yn(value: str) -> bool | None:
     low = (value or "").strip().lower()
     if low.startswith("yes"):
@@ -142,7 +180,12 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
     repo = fields.get("repository", "").strip() or None
     doc = fields.get("documentation", "").strip() or None
     sources = [u for u in [website, repo, doc] if u]
-    limits = [l.strip(" -•\t") for l in fields.get("limitations", "").splitlines() if l.strip(" -•\t")]
+    limits, dropped_limits = split_limitations(fields.get("limitations", ""))
+    if dropped_limits:
+        problems.append(
+            f"Limitations were cut to the first {MAX_LIMIT_ITEMS} items of {MAX_LIMIT_CHARS} characters; "
+            "shorten the Limitations field."
+        )
     affiliation = "yes" in fields.get("affiliation", "").lower() or "maintainer" in fields.get("affiliation", "").lower()
 
     entry = {
@@ -191,6 +234,18 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
     existing = adt.TOOLS_DIR / f"{slug}.json"
     if existing.exists():
         problems.append(f"A listing with id '{slug}' already exists. Use the 'Update an existing tool' form instead.")
+    # The form is free text, so anything the schema rejects (an over-long description,
+    # for example) has to surface here as a problem instead of in a parsed snippet the
+    # submitter is told to paste verbatim.
+    if not problems:
+        try:
+            from validate import validate_entry  # local import: validate needs jsonschema
+        except ImportError:
+            validate_entry = None
+        if validate_entry is not None:
+            for finding in validate_entry(entry, known, vocab):
+                if finding.get("code") == "schema.invalid":
+                    problems.append(f"{finding.get('field')}: {finding.get('message')}")
     return entry, problems
 
 
