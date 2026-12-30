@@ -23,7 +23,8 @@ change: the scripts these workflows call are already committed and tested.
 
 | File | Trigger | What it does |
 |---|---|---|
-| `validate.yml` | PR, push to main, manual | validate every listing, rebuild exports/generate/site, fail on drift, run the 69 tests, lint markdown |
+| `validate.yml` | PR, push to main, manual | validate every listing, rebuild exports/generate/site, report drift (informational), run the 129 unit tests, lint markdown |
+| `regenerate.yml` | push to main, manual | after a data-only merge, rebuild exports/generated files/site and commit the drift back to main as `chore(catalogue): regenerate exports/site after merge` (commits pushed with the workflow token do not retrigger workflows) |
 | `pr-check.yml` | PR touching `data/`, `collections/`, `comparisons/` | validate only the changed listing files |
 | `submission.yml` | issue opened with the `submission` label | parse the issue form into `data/tools/<id>.json`, validate, comment, open a PR |
 | `links.yml` | Mondays 04:17 UTC, manual | run the SSRF-safe link checker, upload `reports/link-check.json`, write a step summary |
