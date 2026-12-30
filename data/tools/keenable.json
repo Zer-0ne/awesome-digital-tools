@@ -1,0 +1,91 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "keenable",
+  "name": "Keenable",
+  "description": "Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP.",
+  "website": "https://keenable.ai",
+  "repository": "https://github.com/keenableai/keenable-sdk",
+  "documentation": "https://docs.keenable.ai",
+  "categories": [
+    "public-apis",
+    "mcp-servers",
+    "cli-tools"
+  ],
+  "tags": [
+    "web-search",
+    "page-fetch",
+    "markdown",
+    "ai-agents",
+    "mcp",
+    "python",
+    "typescript"
+  ],
+  "capabilities": [
+    "search",
+    "mcp-server",
+    "cli-access"
+  ],
+  "use_cases": [
+    "research",
+    "web-scraping",
+    "agent-orchestration"
+  ],
+  "supported_platforms": [
+    "api",
+    "cli",
+    "macos",
+    "linux",
+    "windows"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Free monthly allowance with an API key; requests beyond it are prepaid. See the pricing documentation."
+    ]
+  },
+  "open_source": null,
+  "license": null,
+  "self_hosted": null,
+  "no_signup": true,
+  "offline_support": false,
+  "privacy": {
+    "local_processing": false,
+    "account_required": false,
+    "data_collection": "unknown"
+  },
+  "integrations": {
+    "api": true,
+    "api_documentation": "https://docs.keenable.ai/api-reference",
+    "mcp": true,
+    "mcp_endpoint": "https://api.keenable.ai/mcp",
+    "cli": true,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "The search service is hosted; the official SDKs, CLI and MCP stdio bridge are MIT-licensed.",
+    "Keyed and keyless requests are both logged on the default data policy; only Enterprise zero data retention differs."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+      "https://docs.keenable.ai",
+      "https://github.com/keenableai/keenable-sdk",
+      "https://github.com/keenableai/keenable-cli",
+      "https://github.com/keenableai/keenable-mcp",
+      "https://docs.keenable.ai/pricing",
+      "https://docs.keenable.ai/data-privacy"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by a Keenable engineer who maintains its third-party integrations."
+  },
+  "submitted_by": "KGKallasmaa",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "status": "active"
+}
