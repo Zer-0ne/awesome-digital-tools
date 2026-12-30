@@ -112,10 +112,22 @@ def build_entry(fields: dict[str, str], author: str) -> tuple[dict, list[str]]:
     if not cats:
         problems.append("Pick at least one category.")
     raw_platforms = fields.get("platforms", "")
-    # checkboxes arrive as "- [x] Linux"; a selected slash label as "Docker / self-hosted"
-    cleaned = re.sub(r"^\s*[-*]\s*(\[[ xX]\]\s*)?", "", raw_platforms, flags=re.M)
-    cleaned = cleaned.replace("/", ",")
-    platforms = [p.strip().lower() for p in re.split(r"[,\n]", cleaned) if p.strip()]
+    # checkboxes arrive as "- [x] Linux"; an unchecked option is "- [ ] macOS" and must be
+    # ignored. A selected slash label arrives as "Docker / self-hosted".
+    platforms: list[str] = []
+    for line in raw_platforms.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        box = re.match(r"^[-*]\s*\[([ xX])\]\s*(.+)$", line)
+        if box:
+            if box.group(1).lower() != "x":
+                continue
+            line = box.group(2)
+        else:
+            line = re.sub(r"^[-*]\s*", "", line)
+        line = line.replace("/", ",")
+        platforms.extend(p.strip().lower() for p in re.split(r"[,\n]", line) if p.strip())
     vocab = adt.vocab_ids()
     tips = [p for p in platforms if p not in vocab["supported_platforms"]]
     if tips:

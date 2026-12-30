@@ -73,6 +73,17 @@ class TestIssueFormRegression(unittest.TestCase):
         self.assertEqual(set(entry["supported_platforms"]), {"linux", "docker", "self-hosted"})
         self.assertNotIn("self_hosted", " ".join(problems))
 
+    def test_unchecked_platform_options_are_ignored(self):
+        import issue_to_entry as I
+        body = ("### Tool name\nExample Tool\n### Website URL\nhttps://x.example.org\n### One-sentence description\n"
+                + ("d" * 80)
+                + "\n### Primary category\ncli-tools\n### Supported platforms\n"
+                  "- [x] Web\n- [ ] Windows\n- [x] CLI\n- [ ] Browser extension\n")
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "tester")
+        self.assertEqual(entry["supported_platforms"], ["web", "cli"])
+        self.assertEqual(problems, [])
+
 
 class TestVerificationIntegrity(unittest.TestCase):
     def test_verified_listings_have_no_structural_only_claims(self):
