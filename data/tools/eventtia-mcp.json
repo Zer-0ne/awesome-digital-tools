@@ -3,9 +3,9 @@
  "id": "eventtia-mcp",
  "name": "Eventtia MCP",
  "description": "Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.",
- "website": "https://www.eventtia.com/mcp-server/",
+ "website": "https://eventtia.com/mcp-server",
  "repository": "https://github.com/Eventtia/connect-mcp-server",
- "documentation": "https://www.eventtia.com/mcp-server/",
+ "documentation": "https://eventtia.com/mcp-server",
  "categories": [
   "mcp-servers",
   "business-startup"
@@ -51,7 +51,7 @@
   "status": "maintainer_submitted",
   "last_checked": "2026-12-30",
   "sources": [
-   "https://www.eventtia.com/mcp-server/",
+   "https://eventtia.com/mcp-server",
    "https://github.com/Eventtia/connect-mcp-server"
   ]
  },
