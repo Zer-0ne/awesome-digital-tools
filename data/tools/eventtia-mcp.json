@@ -1,0 +1,63 @@
+{
+ "$schema_version": "1.0.0",
+ "id": "eventtia-mcp",
+ "name": "Eventtia MCP",
+ "description": "Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.",
+ "website": "https://www.eventtia.com/mcp-server/",
+ "repository": "https://github.com/Eventtia/connect-mcp-server",
+ "documentation": "https://www.eventtia.com/mcp-server/",
+ "categories": [
+  "mcp-servers",
+  "business-startup"
+ ],
+ "tags": [],
+ "capabilities": [
+  "mcp-server"
+ ],
+ "use_cases": [],
+ "supported_platforms": [],
+ "pricing": {
+  "model": "unknown",
+  "free_plan": null,
+  "price": null,
+  "currency": null,
+  "limitations": [
+   "An Eventtia account is required."
+  ]
+ },
+ "open_source": false,
+ "license": null,
+ "self_hosted": false,
+ "no_signup": false,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": null,
+  "mcp": true,
+  "mcp_endpoint": "https://connect-mcp.eventtia.com/mcp",
+  "cli": null,
+  "webhooks": null
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "An Eventtia account is required; sign-in uses OAuth 2.1."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-30",
+  "sources": [
+   "https://www.eventtia.com/mcp-server/",
+   "https://github.com/Eventtia/connect-mcp-server"
+  ]
+ },
+ "submitted_by": "eventtia-tech",
+ "maintainer_affiliation": true,
+ "added_at": "2026-12-30",
+ "updated_at": "2026-12-30",
+ "status": "active"
+}
