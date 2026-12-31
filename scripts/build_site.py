@@ -739,7 +739,7 @@ def build_tool_page(c: Ctx, t: dict[str, Any]) -> str:
     srcs = "".join(f'<li><a href="{e(s)}" rel="noopener">{e(s)}</a></li>' for s in v.get("sources", []))
     warn = ('<div class="callout callout-warn"><p><strong>Archived project.</strong> The repository is archived, so it no '
             'longer receives fixes. Kept here for reference.</p></div>') if t.get("status") == "unmaintained" else ""
-    own = ('<div class="callout"><p><strong>Disclosure:</strong> maintained by the author of this directory. Listed under '
+    own = ('<div class="callout"><p><strong>Disclosure:</strong> submitted by someone affiliated with this tool. Listed under '
            'the same rules and checked the same way as every other entry.</p></div>') if t.get("maintainer_affiliation") else ""
     related = [x for x in c.index.get(t["categories"][0], []) if x["id"] != t["id"]][:3]
     notes = (v.get("notes") or "").replace("site 200", "official site responded HTTP 200")
