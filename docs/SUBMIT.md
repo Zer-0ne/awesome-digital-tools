@@ -1,6 +1,6 @@
 # Submit a tool
 
-Three ways in, fastest first. None of them requires a fork, a backlink or a payment.
+Three ways in, fastest first. None of them requires a local Git setup, a backlink or a payment.
 
 ## 1. The issue form — about two minutes
 
@@ -19,13 +19,14 @@ You need:
 Everything else is optional: repository, documentation, pricing model, licence, platform list, and the
 flags for self-hosting, signup, API, CLI and MCP.
 
-What happens next, automatically:
+What happens next:
 
-1. A workflow parses the issue into `data/tools/<id>.json`.
+1. A workflow parses the issue into the `data/tools/<id>.json` entry.
 2. It runs the schema, duplicate, content-safety and link checks.
-3. It comments with the result. If the entry is valid, a pull request is opened for you and linked in the
-   same comment, so you can watch it get merged.
-4. A maintainer reviews. Target: first response within 72 hours, decision within 7 days.
+3. It comments with the result. If the entry is valid, the comment carries the ready JSON — you open the
+   pull request yourself from it (the GitHub web editor works, no local Git needed). We do not open
+   listing pull requests on someone else's behalf.
+4. A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.
 
 ## 2. A pull request with one JSON file
 

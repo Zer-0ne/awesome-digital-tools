@@ -81,9 +81,9 @@ python3 -m http.server 8000 --directory website
 # http://localhost:8000
 ```
 
-The six GitHub Actions workflows are in [`ci/workflows/`](ci/workflows/) with an installer in
-[`ci/README.md`](ci/README.md): the token used for the first push had no `workflow` scope, and GitHub
-refuses changes under `.github/workflows/**` without it. One `cp` puts them in place.
+The GitHub Actions workflows live in [`.github/workflows/`](.github/workflows/), mirrored in
+[`ci/workflows/`](ci/workflows/) (see [`ci/README.md`](ci/README.md)) because an early push token had
+no `workflow` scope, and GitHub refuses changes under `.github/workflows/**` without it.
 
 ## Browse
 
@@ -96,7 +96,7 @@ refuses changes under `.github/workflows/**` without it. One `cp` puts them in p
 
 ## Submit a tool
 
-The fastest path is a five-field issue form — it generates the entry file for you:
+The fastest path is a five-field issue form — a bot pre-checks it and comments the ready entry; you open the pull request yourself:
 
 ➡️ **[Submit a tool](https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml)**
 

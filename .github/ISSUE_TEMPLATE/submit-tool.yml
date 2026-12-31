@@ -1,5 +1,5 @@
 name: Submit a tool
-description: Add a tool to the directory. Takes about two minutes; a bot turns it into the listing file.
+description: Add a tool to the directory. Takes about two minutes; a bot pre-checks it and comments the ready listing file.
 title: "[Tool] "
 labels: ["submission"]
 body:
@@ -8,6 +8,7 @@ body:
       value: |
         Thanks for contributing. Fill the first five fields and you are done — the rest is optional.
         We never require a backlink, a star or a payment. Review target: first response in 72 hours, decision in 7 days.
+        After the bot's pre-check comments the ready entry, open the pull request yourself — we do not open listing pull requests on someone else's behalf.
   - type: input
     id: tool_name
     attributes:

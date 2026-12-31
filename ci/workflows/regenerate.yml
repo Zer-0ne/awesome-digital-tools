@@ -1,0 +1,55 @@
+name: regenerate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-main
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependency
+        run: python -m pip install --disable-pip-version-check -r requirements-dev.txt
+      - name: Rebuild generated output and commit it when it drifted
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3; do
+            python3 scripts/validate.py
+            python3 scripts/export.py
+            python3 scripts/generate.py
+            python3 scripts/build_site.py
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "Generated output is already up to date."
+              exit 0
+            fi
+            git add -A
+            git -c user.name="github-actions[bot]" \
+                -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                commit -q -m "chore(catalogue): regenerate exports/site after merge"
+            if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main; then
+              echo "Pushed regenerated output to main."
+              exit 0
+            fi
+            echo "main moved while regenerating; retrying on the new head (attempt $attempt)."
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            sleep 5
+          done
+          echo "::error::Could not push regenerated output to main after 3 attempts."
+          exit 1

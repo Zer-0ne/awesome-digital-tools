@@ -85,19 +85,18 @@ class TestWorkflowHardening(unittest.TestCase):
             self.assertGreaterEqual(dropped, checkouts, f"{name}: {checkouts} checkout(s), {dropped} persist-credentials:false")
 
     def test_submission_workflow_separates_privileges(self):
+        """Policy: the issue form only pre-checks and comments; the submitter opens the PR themselves."""
         text = self.texts["submission.yml"]
         self.assertIn("permissions: {}", text)
-        parse_job = text.split("  parse:", 1)[1].split("  publish:", 1)[0]
-        publish_job = text.split("  publish:", 1)[1]
-        self.assertIn("contents: read", parse_job)
-        self.assertNotIn("contents: write", parse_job)
-        self.assertIn("contents: write", publish_job)
+        self.assertNotIn("publish:", text)
+        self.assertIn("contents: read", text)
+        self.assertNotIn("contents: write", text)
         self.assertNotIn("${{ github.event.issue.body }}", text)
-        self.assertIn('--event "$GITHUB_EVENT_PATH"', parse_job)
-        self.assertIn('--event "$GITHUB_EVENT_PATH"', publish_job)
-        # the only write operation is in the second job
-        self.assertNotIn("git push", parse_job)
-        self.assertIn("git push", publish_job)
+        self.assertIn('--event "$GITHUB_EVENT_PATH"', text)
+        # no write operation anywhere in the workflow
+        self.assertNotIn("git push", text)
+        self.assertNotIn("gh pr create", text)
+        self.assertNotIn("contents: write", text)
 
     def test_pr_check_uses_nul_delimited_git_output(self):
         text = self.texts["pr-check.yml"]

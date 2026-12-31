@@ -94,8 +94,8 @@ export default function AboutPage() {
               </li>
               <li>
                 <span className="num">ii.</span>
-                <h3>Parsed into one JSON file</h3>
-                <p>A workflow turns the form into <code>data/tools/&lt;id&gt;.json</code> and opens a pull request.</p>
+                <h3>Parsed into one JSON entry</h3>
+                <p>A workflow parses the form, pre-checks it, and comments the ready <code>data/tools/&lt;id&gt;.json</code> entry; the submitter opens the pull request.</p>
               </li>
               <li>
                 <span className="num">iii.</span>

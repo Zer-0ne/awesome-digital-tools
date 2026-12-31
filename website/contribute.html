@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>How to submit a tool — Awesome Digital Tools</title>
-<meta name="description" content="Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.">
+<meta name="description" content="Submit a tool to the directory in about two minutes: five fields, automated pre-checks in a comment, the ready entry file, and a 72-hour response target.">
 <link rel="canonical" href="https://zer-0ne.github.io/awesome-digital-tools/contribute.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Digital Tools">
 <meta property="og:title" content="How to submit a tool — Awesome Digital Tools">
-<meta property="og:description" content="Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.">
+<meta property="og:description" content="Submit a tool to the directory in about two minutes: five fields, automated pre-checks in a comment, the ready entry file, and a 72-hour response target.">
 <meta property="og:url" content="https://zer-0ne.github.io/awesome-digital-tools/contribute.html">
 <meta property="og:image" content="https://zer-0ne.github.io/awesome-digital-tools/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -45,8 +45,8 @@
   <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li aria-current="page">Home</li><li aria-current="page">Submit a tool</li></ol></nav>
   
 <h1>Submit a tool</h1>
-<p class="lede">Five fields, about two minutes. A bot turns the form into the listing file and tells you what is
-missing before a person looks at it.</p>
+<p class="lede">Five fields, about two minutes. A bot checks the form, comments the ready-to-paste listing file
+and tells you what is missing — then you open the pull request yourself.</p>
 
 <div class="grid-2" style="margin-top:1.5rem">
   <section class="panel">
@@ -70,10 +70,10 @@ missing before a person looks at it.</p>
 
 <h2>What happens next</h2>
 <ol>
-  <li>The form is parsed into <code>data/tools/&lt;id&gt;.json</code> by a workflow.</li>
+  <li>A workflow parses the form and comments the entry as <code>data/tools/&lt;id&gt;.json</code>.</li>
   <li>The validator checks schema, duplicates, URLs, categories and content safety, then comments on your issue.</li>
-  <li>A pull request is opened for you and linked in the same comment.</li>
-  <li>A maintainer reviews. Target: first response within 72 hours, decision within 7 days.</li>
+  <li>You open the pull request yourself — paste the commented entry as <code>data/tools/&lt;id&gt;.json</code> (the GitHub web editor works, no local Git needed). We do not open listing pull requests on someone else's behalf.</li>
+  <li>A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.</li>
 </ol>
 
 <h2>Other ways in</h2>
