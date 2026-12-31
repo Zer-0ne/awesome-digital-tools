@@ -1,0 +1,62 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "fastfaceswap",
+  "name": "FastFaceSwap",
+  "description": "Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live streams, used in the browser, through a Chrome extension with a virtual camera, or in a Windows and macOS desktop app.",
+  "website": "https://fastfaceswap.live",
+  "repository": null,
+  "categories": ["ai-video"],
+  "tags": ["face-swap", "virtual-camera", "live-streaming", "video-calls", "webrtc"],
+  "capabilities": ["video-editing"],
+  "use_cases": ["video-editing", "communication"],
+  "supported_platforms": ["web", "windows", "macos", "browser-extension"],
+  "pricing": {
+    "model": "free_trial",
+    "free_plan": false,
+    "price": "Credit packs from $9.90",
+    "currency": "USD",
+    "limitations": [
+      "New accounts get 18 one-time free credits (60 seconds at 720p or 30 seconds at 1080p) with no credit card.",
+      "1080p, watermark-free output, commercial use and the virtual camera need a purchased credit pack."
+    ]
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": false,
+  "privacy": {
+    "local_processing": false,
+    "account_required": true,
+    "data_collection": "personal_data"
+  },
+  "integrations": {
+    "api": null,
+    "mcp": null,
+    "mcp_endpoint": null,
+    "cli": null,
+    "webhooks": null
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Video is processed on remote GPUs over WebRTC, so an internet connection is required.",
+    "Reference faces go through automated moderation and 18+ consent verification.",
+    "The website loads Microsoft Clarity analytics."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://fastfaceswap.live/pricing",
+      "https://fastfaceswap.live/desktop",
+      "https://fastfaceswap.live/privacy-policy",
+      "https://fastfaceswap.live/acceptable-use-policy"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the FastFaceSwap team (agent-assisted)."
+  },
+  "submitted_by": "fastfaceswap",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "status": "active"
+}
