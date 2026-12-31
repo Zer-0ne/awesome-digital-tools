@@ -1,0 +1,62 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "querylatch",
+  "name": "QueryLatch",
+  "description": "Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged.",
+  "website": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester",
+  "repository": "https://github.com/not1103/querylatch",
+  "categories": [
+    "marketing"
+  ],
+  "tags": [
+    "google ads",
+    "ppc",
+    "negative keywords",
+    "search terms"
+  ],
+  "capabilities": [
+    "local-processing"
+  ],
+  "use_cases": [
+    "marketing",
+    "data-analysis"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "The quick comparison accepts up to 50 searches. The full results for custom searches require an email address."
+    ]
+  },
+  "open_source": false,
+  "license": null,
+  "no_signup": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "personal_data"
+  },
+  "limitations": [
+    "Search campaigns only. The checker does not read live Google Ads settings or measure future revenue."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester",
+      "https://github.com/not1103/querylatch"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the QueryLatch project account. The public repository covers the free report checker."
+  },
+  "submitted_by": "not1103",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "status": "active"
+}
