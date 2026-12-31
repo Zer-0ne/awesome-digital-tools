@@ -51,8 +51,8 @@
 <div class="table-scroll"><table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody><tr><td>Tool name</td><td><code>Acme Notes</code></td></tr><tr><td>Website URL</td><td><code>https://acme.example/notes</code></td></tr><tr><td>One-sentence description</td><td><code>Local-first Markdown notes with a CLI and a web reader.</code></td></tr><tr><td>Primary category</td><td><code>note-taking</code> (from <a href="https://github.com/Zer-0ne/awesome-digital-tools/blob/main/data/categories.json"><code>data/categories.json</code></a>)</td></tr><tr><td>Are you the maintainer?</td><td><code>Yes</code> / <code>No</code></td></tr></tbody></table></div>
 <p>Everything else is optional: repository, documentation, pricing model, licence, platform list, and the flags for self-hosting, signup, API, CLI and MCP.</p>
 <p>What happens next:</p>
-<ol><li>A workflow parses the issue into the <code>data/tools/&lt;id&gt;.json</code> entry.</li><li>It runs the schema, duplicate, content-safety and link checks.</li><li>It comments with the result. If the entry is valid, the comment carries the ready JSON — you open the</li></ol>
-<p>pull request yourself from it (the GitHub web editor works, no local Git needed). We do not open listing pull requests on someone else&#x27;s behalf.</p>
+<ol><li>A workflow parses the issue into the <code>data/tools/&lt;id&gt;.json</code> entry.</li><li>It runs the schema, duplicate, content-safety and link checks.</li><li>It comments with the result. If the entry is valid, the comment carries the ready JSON and a</li></ol>
+<p>one-click link that opens the GitHub editor with <code>data/tools/&lt;id&gt;.json</code> prefilled — paste the JSON, choose <strong>Propose new file</strong> and confirm the pull request yourself (the GitHub web editor works, no local Git needed). We do not open listing pull requests on someone else&#x27;s behalf.</p>
 <ol><li>A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.</li></ol>
 <h2>2. A pull request with one JSON file</h2>
 <pre><code>gh repo fork Zer-0ne/awesome-digital-tools --clone &amp;&amp; cd awesome-digital-tools

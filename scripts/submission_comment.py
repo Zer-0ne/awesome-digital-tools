@@ -8,8 +8,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
+
+REPO = "Zer-0ne/awesome-digital-tools"
 
 
 def esc(value: object, limit: int = 200) -> str:
@@ -34,14 +38,21 @@ def main(argv: list[str] | None = None) -> int:
         lines += ["### Needs changes before review", ""] + [f"- {esc(p)}" for p in problems[:20]]
     else:
         snippet = json.dumps(entry, indent=2, ensure_ascii=False).replace("```", chr(39) * 3)
+        tid = str(entry.get("id") or "")
         lines += ["### Looks ready — open the pull request yourself", "",
                   f"Parsed as `{esc(entry.get('id'), 60)}`: {esc(entry.get('name'))} → {esc(', '.join(entry.get('categories') or []))}.",
                   "",
                   "We do not open listing pull requests on someone's behalf. To get it listed, fork this repo, "
                   "add the file below as `data/tools/<id>.json`, and open a pull request (see CONTRIBUTING.md; "
                   "the GitHub web editor works, no local Git needed):",
-                  "",
-                  "```json",
+                  ""]
+        if re.fullmatch(r"[a-z0-9][a-z0-9-]*", tid):
+            path = quote(f"data/tools/{tid}.json", safe="")
+            new_file = f"https://github.com/{REPO}/new/main?filename={path}"
+            lines += [f"**One-click start:** [create `data/tools/{tid}.json` in the GitHub editor]({new_file}) — "
+                      "paste the JSON below into the file, choose **Propose new file** and confirm the pull request. "
+                      "You stay the author of the PR.", ""]
+        lines += ["```json",
                   snippet,
                   "```",
                   "",

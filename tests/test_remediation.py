@@ -195,6 +195,27 @@ class TestSubmissionComment(unittest.TestCase):
             self.assertNotIn("bad `code`", text)
             self.assertIn("bad 'code' second line 'x'", text)
 
+    def test_ready_comment_has_one_click_new_file_link(self):
+        import submission_comment as C
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d / "r.json").write_text(json.dumps({"problems": [], "entry": {"id": "acme-notes", "name": "Acme Notes",
+                                                                           "categories": ["note-taking"]}}))
+            C.main(["--result", str(d / "r.json"), "--out", str(d / "c.md")])
+            text = (d / "c.md").read_text()
+            self.assertIn("new/main?filename=data%2Ftools%2Facme-notes.json", text)
+            # the submitter still opens the PR; the comment never claims otherwise
+            self.assertIn("We do not open listing pull requests on someone's behalf", text)
+
+    def test_unsafe_id_gets_no_link(self):
+        import submission_comment as C
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d / "r.json").write_text(json.dumps({"problems": [], "entry": {"id": "../evil", "name": "X",
+                                                                           "categories": []}}))
+            C.main(["--result", str(d / "r.json"), "--out", str(d / "c.md")])
+            self.assertNotIn("/new/main", (d / "c.md").read_text())
+
 
 class TestExportGate(unittest.TestCase):
     def setUp(self):
