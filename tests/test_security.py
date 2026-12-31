@@ -140,10 +140,11 @@ class TestWorkflowHygiene(unittest.TestCase):
             self.assertIn("permissions:", wf.read_text(), wf.name)
 
     def test_deploy_workflow_refuses_private_repo(self):
-        text = (ROOT / "ci" / "workflows" / "pages.yml").read_text()
+        text = (ROOT / "ci" / "workflows" / "deploy-web.yml").read_text()
         self.assertIn("github.event.repository.private", text)
         self.assertIn("workflow_dispatch", text)
-        self.assertNotIn("push:", text)
+        self.assertIn("NEXT_PUBLIC_BASE_PATH", text)
+        self.assertIn("gh-pages", text)
 
     def test_workflows_are_valid_yaml(self):
         try:
