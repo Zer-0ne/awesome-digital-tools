@@ -1,0 +1,418 @@
+{
+  "id": "fastfaceswap",
+  "fetched_at": "2026-12-31",
+  "website": {
+    "url": "https://fastfaceswap.live",
+    "status": 200,
+    "final_url": "https://fastfaceswap.live",
+    "title": "Live Face Swap — Free Real-Time AI Webcam | FastFaceSwap"
+  },
+  "github": null,
+  "license_source": null,
+  "claims_supported": [
+    "description",
+    "website",
+    "categories",
+    "supported_platforms",
+    "capabilities",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.price",
+    "pricing.limitations",
+    "no_signup",
+    "privacy.local_processing",
+    "privacy.account_required",
+    "privacy.data_collection",
+    "limitations",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-31",
+    "claims": [
+      {
+        "claim": "description.swap",
+        "supported": true,
+        "quote": "Real-Time Live Face Swap for Video Calls & Streaming Change your face in real time on Zoom, Discord, OBS and Google Meet.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.restyle",
+        "supported": true,
+        "quote": "Live Restyle Examples See 3D feature-film, Japanese cel-shaded anime, hand-painted watercolor, and stop-motion clay styles applied live to your camera.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.platforms",
+        "supported": true,
+        "quote": "Browser preview, Chrome Extension & Desktop virtual cam",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.desktop",
+        "supported": true,
+        "quote": "A live face swap desktop app with a native virtual camera for Windows and macOS (Apple Silicon M1–M4 & Intel)",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "quote": "Start with 60 seconds of free FastSwap Flash credits.",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.price",
+        "supported": true,
+        "quote": "Buy any never-expiring One-Time Credit Pack from $9.90",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.free_credits",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.paid_unlock",
+        "supported": true,
+        "quote": "Any one-time pack (from $9.90) permanently unlocks 1080p HD, watermark-free output & Chrome/Desktop virtual cam",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.commercial_use",
+        "supported": true,
+        "quote": "Watermark-free output · commercial use allowed",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "A live face swap desktop app with a native virtual camera for Windows and macOS (Apple Silicon M1–M4 & Intel)",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms.browser_extension",
+        "supported": true,
+        "quote": "Browser preview, Chrome Extension & Desktop virtual cam",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "quote": "your browser transmits live video frames over encrypted WebRTC directly to our dedicated cloud GPU inference providers",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "When you create an account or purchase credits",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "quote": "Account Information : Email address, display name, profile avatar (when using Google Sign-In), and authentication session cookies.",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.analytics_clarity",
+        "supported": true,
+        "quote": "clarityProjectId:\"zwv51bihpo\"",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.remote_gpu",
+        "supported": true,
+        "quote": "your browser transmits live video frames over encrypted WebRTC directly to our dedicated cloud GPU inference providers",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.moderation",
+        "supported": true,
+        "quote": "We compute a cryptographic SHA-256 fingerprint of uploaded images and run server-enforced automated safety moderation",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.age_consent",
+        "supported": true,
+        "quote": "Mandatory 18+ and likeness authorization attestation recorded prior to live generation.",
+        "source": "https://fastfaceswap.live/acceptable-use-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "quote": "Live Restyle Examples See 3D feature-film, Japanese cel-shaded anime, hand-painted watercolor, and stop-motion clay styles applied live to your camera.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "capabilities",
+        "supported": true,
+        "quote": "Real-Time Live Face Swap for Video Calls & Streaming Change your face in real time on Zoom, Discord, OBS and Google Meet.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "https://fastfaceswap.live returned HTTP 200 with title Live Face Swap — Free Real-Time AI Webcam | FastFaceSwap",
+        "source": "https://fastfaceswap.live",
+        "kind": "metadata"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "quote": "PR author fastfaceswap discloses: \"I'm part of the FastFaceSwap team, so maintainer_affiliation is true and the verification status is maintainer_submitted.\"",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/55",
+        "kind": "metadata"
+      },
+      {
+        "claim": "pricing.free_plan_detail",
+        "supported": true,
+        "quote": "The pricing FAQ describes only a one-time 18-credit sign-up trial (60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro) with no credit card; no recurring free tier is offered.",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "metadata"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "quote": "No public source repository is linked; the product is a closed-source hosted service with Windows/macOS signed installers.",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "metadata"
+      }
+    ],
+    "unsupported": []
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-31",
+    "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+    "claims": [
+      {
+        "claim": "description.swap",
+        "supported": true,
+        "quote": "Real-Time Live Face Swap for Video Calls & Streaming Change your face in real time on Zoom, Discord, OBS and Google Meet.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.restyle",
+        "supported": true,
+        "quote": "Live Restyle Examples See 3D feature-film, Japanese cel-shaded anime, hand-painted watercolor, and stop-motion clay styles applied live to your camera.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.platforms",
+        "supported": true,
+        "quote": "Browser preview, Chrome Extension & Desktop virtual cam",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.desktop",
+        "supported": true,
+        "quote": "A live face swap desktop app with a native virtual camera for Windows and macOS (Apple Silicon M1–M4 & Intel)",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "quote": "Start with 60 seconds of free FastSwap Flash credits.",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.price",
+        "supported": true,
+        "quote": "Buy any never-expiring One-Time Credit Pack from $9.90",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.free_credits",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.paid_unlock",
+        "supported": true,
+        "quote": "Any one-time pack (from $9.90) permanently unlocks 1080p HD, watermark-free output & Chrome/Desktop virtual cam",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations.commercial_use",
+        "supported": true,
+        "quote": "Watermark-free output · commercial use allowed",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "A live face swap desktop app with a native virtual camera for Windows and macOS (Apple Silicon M1–M4 & Intel)",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms.browser_extension",
+        "supported": true,
+        "quote": "Browser preview, Chrome Extension & Desktop virtual cam",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "quote": "your browser transmits live video frames over encrypted WebRTC directly to our dedicated cloud GPU inference providers",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "When you create an account or purchase credits",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "quote": "Account Information : Email address, display name, profile avatar (when using Google Sign-In), and authentication session cookies.",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.analytics_clarity",
+        "supported": true,
+        "quote": "clarityProjectId:\"zwv51bihpo\"",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.remote_gpu",
+        "supported": true,
+        "quote": "your browser transmits live video frames over encrypted WebRTC directly to our dedicated cloud GPU inference providers",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.moderation",
+        "supported": true,
+        "quote": "We compute a cryptographic SHA-256 fingerprint of uploaded images and run server-enforced automated safety moderation",
+        "source": "https://fastfaceswap.live/privacy-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.age_consent",
+        "supported": true,
+        "quote": "Mandatory 18+ and likeness authorization attestation recorded prior to live generation.",
+        "source": "https://fastfaceswap.live/acceptable-use-policy",
+        "kind": "quote"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "quote": "Live Restyle Examples See 3D feature-film, Japanese cel-shaded anime, hand-painted watercolor, and stop-motion clay styles applied live to your camera.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "capabilities",
+        "supported": true,
+        "quote": "Real-Time Live Face Swap for Video Calls & Streaming Change your face in real time on Zoom, Discord, OBS and Google Meet.",
+        "source": "https://fastfaceswap.live",
+        "kind": "quote"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "https://fastfaceswap.live returned HTTP 200 with title Live Face Swap — Free Real-Time AI Webcam | FastFaceSwap",
+        "source": "https://fastfaceswap.live",
+        "kind": "metadata"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "quote": "PR author fastfaceswap discloses: \"I'm part of the FastFaceSwap team, so maintainer_affiliation is true and the verification status is maintainer_submitted.\"",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/55",
+        "kind": "metadata"
+      },
+      {
+        "claim": "pricing.free_plan_detail",
+        "supported": true,
+        "quote": "The pricing FAQ describes only a one-time 18-credit sign-up trial (60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro) with no credit card; no recurring free tier is offered.",
+        "source": "https://fastfaceswap.live/pricing",
+        "kind": "metadata"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "quote": "No public source repository is linked; the product is a closed-source hosted service with Windows/macOS signed installers.",
+        "source": "https://fastfaceswap.live/desktop",
+        "kind": "metadata"
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 26,
+      "supported": 26,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 0
+    }
+  }
+}
