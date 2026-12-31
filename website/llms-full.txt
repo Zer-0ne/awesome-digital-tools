@@ -1498,6 +1498,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## QueryLatch
+- id: querylatch
+- website: https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester
+- repository: https://github.com/not1103/querylatch
+- categories: marketing
+- summary: Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged.
+- pricing: freemium; licence: unknown; open source: False; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
 ## RAGFlow
 - id: ragflow
 - website: https://ragflow.io

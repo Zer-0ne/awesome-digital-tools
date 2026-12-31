@@ -4,7 +4,7 @@ Tools for building, selling, marketing and running a small company.
 
 Subcategories: AEO, [Analytics](analytics.md), Automation, CRM, [Customer Support](customer-support.md), E-commerce, GEO, [Marketing](marketing.md), Productivity, Project Management, [SaaS Products](saas.md), SEO, Startup Resources
 
-25 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+26 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Subcategories: AEO, [Analytics](analytics.md), Automation, CRM, [Customer Suppor
 | [Plane](https://plane.so) | Project and issue tracking with cycles, modules and a kanban view, hosted or self-hosted. | AGPL-3.0 | open\_source | yes |
 | [Plausible Analytics](https://plausible.io) | Lightweight, cookie-free web analytics that can be self-hosted or used as a hosted service. | AGPL-3.0 | open\_source | yes |
 | [PostHog](https://posthog.com) | Product analytics suite with session replay, feature flags and experiments, offered as cloud or self-hosted. | MIT | open\_source | yes |
+| [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester) | Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged. | — | freemium | unknown |
 | [Resend](https://resend.com) | Transactional email API for developers with React-based templates and delivery logs. | — | freemium | unknown |
 | [Tally](https://tally.so) | Form builder with a free unlimited-forms tier and conditional logic, embeddable on any site. | — | freemium | unknown |
 | [Twenty](https://twenty.com) | Open-source CRM with a modern UI, custom objects and a GraphQL API. | AGPL-3.0 | open\_source | yes |

@@ -4,7 +4,7 @@ Part of **Business and Startup Tools**.
 
 Campaign tools, email marketing and landing pages.
 
-4 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+5 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Campaign tools, email marketing and landing pages.
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source | yes |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source | yes |
+| [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester) | Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged. | — | freemium | unknown |
 
 Related categories: SaaS Products, Startup Resources.
 

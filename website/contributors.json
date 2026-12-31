@@ -80,6 +80,12 @@
       "last_commit": "2026-12-30"
     },
     {
+      "name": "not1103",
+      "commits": 1,
+      "first_commit": "2027-01-01",
+      "last_commit": "2027-01-01"
+    },
+    {
       "name": "swswordholy-tech",
       "commits": 1,
       "first_commit": "2026-12-29",
@@ -132,6 +138,10 @@
       "listings": 1
     },
     {
+      "login": "not1103",
+      "listings": 1
+    },
+    {
       "login": "pluginmd",
       "listings": 1
     },
@@ -153,8 +163,8 @@
     }
   ],
   "counts": {
-    "code_contributors": 14,
-    "listing_contributors": 16,
-    "listed_by_community": 17
+    "code_contributors": 15,
+    "listing_contributors": 17,
+    "listed_by_community": 18
   }
 }

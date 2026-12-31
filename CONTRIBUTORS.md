@@ -23,6 +23,7 @@ table does not change just because it was rebuilt.
 | Tech | 1 | 2026-12-30 | 2026-12-30 |
 | Zhihao Kang | 1 | 2026-12-31 | 2026-12-31 |
 | klcautomation | 1 | 2026-12-30 | 2026-12-30 |
+| not1103 | 1 | 2027-01-01 | 2027-01-01 |
 | swswordholy-tech | 1 | 2026-12-29 | 2026-12-29 |
 
 ## What counts as a contribution
