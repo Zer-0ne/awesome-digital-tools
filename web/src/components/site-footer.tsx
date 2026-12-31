@@ -66,6 +66,9 @@ export function SiteFooter({ toolCount, builtDate, year }: { toolCount: number; 
                 <Link href="/docs/contributing">Contributing guide</Link>
               </li>
               <li>
+                <Link href="/contributors">Contributors</Link>
+              </li>
+              <li>
                 <Link href="/docs/methodology">Methodology</Link>
               </li>
               <li>

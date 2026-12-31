@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push({ url: `${SITE_URL}/${path}`.replace(/\/+$/, '/'), lastModified });
   };
 
-  for (const path of ['', 'tools/', 'categories/', 'collections/', 'comparisons/', 'recent/', 'data/', 'docs/', 'contribute/', 'embed/', 'about/', 'legal/']) {
+  for (const path of ['', 'tools/', 'categories/', 'collections/', 'comparisons/', 'recent/', 'data/', 'docs/', 'contribute/', 'contributors/', 'embed/', 'about/', 'legal/']) {
     add(path);
   }
   for (const t of getTools()) add(`tools/${t.id}/`);
