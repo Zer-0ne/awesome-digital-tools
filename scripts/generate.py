@@ -38,12 +38,49 @@ def by_category(tools: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     return out
 
 
-def category_markdown(cat: dict[str, Any], tools: list[dict[str, Any]], all_cats: dict[str, Any]) -> str:
+def category_descendants(cid: str, cats: dict[str, dict[str, Any]]) -> list[str]:
+    """Category id plus all descendants (children, grandchildren, …); order-stable."""
+    out = [cid]
+    for _ in range(len(cats)):
+        for c in cats.values():
+            if c.get("parent") in out and c["id"] not in out:
+                out.append(c["id"])
+    return out
+
+
+def subtree_tools(cid: str, index: dict[str, list[dict[str, Any]]], cats: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """UNIQUE tools in a category's whole subtree (a tool in several subcategories counts once)."""
+    seen: set[str] = set()
+    out: list[dict[str, Any]] = []
+    for child_id in category_descendants(cid, cats):
+        for t in index.get(child_id, []):
+            if t["id"] not in seen:
+                seen.add(t["id"])
+                out.append(t)
+    return out
+
+
+def subtree_counts(cats: dict[str, dict[str, Any]], index: dict[str, list[dict[str, Any]]]) -> dict[str, int]:
+    return {cid: len(subtree_tools(cid, index, cats)) for cid in cats}
+
+
+def category_markdown(
+    cat: dict[str, Any], tools: list[dict[str, Any]], all_cats: dict[str, Any], page_ids: set[str] | None = None
+) -> str:
     parent = all_cats.get(cat["parent"]) if cat.get("parent") else None
     lines = [f"# {esc(cat['name'])}", ""]
     if parent:
         lines += [f"Part of **{esc(parent['name'])}**.", ""]
     lines += [esc(cat.get("description", "")), ""]
+    kids = [c for c in all_cats.values() if c.get("parent") == cat["id"]]
+    if kids:
+        links = []
+        for k in sorted(kids, key=lambda x: x["name"].lower()):
+            if page_ids is None or k["id"] in page_ids:
+                links.append(f"[{esc(k['name'])}]({k['id']}.md)")
+            else:
+                links.append(esc(k["name"]))
+        lines += ["Subcategories: " + ", ".join(links), ""]
     lines += [
         f"{len(tools)} listed tool{'s' if len(tools) != 1 else ''} · generated from `data/tools/` on {date.today().isoformat()} · "
         f"[JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)",
@@ -70,6 +107,7 @@ def category_markdown(cat: dict[str, Any], tools: list[dict[str, Any]], all_cats
 
 def build_catalog_md(tools: list[dict[str, Any]], cats: dict[str, Any]) -> str:
     index = by_category(tools)
+    counts = subtree_counts(cats, index)
     out = [
         "# Catalog",
         "",
@@ -84,15 +122,14 @@ def build_catalog_md(tools: list[dict[str, Any]], cats: dict[str, Any]) -> str:
         "",
     ]
     for cat, kids in adt.iter_categories_with_children(cats):
-        n = len(index.get(cat["id"], [])) + sum(len(index.get(k["id"], [])) for k in kids)
-        out.append(f"- [{esc(cat['name'])}](#{cat['id']}) ({n})")
+        out.append(f"- [{esc(cat['name'])}](#{cat['id']}) ({counts.get(cat['id'], 0)})")
     out.append("")
     for cat, kids in adt.iter_categories_with_children(cats):
         items = index.get(cat["id"], [])
-        total = len(items) + sum(len(index.get(k["id"], [])) for k in kids)
+        total = counts.get(cat["id"], 0)
         if total == 0:
             continue
-        out += [f"## {esc(cat['name'])}", "", esc(cat.get("description", "")), ""]
+        out += [f"## {esc(cat['name'])} ({total})", "", esc(cat.get("description", "")), ""]
         if items:
             out += ["| Tool | Description | Categories | Licence |", "|---|---|---|---|"]
             for t in sorted(items, key=lambda x: x["name"].lower()):
@@ -175,15 +212,16 @@ def build_llms_txt(tools: list[dict[str, Any]], cats: dict[str, Any], collection
         "",
     ]
     index = by_category(tools)
+    counts = subtree_counts(cats, index)
     for cat, kids in adt.iter_categories_with_children(cats):
-        total = len(index.get(cat["id"], [])) + sum(len(index.get(k["id"], [])) for k in kids)
+        total = counts.get(cat["id"], 0)
         if total == 0:
             continue
-        lines.append(f"- [{cat['name']}]({base}/categories/{cat['id']}.html) — {cat.get('description','')} ({total})")
+        lines.append(f"- [{cat['name']}]({base}/categories/{cat['id']}/) — {cat.get('description','')} ({total})")
         for kid in kids:
-            sub = index.get(kid["id"], [])
-            if sub:
-                lines.append(f"  - [{kid['name']}]({base}/categories/{kid['id']}.html) — {kid.get('description','')} ({len(sub)})")
+            n = counts.get(kid["id"], 0)
+            if n:
+                lines.append(f"  - [{kid['name']}]({base}/categories/{kid['id']}/) — {kid.get('description','')} ({n})")
     if collections:
         lines += ["", "## Collections", ""]
         for c in collections:
@@ -288,6 +326,7 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
     """Fill the generated block of README.md so the numbers never go stale."""
     src = (adt.ROOT / "docs" / "README.source.md").read_text(encoding="utf-8")
     index = by_category(tools)
+    counts = subtree_counts(cats, index)
     verified = sum(1 for t in tools if t["verification"]["status"] == "verified")
     oss = sum(1 for t in tools if t.get("open_source") is True)
     selfh = sum(1 for t in tools if t.get("self_hosted") is True)
@@ -303,7 +342,7 @@ def build_readme(tools: list[dict[str, Any]], cats: dict[str, Any], collections:
         "|---|---:|---|",
     ]
     for cat, kids in adt.iter_categories_with_children(cats):
-        n = len(index.get(cat["id"], [])) + sum(len(index.get(k["id"], [])) for k in kids)
+        n = counts.get(cat["id"], 0)
         if n == 0:
             continue
         out.append(f"| [{esc(cat['name'])}](categories/{cat['id']}.md) | {n} | {esc(cat.get('description',''))} |")
@@ -338,17 +377,17 @@ def main() -> int:
 
     cat_dir = adt.ROOT / "categories"
     cat_dir.mkdir(exist_ok=True)
+    counts = subtree_counts(cats, index)
+    page_ids = {cid for cid, n in counts.items() if n >= MIN_CATEGORY_TOOLS}
+    for stale in cat_dir.glob("*.md"):
+        if stale.stem not in page_ids:
+            stale.unlink()
     written = 0
-    for cid, cat in cats.items():
-        items = index.get(cid, [])
-        if cat.get("parent") is None:
-            # a group page is worth generating when the group has enough tools overall
-            child_total = sum(len(index.get(k["id"], [])) for k in cats.values() if k.get("parent") == cid)
-            if len(items) < MIN_CATEGORY_TOOLS and child_total < MIN_CATEGORY_TOOLS:
-                continue
-        elif len(items) < MIN_CATEGORY_TOOLS:
-            continue
-        (cat_dir / f"{cid}.md").write_text(category_markdown(cat, items, cats), encoding="utf-8")
+    for cid in sorted(page_ids):
+        page_tools = subtree_tools(cid, index, cats)
+        (cat_dir / f"{cid}.md").write_text(
+            category_markdown(cats[cid], page_tools, cats, page_ids), encoding="utf-8"
+        )
         written += 1
 
     # collections + comparisons from JSON definitions

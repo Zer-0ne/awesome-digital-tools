@@ -6,16 +6,16 @@ Generated index of 221 reviewed tools, grouped by category. The source of truth 
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (54)
-- [Developer Tools](#developer-tools) (128)
-- [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (42)
-- [Business and Startup Tools](#business-startup) (33)
-- [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (50)
-- [Other Categories](#other) (43)
+- [Artificial Intelligence](#artificial-intelligence) (40)
+- [Developer Tools](#developer-tools) (81)
+- [Infrastructure](#infrastructure) (64)
+- [Everyday Digital Tools](#everyday-tools) (36)
+- [Business and Startup Tools](#business-startup) (25)
+- [Privacy and Security](#privacy-security) (21)
+- [Agent Ecosystem](#agent-ecosystem) (35)
+- [Other Categories](#other) (36)
 
-## Artificial Intelligence
+## Artificial Intelligence (40)
 
 AI assistants, agents, generators, local models and the infrastructure around them.
 
@@ -143,7 +143,7 @@ Code completion, review and generation.
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Open-source terminal agent from Google that reads a codebase, runs tools and edits files using Gemini models. | Apache-2.0 | open\_source |
 | [OpenHands](https://all-hands.dev) | Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor. | MIT | open\_source |
 
-## Developer Tools
+## Developer Tools (81)
 
 Everything used to write, test, debug, ship and document software.
 
@@ -348,7 +348,7 @@ Package managers, registries and dependency updaters.
 | [pnpm](https://pnpm.io) | npm-compatible package manager with a content-addressed store and a strict node\_modules layout. | MIT | open\_source |
 | [uv](https://docs.astral.sh/uv) | Python package and project manager written in Rust with lockfiles, virtualenvs and managed interpreters. | Apache-2.0 | open\_source |
 
-## Infrastructure
+## Infrastructure (64)
 
 Self-hosting, containers, databases, observability and deployment.
 
@@ -515,7 +515,7 @@ Tunnels, proxies, VPNs and DNS.
 | [Headscale](https://headscale.net) | Self-hosted implementation of the Tailscale control server for mesh VPN coordination. | BSD-3-Clause | open\_source |
 | [Traefik](https://traefik.io) | Reverse proxy and load balancer that discovers services from Docker, Kubernetes and other providers and issues certificates automatically. | MIT | open\_source |
 
-## Everyday Digital Tools
+## Everyday Digital Tools (36)
 
 Practical utilities for documents, media and files — mostly free, many browser-based.
 
@@ -645,7 +645,7 @@ Sending files directly or through short-lived links.
 | [PairDrop](https://pairdrop.net) | Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords. | GPL-3.0 | open\_source |
 | [Wormhole](https://wormhole.app) | End-to-end encrypted file sharing with links that expire after download or 24 hours. | — | free |
 
-## Business and Startup Tools
+## Business and Startup Tools (25)
 
 Tools for building, selling, marketing and running a small company.
 
@@ -755,7 +755,7 @@ Storefronts, payments and product catalogues.
 |---|---|---|---|
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app) | Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links. | — | free |
 
-## Privacy and Security
+## Privacy and Security (21)
 
 Encryption, authentication, auditing and tools that keep data on your device.
 
@@ -834,7 +834,7 @@ Removing identifying metadata before publishing a file.
 | [ExifTool](https://exiftool.org) | Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files. | GPL-3.0 | open\_source |
 | [Metaryo](https://metaryo.scriptiii.com) | Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding. | Proprietary | free |
 
-## Agent Ecosystem
+## Agent Ecosystem (35)
 
 MCP servers, agent frameworks, memory, orchestration and the registries that index them.
 
@@ -951,7 +951,7 @@ Registries and indexes of tools, servers and APIs.
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source |
 | [Scriptiii AI Tools](https://aitools.scriptiii.com) | Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers. | Proprietary | free |
 
-## Other Categories
+## Other Categories (36)
 
 Desktop and mobile apps, browser extensions, design, data and collaboration.
 
