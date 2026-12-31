@@ -1019,8 +1019,8 @@ def build_contribute_page(c: Ctx) -> str:
     rel = ""
     body = f"""
 <h1>Submit a tool</h1>
-<p class="lede">Five fields, about two minutes. A bot turns the form into the listing file and tells you what is
-missing before a person looks at it.</p>
+<p class="lede">Five fields, about two minutes. A bot checks the form, comments the ready-to-paste listing file
+and tells you what is missing — then you open the pull request yourself.</p>
 
 <div class="grid-2" style="margin-top:1.5rem">
   <section class="panel">
@@ -1044,10 +1044,10 @@ missing before a person looks at it.</p>
 
 <h2>What happens next</h2>
 <ol>
-  <li>The form is parsed into <code>data/tools/&lt;id&gt;.json</code> by a workflow.</li>
+  <li>A workflow parses the form and comments the entry as <code>data/tools/&lt;id&gt;.json</code>.</li>
   <li>The validator checks schema, duplicates, URLs, categories and content safety, then comments on your issue.</li>
-  <li>A pull request is opened for you and linked in the same comment.</li>
-  <li>A maintainer reviews. Target: first response within 72 hours, decision within 7 days.</li>
+  <li>You open the pull request yourself — paste the commented entry as <code>data/tools/&lt;id&gt;.json</code> (the GitHub web editor works, no local Git needed). We do not open listing pull requests on someone else's behalf.</li>
+  <li>A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.</li>
 </ol>
 
 <h2>Other ways in</h2>
@@ -1067,7 +1067,7 @@ ranked above another: the list is alphabetical and the curated pages state their
 <p>Optional, and never a condition of being listed: <a href="docs/badge.html">the badge page</a>.</p>
 """
     return layout(c, depth=0, title=f"How to submit a tool — {SITE_NAME}",
-                  description="Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.",
+                  description="Submit a tool to the directory in about two minutes: five fields, automated pre-checks in a comment, the ready entry file, and a 72-hour response target.",
                   path="contribute.html", body=body, crumbs=[("Home", ""), ("Submit a tool", None)],
                   jsonld=[breadcrumb_jsonld([("Home", ""), ("Submit a tool", "contribute.html")])])
 

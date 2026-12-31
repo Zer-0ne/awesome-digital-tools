@@ -7,7 +7,7 @@ import { REPO_URL, SITE_NAME } from '@/lib/site';
 export const metadata: Metadata = {
   title: `How to submit a tool — ${SITE_NAME}`,
   description:
-    'Submit a tool to the directory in about two minutes: five fields, automated validation, a pull request opened for you, and a 72-hour response target.',
+    'Submit a tool to the directory in about two minutes: five fields, automated pre-checks in a comment, the ready entry file, and a 72-hour response target.',
   alternates: { canonical: '/contribute/' },
 };
 
@@ -19,8 +19,8 @@ export default function ContributePage() {
         title="Submit a tool"
         lede={
           <>
-            Five fields, about two minutes. A bot turns the form into the listing file and tells you what is missing
-            before a person looks at it.
+            Five fields, about two minutes. A bot checks the form, comments the ready-to-paste listing file
+            and tells you what is missing — then you open the pull request yourself.
           </>
         }
       />
@@ -60,14 +60,18 @@ export default function ContributePage() {
           <h2 className="mb-3 mt-10 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]">What happens next</h2>
           <ol>
             <li>
-              The form is parsed into <code>data/tools/&lt;id&gt;.json</code> by a workflow.
+              A workflow parses the form and comments the entry as <code>data/tools/&lt;id&gt;.json</code>.
             </li>
             <li>
               The validator checks schema, duplicates, URLs, categories and content safety, then comments on your
               issue.
             </li>
-            <li>A pull request is opened for you and linked in the same comment.</li>
-            <li>A maintainer reviews. Target: first response within 72 hours, decision within 7 days.</li>
+            <li>
+              You open the pull request yourself — paste the commented entry as <code>data/tools/&lt;id&gt;.json</code>{' '}
+              (the GitHub web editor works, no local Git needed). We do not open listing pull requests on someone
+              else&rsquo;s behalf.
+            </li>
+            <li>A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.</li>
           </ol>
         </Reveal>
 
