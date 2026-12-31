@@ -106,3 +106,22 @@ export interface Collection {
 }
 
 export type Comparison = Collection;
+
+export interface Contributor {
+  name: string;
+  commits: number;
+  first_commit: string;
+  last_commit: string;
+}
+
+export interface ListingContributor {
+  login: string;
+  listings: number;
+}
+
+export interface ContributorsDoc {
+  generated_at: string;
+  contributors: Contributor[];
+  listing_contributors: ListingContributor[];
+  counts: { code_contributors: number; listing_contributors: number; listed_by_community: number };
+}

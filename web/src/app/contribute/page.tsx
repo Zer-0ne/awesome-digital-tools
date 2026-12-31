@@ -85,6 +85,12 @@ export default function ContributePage() {
               , including a one-file pull request.
             </li>
             <li>
+              <Link className="link-underline" href="/contributors">
+                Contributors
+              </Link>{' '}
+              — the people credited for listings and code.
+            </li>
+            <li>
               <a className="link-underline" href={`${REPO_URL}/issues/new?template=update-tool.yml`}>
                 Update an existing listing
               </a>

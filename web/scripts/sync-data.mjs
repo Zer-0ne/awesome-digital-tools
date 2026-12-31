@@ -30,6 +30,7 @@ function copy(src, dest) {
 copy(join(website, 'catalog.json'), join(dataOut, 'catalog.json'));
 copy(join(website, 'categories.json'), join(dataOut, 'categories.json'));
 copy(join(website, 'search-index.json'), join(dataOut, 'search-index.json'));
+copy(join(website, 'contributors.json'), join(dataOut, 'contributors.json'));
 copy(join(repo, 'data', 'taxonomy.json'), join(dataOut, 'taxonomy.json'));
 
 // Collections + comparisons (JSON facts, one file per entry)

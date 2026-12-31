@@ -1,24 +1,42 @@
 #!/usr/bin/env python3
-"""Generate CONTRIBUTORS.md from git history.
+"""Generate CONTRIBUTORS.md and website/contributors.json from git history + listings.
 
-Counts commits per author and keeps the result deterministic (no dates relative to "now").
-Contributors are acknowledged by name; no email addresses are published.
+Counts commits per author and listing credits per `submitted_by` login; deterministic (no dates
+relative to "now"). Contributors are acknowledged by name; no email addresses are published.
 Run: python3 scripts/contributors.py
 """
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
-from collections import defaultdict
-from datetime import datetime, timezone
+from collections import Counter
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "CONTRIBUTORS.md"
+WEB_OUT = ROOT / "website" / "contributors.json"
+TOOLS_DIR = ROOT / "data" / "tools"
+PLACEHOLDER_SUBMITTERS = {"catalogue-bootstrap", ""}
 
 
 def git(*args: str) -> str:
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+
+
+def listing_contributors() -> list[dict[str, object]]:
+    counts: Counter[str] = Counter()
+    if TOOLS_DIR.exists():
+        for path in sorted(TOOLS_DIR.glob("*.json")):
+            try:
+                doc = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            login = str(doc.get("submitted_by") or "").strip()
+            if login.lower() not in PLACEHOLDER_SUBMITTERS:
+                counts[login] += 1
+    return [{"login": login, "listings": n} for login, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))]
 
 
 def main() -> int:
@@ -27,15 +45,26 @@ def main() -> int:
     for line in log.splitlines():
         if not line:
             continue
-        name, email, date, subject = line.split("\x1f", 3)
+        name, email, dt, subject = line.split("\x1f", 3)
         key = email.lower()
-        p = people.setdefault(key, {"name": name, "commits": 0, "first": date, "last": date, "subjects": []})
+        p = people.setdefault(key, {"name": name, "commits": 0, "first": dt, "last": dt, "subjects": []})
         p["commits"] += 1
-        p["first"] = min(p["first"], date)
-        p["last"] = max(p["last"], date)
+        p["first"] = min(p["first"], dt)
+        p["last"] = max(p["last"], dt)
         if len(p["subjects"]) < 6:
             p["subjects"].append(subject)
     rows = sorted(people.values(), key=lambda p: (-p["commits"], p["name"]))
+    contrib_rows = [
+        {
+            "name": p["name"],
+            "commits": p["commits"],
+            "first_commit": datetime.fromisoformat(p["first"]).date().isoformat(),
+            "last_commit": datetime.fromisoformat(p["last"]).date().isoformat(),
+        }
+        for p in rows
+    ]
+    listed = listing_contributors()
+
     lines = [
         "# Contributors",
         "",
@@ -46,10 +75,8 @@ def main() -> int:
         "| Contributor | Commits | First commit | Last commit |",
         "|---|---:|---|---|",
     ]
-    for p in rows:
-        first = datetime.fromisoformat(p["first"]).date().isoformat()
-        last = datetime.fromisoformat(p["last"]).date().isoformat()
-        lines.append(f"| {p['name']} | {p['commits']} | {first} | {last} |")
+    for c in contrib_rows:
+        lines.append(f"| {c['name']} | {c['commits']} | {c['first_commit']} | {c['last_commit']} |")
     lines += [
         "",
         "## What counts as a contribution",
@@ -60,14 +87,30 @@ def main() -> int:
         "",
         "Contributors are added through merged commits, so the table above only grows when work lands.",
         "Listing contributors named in a tool's `submitted_by` field are acknowledged on that tool's page",
-        "as well.",
+        "as well and on the public credits page (`web/src/app/contributors/page.tsx`).",
         "",
-        "Email addresses are deliberately not published here. A public credits page can be added at launch;",
-        "see `CONTRIBUTING.md`.",
+        "Email addresses are deliberately not published here; see `CONTRIBUTING.md`.",
         "",
     ]
     OUT.write_text("\n".join(lines), encoding="utf-8")
-    print(f"CONTRIBUTORS.md: {len(rows)} contributor(s), {sum(p['commits'] for p in rows)} commits")
+
+    doc = {
+        "generated_at": date.today().isoformat(),
+        "contributors": contrib_rows,
+        "listing_contributors": listed,
+        "counts": {
+            "code_contributors": len(contrib_rows),
+            "listing_contributors": len(listed),
+            "listed_by_community": sum(int(c["listings"]) for c in listed),
+        },
+    }
+    WEB_OUT.parent.mkdir(parents=True, exist_ok=True)
+    WEB_OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(
+        f"CONTRIBUTORS.md: {len(contrib_rows)} code contributor(s), "
+        f"{sum(p['commits'] for p in rows)} commits; "
+        f"website/contributors.json: {len(listed)} listing contributor(s)"
+    )
     return 0
 
 

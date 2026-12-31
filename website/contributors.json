@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-31",
+  "contributors": [
+    {
+      "name": "Zer-0ne",
+      "commits": 61,
+      "first_commit": "2026-12-28",
+      "last_commit": "2026-12-31"
+    },
+    {
+      "name": "AL Global",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Arslan Nasir",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "FastFaceSwap",
+      "commits": 1,
+      "first_commit": "2026-12-31",
+      "last_commit": "2026-12-31"
+    },
+    {
+      "name": "G A Lahiru Dilhara",
+      "commits": 1,
+      "first_commit": "2026-12-31",
+      "last_commit": "2026-12-31"
+    },
+    {
+      "name": "KEithwy1030",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Karl-Gustav Kallasmaa",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Muhammad Azeem",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Pluginmd",
+      "commits": 1,
+      "first_commit": "2026-12-28",
+      "last_commit": "2026-12-28"
+    },
+    {
+      "name": "Robert Keus",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Tech",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "Zhihao Kang",
+      "commits": 1,
+      "first_commit": "2026-12-31",
+      "last_commit": "2026-12-31"
+    },
+    {
+      "name": "klcautomation",
+      "commits": 1,
+      "first_commit": "2026-12-30",
+      "last_commit": "2026-12-30"
+    },
+    {
+      "name": "swswordholy-tech",
+      "commits": 1,
+      "first_commit": "2026-12-29",
+      "last_commit": "2026-12-29"
+    }
+  ],
+  "listing_contributors": [
+    {
+      "login": "Zer-0ne",
+      "listings": 2
+    },
+    {
+      "login": "al-global-tech",
+      "listings": 1
+    },
+    {
+      "login": "AskKumptenchen",
+      "listings": 1
+    },
+    {
+      "login": "asveloper",
+      "listings": 1
+    },
+    {
+      "login": "azeemkafridi",
+      "listings": 1
+    },
+    {
+      "login": "eventtia-tech",
+      "listings": 1
+    },
+    {
+      "login": "fastfaceswap",
+      "listings": 1
+    },
+    {
+      "login": "KEithwy1030",
+      "listings": 1
+    },
+    {
+      "login": "KGKallasmaa",
+      "listings": 1
+    },
+    {
+      "login": "klcautomation",
+      "listings": 1
+    },
+    {
+      "login": "LahiruDilhara",
+      "listings": 1
+    },
+    {
+      "login": "pluginmd",
+      "listings": 1
+    },
+    {
+      "login": "robertkeus",
+      "listings": 1
+    },
+    {
+      "login": "songwenlei",
+      "listings": 1
+    },
+    {
+      "login": "swswordholy-tech",
+      "listings": 1
+    },
+    {
+      "login": "ThamaraiselvanS2005",
+      "listings": 1
+    }
+  ],
+  "counts": {
+    "code_contributors": 14,
+    "listing_contributors": 16,
+    "listed_by_community": 17
+  }
+}
