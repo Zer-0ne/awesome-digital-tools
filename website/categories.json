@@ -621,7 +621,7 @@
     "image-utilities"
    ],
    "description": "Converting between file formats.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "image-utilities",
@@ -1391,7 +1391,7 @@
     "mobile-apps"
    ],
    "description": "Cleaning, transforming and moving data.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "collaboration",

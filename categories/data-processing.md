@@ -4,7 +4,7 @@ Part of **Other Categories**.
 
 Cleaning, transforming and moving data.
 
-5 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+6 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Cleaning, transforming and moving data.
 | [JSON Crack](https://jsoncrack.com) | Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser. | — | open\_source | yes |
 | [Unstructured](https://unstructured.io) | Python library that cleans and partitions documents into elements for retrieval pipelines. | Apache-2.0 | open\_source | unknown |
 | [yq](https://mikefarah.gitbook.io/yq) | Command-line YAML, JSON and XML processor with jq-style syntax. | MIT | open\_source | unknown |
+| [Zetrenoid](https://zetrenoid.com) | Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account. | — | free | no |
 
 Related categories: Desktop Applications, Mobile Applications.
 

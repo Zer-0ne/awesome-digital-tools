@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 219 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 220 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -9,11 +9,11 @@ Generated index of 219 reviewed tools, grouped by category. The source of truth 
 - [Artificial Intelligence](#artificial-intelligence) (53)
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (41)
+- [Everyday Digital Tools](#everyday-tools) (42)
 - [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
 - [Agent Ecosystem](#agent-ecosystem) (50)
-- [Other Categories](#other) (42)
+- [Other Categories](#other) (43)
 
 ## Artificial Intelligence
 
@@ -538,6 +538,7 @@ Converting between file formats.
 | [Calibre](https://calibre-ebook.com) | E-book library manager with format conversion, metadata editing and an e-reader server. | GPL-3.0 | open\_source |
 | [Pandoc](https://pandoc.org) | Document converter between Markdown, DOCX, HTML, LaTeX, EPUB, PPTX and dozens of other formats. | GPL-2.0 | open\_source |
 | [Scriptiii](https://scriptiii.com) | Browser-based utility suite of 204 tools for images, PDFs, lookups, calculators and developer formats, with processing done in the tab and no accounts. | Proprietary | free |
+| [Zetrenoid](https://zetrenoid.com) | Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account. | — | free |
 
 ### Image Utilities
 
@@ -1040,6 +1041,7 @@ Cleaning, transforming and moving data.
 | [JSON Crack](https://jsoncrack.com) | Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser. | — | open\_source |
 | [Unstructured](https://unstructured.io) | Python library that cleans and partitions documents into elements for retrieval pipelines. | Apache-2.0 | open\_source |
 | [yq](https://mikefarah.gitbook.io/yq) | Command-line YAML, JSON and XML processor with jq-style syntax. | MIT | open\_source |
+| [Zetrenoid](https://zetrenoid.com) | Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account. | — | free |
 
 ### Collaboration
 

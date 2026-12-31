@@ -1966,6 +1966,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## Zetrenoid
+- id: zetrenoid
+- website: https://zetrenoid.com
+- repository: none
+- categories: file-converters, data-processing
+- summary: Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: False; MCP: False
+- verification: maintainer_submitted as of 2026-12-31
+
 ## ZXing
 - id: zxing
 - website: https://zxing.github.io/zxing
