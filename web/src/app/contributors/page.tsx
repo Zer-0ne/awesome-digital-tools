@@ -58,8 +58,8 @@ export default function ContributorsPage() {
           <span className="text-sm text-muted">{doc.contributors.length} people</span>
         </div>
         <p className="text-sm text-ink-2">
-          Counted from non-merge commits on <code>main</code>: listings, corrections, validators, the site and the
-          MCP server.
+          Counted from non-merge commits that touch working files (data, scripts, docs, tests, schema,
+          workflows and the site); regenerated output is ignored.
         </p>
         <ContributorTable contributors={doc.contributors} />
       </Reveal>

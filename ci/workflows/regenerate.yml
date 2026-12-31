@@ -44,8 +44,14 @@ jobs:
             git -c user.name="github-actions[bot]" \
                 -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
                 commit -q -m "chore(catalogue): regenerate exports/site after merge"
-            if git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main; then
+            push_out=$(git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main 2>&1) && {
               echo "Pushed regenerated output to main."
+              exit 0
+            }
+            echo "$push_out"
+            if printf '%s' "$push_out" | grep -qE "GH006|protected branch"; then
+              echo "::notice::Generated output drifted, but main is protected so the workflow token cannot commit it. A maintainer runs bin/adt_gate.py main to push the regeneration. Drifted files:"
+              git status --porcelain | head -30
               exit 0
             fi
             echo "main moved while regenerating; retrying on the new head (attempt $attempt)."
