@@ -1,12 +1,12 @@
 # Catalog
 
-Generated index of 220 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 221 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (53)
+- [Artificial Intelligence](#artificial-intelligence) (54)
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (42)
@@ -58,6 +58,7 @@ Video generation, editing and lip-sync.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [FastFaceSwap](https://fastfaceswap.live) | Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live streams, used in the browser, through a Chrome extension with a virtual camera, or in a Windows and macOS desktop app. | — | free\_trial |
 | [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 
 ### AI Audio Tools

@@ -86,7 +86,7 @@
     "ai-agents"
    ],
    "description": "Video generation, editing and lip-sync.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "ai-audio",

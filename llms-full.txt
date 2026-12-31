@@ -571,6 +571,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## FastFaceSwap
+- id: fastfaceswap
+- website: https://fastfaceswap.live
+- repository: none
+- categories: ai-video
+- summary: Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live streams, used in the browser, through a Chrome extension with a virtual camera, or in a Windows and macOS desktop app.
+- pricing: free_trial; licence: unknown; open source: False; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
 ## FastMCP
 - id: fastmcp
 - website: https://gofastmcp.com
