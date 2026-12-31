@@ -23,9 +23,10 @@ What happens next:
 
 1. A workflow parses the issue into the `data/tools/<id>.json` entry.
 2. It runs the schema, duplicate, content-safety and link checks.
-3. It comments with the result. If the entry is valid, the comment carries the ready JSON — you open the
-   pull request yourself from it (the GitHub web editor works, no local Git needed). We do not open
-   listing pull requests on someone else's behalf.
+3. It comments with the result. If the entry is valid, the comment carries the ready JSON and a
+   one-click link that opens the GitHub editor with `data/tools/<id>.json` prefilled — paste the JSON,
+   choose **Propose new file** and confirm the pull request yourself (the GitHub web editor works,
+   no local Git needed). We do not open listing pull requests on someone else's behalf.
 4. A maintainer reviews on the pull request. Target: first response within 72 hours, decision within 7 days.
 
 ## 2. A pull request with one JSON file
