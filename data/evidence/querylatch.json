@@ -12,5 +12,194 @@
     "archived": false,
     "license": null
   },
-  "notes": "Maintainer-supplied observations from the public comparison page. The free sample accepts no ad account credentials. Custom results require an email. This record is not independent verification."
+  "license_source": "github-api",
+  "claims_supported": [
+    "name",
+    "description",
+    "website",
+    "repository",
+    "categories",
+    "tags",
+    "capabilities",
+    "use_cases",
+    "supported_platforms",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.limitations",
+    "open_source",
+    "privacy.local_processing",
+    "privacy.account_required",
+    "privacy.data_collection",
+    "limitations",
+    "submitted_by",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "pricing.price",
+    "pricing.currency",
+    "no_signup"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-31",
+    "claims": [
+      {
+        "claim": "name",
+        "supported": true,
+        "kind": "quote",
+        "quote": "QueryLatch",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "description",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Compare broad, phrase and exact negatives against up to 50 searches. No CSV or Google Ads sign-in.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Google Ads negative keyword match type tester | QueryLatch",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "repository",
+        "supported": true,
+        "kind": "quote",
+        "quote": "not1103/querylatch",
+        "source": "https://api.github.com/repos/not1103/querylatch"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "kind": "quote",
+        "quote": "marketing-tools",
+        "source": "https://api.github.com/repos/not1103/querylatch"
+      },
+      {
+        "claim": "tags",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Free Google Ads negative keyword conflict checker. Replay Search terms CSV files in your browser, compare broad, phrase and exact exclusions, and export a PPC audit.",
+        "source": "https://github.com/not1103/querylatch"
+      },
+      {
+        "claim": "capabilities",
+        "supported": true,
+        "kind": "quote",
+        "quote": "QueryLatch reads your selected file, pasted rows and negatives in browser memory.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/privacy"
+      },
+      {
+        "claim": "use_cases",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Check the matched rows in a Search terms report. See the conversions and costs, then turn off rules to find overlaps.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Online browser",
+        "source": "https://querylatch.noblebag4.chatgpt.site/plans"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Start with a real report for free. Pay once if you need to repeat a review or share it with a client.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/plans"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "quote": "US$0",
+        "source": "https://querylatch.noblebag4.chatgpt.site/plans"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Full custom results require an email. Sample results are open.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "pricing.limitations.quick",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Compare broad, phrase and exact negatives against up to 50 searches.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "kind": "quote",
+        "quote": "\"license\":null",
+        "source": "https://api.github.com/repos/not1103/querylatch"
+      },
+      {
+        "claim": "privacy.local_processing",
+        "supported": true,
+        "kind": "quote",
+        "quote": "QueryLatch reads your selected file, pasted rows and negatives in browser memory. The checker sends none of that data to a server.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/privacy"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "kind": "quote",
+        "quote": "No account",
+        "source": "https://querylatch.noblebag4.chatgpt.site/plans"
+      },
+      {
+        "claim": "privacy.data_collection",
+        "supported": true,
+        "kind": "quote",
+        "quote": "We store the email, language, first submission time and, when enabled, a fixed source and tactic.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/privacy"
+      },
+      {
+        "claim": "limitations",
+        "supported": true,
+        "kind": "quote",
+        "quote": "This is a literal simulation for Google Search ads.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester"
+      },
+      {
+        "claim": "limitations.delivery",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Actual ad delivery and future savings are unknown.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/plans"
+      },
+      {
+        "claim": "limitations.account",
+        "supported": true,
+        "kind": "quote",
+        "quote": "No Google Ads login or API key is used.",
+        "source": "https://querylatch.noblebag4.chatgpt.site/privacy"
+      },
+      {
+        "claim": "submitted_by",
+        "supported": true,
+        "kind": "quote",
+        "quote": "\"login\":\"not1103\"",
+        "source": "https://api.github.com/repos/Zer-0ne/awesome-digital-tools/pulls/64"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Codex prepared and submitted it on behalf of the QueryLatch project account.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/64"
+      }
+    ],
+    "unsupported": []
+  },
+  "notes": "Maintainer-supplied observations from the public comparison page. The free sample accepts no ad account credentials. Custom results require an email. This record is not independent verification. A single amount and currency are left unset for the two optional paid editions. The sample and custom workflows differ, so no blanket no-signup claim is made. The public GitHub repository does not declare a licence."
 }
