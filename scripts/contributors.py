@@ -29,7 +29,10 @@ WORK_PATHS = ("data", "scripts", "web/src", "web/scripts", "schema", "mcp-server
 
 
 def git(*args: str) -> str:
-    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    # -c safe.directory=* keeps git happy when the tree is mounted into a container owned by
+    # another uid (local docker sandbox, CI runners).
+    return subprocess.run(["git", "-c", "safe.directory=*", *args], cwd=ROOT, capture_output=True,
+                          text=True, check=True).stdout
 
 
 def listing_contributors() -> list[dict[str, object]]:
