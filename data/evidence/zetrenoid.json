@@ -1,0 +1,388 @@
+{
+  "id": "zetrenoid",
+  "fetched_at": "2026-12-31",
+  "website": {
+    "url": "https://zetrenoid.com",
+    "status": 200,
+    "final_url": "https://zetrenoid.com",
+    "title": "Zetrenoid | Simple, fast, free tools, ready in your browser."
+  },
+  "github": null,
+  "license_source": null,
+  "claims_supported": [
+    "description",
+    "website",
+    "categories",
+    "supported_platforms",
+    "capabilities",
+    "use_cases",
+    "pricing.model",
+    "pricing.free_plan",
+    "no_signup",
+    "privacy.account_required",
+    "limitations",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "privacy.local_processing",
+    "license",
+    "repository"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-31",
+    "claims": [
+      {
+        "claim": "description.summary",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.tools",
+        "supported": true,
+        "quote": "Data Tools 14 tools Compare, clean, and merge CSV files, split Excel sheets, convert JSONL or Parquet to CSV, and generate SQL inserts without installs or signups. Includes: CSV Cleaner, Excel Sheet Splitter, JSONL to CSV Converter, CSV Merger, Excel to SQL Converter",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.validate",
+        "supported": true,
+        "quote": "CSV Validator Validate CSV online with this free CSV validator.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.diff",
+        "supported": true,
+        "quote": "CSV Diff Compare CSV files free online by key column, exact row positions, or anywhere.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.split",
+        "supported": true,
+        "quote": "Excel Sheet Splitter Split Excel sheets into separate .xlsx or .csv files online free.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.merge",
+        "supported": true,
+        "quote": "CSV Merger Merge and combine multiple large CSV files online free with this CSV combiner.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.view",
+        "supported": true,
+        "quote": "CSV Viewer Open and view CSV or TSV files as a searchable, sortable table with column stats and instant CSV or JSON export in your browser.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.sqlite",
+        "supported": true,
+        "quote": "SQLite Viewer Open .db, .sqlite, and .sqlite3 files online in this free SQLite database viewer.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.csv_to_sql",
+        "supported": true,
+        "quote": "Excel to SQL Converter Convert Excel (.xlsx) worksheets into SQL CREATE TABLE and INSERT scripts for PostgreSQL, MySQL, SQLite, and SQL Server.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.web_only",
+        "supported": true,
+        "quote": "Lightweight tools run directly in your browser, while server-assisted tools delete files immediately after processing.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.browser_local",
+        "supported": true,
+        "quote": "Runs in your browser · Files stay local",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.server_processing",
+        "supported": true,
+        "quote": "Secure server processing · Not stored",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "Simple, fast, free tools, ready in your browser.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "quote": "Data Tools Compare, clean, and merge CSV files, split Excel sheets, convert JSONL or Parquet to CSV, and generate SQL inserts without installs or accounts.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "capabilities",
+        "supported": true,
+        "quote": "Excel to SQL Converter Convert Excel (.xlsx) worksheets into SQL CREATE TABLE and INSERT scripts for PostgreSQL, MySQL, SQLite, and SQL Server.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "use_cases",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "https://zetrenoid.com returned HTTP 200 with title Zetrenoid | Simple, fast, free tools, ready in your browser.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "quote": "PR author LahiruDilhara states: \"this PR was prepared with agent assistance on behalf of the site maker (maintainer_affiliation is true)\".",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/54",
+        "kind": "metadata"
+      },
+      {
+        "claim": "limitations.server_processing_detail",
+        "supported": true,
+        "quote": "The data-tools page labels CSV Cleaner, Excel Sheet Splitter, Excel to SQL Converter and Parquet to CSV Converter as \"Secure server processing · Not stored\", while the other data tools are labelled \"Runs in your browser · Files stay local\".",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "metadata"
+      },
+      {
+        "claim": "limitations.no_offline_app",
+        "supported": true,
+        "quote": "The site offers browser tools only; no desktop or offline download is linked.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      }
+    ],
+    "unsupported": []
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-31",
+    "method": "quote/metadata/pass1_text only; structural inference does not count as verification",
+    "claims": [
+      {
+        "claim": "description.summary",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.tools",
+        "supported": true,
+        "quote": "Data Tools 14 tools Compare, clean, and merge CSV files, split Excel sheets, convert JSONL or Parquet to CSV, and generate SQL inserts without installs or signups. Includes: CSV Cleaner, Excel Sheet Splitter, JSONL to CSV Converter, CSV Merger, Excel to SQL Converter",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.validate",
+        "supported": true,
+        "quote": "CSV Validator Validate CSV online with this free CSV validator.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.diff",
+        "supported": true,
+        "quote": "CSV Diff Compare CSV files free online by key column, exact row positions, or anywhere.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.split",
+        "supported": true,
+        "quote": "Excel Sheet Splitter Split Excel sheets into separate .xlsx or .csv files online free.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.merge",
+        "supported": true,
+        "quote": "CSV Merger Merge and combine multiple large CSV files online free with this CSV combiner.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.view",
+        "supported": true,
+        "quote": "CSV Viewer Open and view CSV or TSV files as a searchable, sortable table with column stats and instant CSV or JSON export in your browser.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.sqlite",
+        "supported": true,
+        "quote": "SQLite Viewer Open .db, .sqlite, and .sqlite3 files online in this free SQLite database viewer.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "description.csv_to_sql",
+        "supported": true,
+        "quote": "Excel to SQL Converter Convert Excel (.xlsx) worksheets into SQL CREATE TABLE and INSERT scripts for PostgreSQL, MySQL, SQLite, and SQL Server.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "privacy.account_required",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.web_only",
+        "supported": true,
+        "quote": "Lightweight tools run directly in your browser, while server-assisted tools delete files immediately after processing.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.browser_local",
+        "supported": true,
+        "quote": "Runs in your browser · Files stay local",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "limitations.server_processing",
+        "supported": true,
+        "quote": "Secure server processing · Not stored",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "quote": "Simple, fast, free tools, ready in your browser.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "quote": "Data Tools Compare, clean, and merge CSV files, split Excel sheets, convert JSONL or Parquet to CSV, and generate SQL inserts without installs or accounts.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "capabilities",
+        "supported": true,
+        "quote": "Excel to SQL Converter Convert Excel (.xlsx) worksheets into SQL CREATE TABLE and INSERT scripts for PostgreSQL, MySQL, SQLite, and SQL Server.",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "quote"
+      },
+      {
+        "claim": "use_cases",
+        "supported": true,
+        "quote": "Zetrenoid gives you free, privacy-first utility tools to get everyday and specialized tasks done quickly without installs, signups, or clutter.",
+        "source": "https://zetrenoid.com",
+        "kind": "quote"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "https://zetrenoid.com returned HTTP 200 with title Zetrenoid | Simple, fast, free tools, ready in your browser.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "quote": "PR author LahiruDilhara states: \"this PR was prepared with agent assistance on behalf of the site maker (maintainer_affiliation is true)\".",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/54",
+        "kind": "metadata"
+      },
+      {
+        "claim": "limitations.server_processing_detail",
+        "supported": true,
+        "quote": "The data-tools page labels CSV Cleaner, Excel Sheet Splitter, Excel to SQL Converter and Parquet to CSV Converter as \"Secure server processing · Not stored\", while the other data tools are labelled \"Runs in your browser · Files stay local\".",
+        "source": "https://zetrenoid.com/data-tools",
+        "kind": "metadata"
+      },
+      {
+        "claim": "limitations.no_offline_app",
+        "supported": true,
+        "quote": "The site offers browser tools only; no desktop or offline download is linked.",
+        "source": "https://zetrenoid.com",
+        "kind": "metadata"
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 24,
+      "supported": 24,
+      "unconfirmed": 0,
+      "new_evidence_this_pass": 0
+    }
+  }
+}

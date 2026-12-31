@@ -1,0 +1,77 @@
+{
+ "$schema_version": "1.0.0",
+ "id": "zetrenoid",
+ "name": "Zetrenoid",
+ "description": "Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account.",
+ "website": "https://zetrenoid.com",
+ "repository": null,
+ "documentation": null,
+ "categories": [
+  "file-converters",
+  "data-processing"
+ ],
+ "tags": [
+  "csv",
+  "excel",
+  "parquet",
+  "sqlite",
+  "jsonl"
+ ],
+ "capabilities": [
+  "file-conversion",
+  "diffing"
+ ],
+ "use_cases": [
+  "data-cleaning",
+  "data-analysis",
+  "file-conversion"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "free",
+  "free_plan": true,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": false,
+ "license": null,
+ "self_hosted": false,
+ "no_signup": true,
+ "offline_support": false,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": false,
+  "api_documentation": null,
+  "mcp": false,
+  "mcp_endpoint": null,
+  "cli": false,
+  "webhooks": false
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Runs in a web browser; no desktop or offline application.",
+  "Four tools (CSV Cleaner, Excel Sheet Splitter, Excel to SQL, Parquet to CSV) are labeled secure server processing on the site; the other tools run in the browser."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-31",
+  "sources": [
+   "https://zetrenoid.com",
+   "https://zetrenoid.com/data-tools"
+  ],
+  "checked_by": "LahiruDilhara",
+  "notes": "Submitted by the site maker; categories and limitations taken from the site pages."
+ },
+ "submitted_by": "LahiruDilhara",
+ "maintainer_affiliation": true,
+ "added_at": "2026-12-31",
+ "updated_at": "2026-12-31",
+ "status": "active"
+}
