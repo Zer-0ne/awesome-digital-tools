@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Reveal, RevealItem, Stagger } from '@/components/reveal';
 import { Breadcrumbs, PageHeader } from '@/components/ui';
-import { CATEGORY_PAGE_MIN, getCategoryIndex, getCategoryPages, getGroups, getStats } from '@/lib/data';
+import { CATEGORY_PAGE_MIN, getCategoryCounts, getCategoryIndex, getCategoryPages, getGroups, getStats } from '@/lib/data';
 import { SITE_NAME, asset } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -17,12 +17,12 @@ export default function CategoriesPage() {
   const index = getCategoryIndex();
   const catPages = getCategoryPages();
   const stats = getStats();
+  const groupCounts = getCategoryCounts();
 
   const used = new Set<string>();
   for (const list of Object.values(index)) for (const t of list) for (const c of t.categories) used.add(c);
 
-  const groupTotal = (gs: (typeof groups)[number]) =>
-    (index[gs.cat.id] || []).length + gs.kids.reduce((n, k) => n + (index[k.id] || []).length, 0);
+  const groupTotal = (gs: (typeof groups)[number]) => groupCounts[gs.cat.id] || 0;
   const shown = groups.map((g) => ({ ...g, total: groupTotal(g) })).filter((g) => g.total > 0);
 
   return (
@@ -54,7 +54,7 @@ export default function CategoriesPage() {
                     <li key={k.id}>
                       <Link href={`/categories/${k.id}`}>
                         <span>{k.name}</span>
-                        <span className="n">{(index[k.id] || []).length}</span>
+                        <span className="n">{groupCounts[k.id] || 0}</span>
                       </Link>
                     </li>
                   ))}
@@ -67,7 +67,8 @@ export default function CategoriesPage() {
       </Stagger>
       <Reveal>
         <p className="pb-12 text-sm text-muted">
-          Smaller categories still appear in{' '}
+          Smaller categories (under {CATEGORY_PAGE_MIN} tools) don't get a page of their own — their tools are listed on their
+          group page (linked above when the group has one), in{' '}
           <Link className="link-underline" href="/tools">
             the full list
           </Link>{' '}

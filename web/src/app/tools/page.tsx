@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import { ToolList } from '@/components/tool-list';
 import { Breadcrumbs, PageHeader } from '@/components/ui';
-import { getCategoryDoc, getCategoryIndex, getCategoryNameMap, getSearchIndex } from '@/lib/data';
+import { getCategoryCounts, getCategoryDescendants, getCategoryDoc, getCategoryNameMap, getSearchIndex } from '@/lib/data';
 import { SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -14,11 +14,20 @@ export const metadata: Metadata = {
 
 export default function ToolsPage() {
   const index = getSearchIndex();
-  const categoryIndex = getCategoryIndex();
   const categoryNames = getCategoryNameMap();
-  const categoryOptions = getCategoryDoc()
-    .categories.filter((c) => (categoryIndex[c.id] || []).length > 0)
-    .map((c) => ({ id: c.id, label: c.name }));
+  const counts = getCategoryCounts();
+  const cats = getCategoryDoc().categories;
+  // Every category with tools in its subtree is selectable — parents included (their filter
+  // matches the whole subtree), top-level groups first.
+  const categoryOptions = cats
+    .filter((c) => (counts[c.id] || 0) > 0)
+    .sort(
+      (a, b) =>
+        Number(Boolean(a.parent)) - Number(Boolean(b.parent)) || a.name.localeCompare(b.name),
+    )
+    .map((c) => ({ id: c.id, label: c.parent ? `— ${c.name}` : c.name }));
+  const categoryMatch: Record<string, string[]> = {};
+  for (const c of cats) categoryMatch[c.id] = getCategoryDescendants(c.id);
 
   return (
     <>
@@ -38,6 +47,7 @@ export default function ToolsPage() {
             tools={index.tools}
             categoryNames={categoryNames}
             categoryOptions={categoryOptions}
+            categoryMatch={categoryMatch}
             total={index.count}
           />
         </Suspense>
