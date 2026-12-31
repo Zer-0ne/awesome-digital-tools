@@ -217,6 +217,19 @@ class TestSite(unittest.TestCase):
         self.assertIn('href="assets/style.css"', html)
         self.assertIn('src="assets/app.js"', html)
 
+    def test_affiliation_disclosure_describes_the_submitter_not_the_directory_author(self):
+        # maintainer_affiliation means the submitter is affiliated with the listed tool (vendor or
+        # owner product), not that the directory's author maintains the tool. Vendor submissions
+        # (e.g. querylatch) must not be labelled as the directory author's own work.
+        affiliated = [p for p in sorted((SITE / "tools").glob("*.html")) if "Disclosure:" in p.read_text(encoding="utf-8")]
+        self.assertTrue(affiliated)
+        for p in affiliated:
+            html = p.read_text(encoding="utf-8")
+            self.assertIn("submitted by someone affiliated with this tool", html, p.name)
+            self.assertNotIn("Disclosure:</strong> maintained by the author", html, p.name)
+        web_page = ROOT / "web" / "src" / "app" / "tools" / "[id]" / "page.tsx"
+        self.assertIn("submitted by someone affiliated with this tool", web_page.read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

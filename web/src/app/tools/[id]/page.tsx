@@ -204,8 +204,8 @@ export default async function ToolPage({ params }: Params) {
           <Reveal>
             <Callout>
               <p>
-                <strong>Disclosure:</strong> maintained by the author of this directory. Listed under the same rules and
-                checked the same way as every other entry.
+                <strong>Disclosure:</strong> submitted by someone affiliated with this tool. Listed under the same rules
+                and checked the same way as every other entry.
               </p>
             </Callout>
           </Reveal>
