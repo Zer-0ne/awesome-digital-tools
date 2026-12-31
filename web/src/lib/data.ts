@@ -47,15 +47,36 @@ export function getCategoryIndex(): Record<string, Tool[]> {
   return index;
 }
 
+/** Category id plus all of its descendants (children, grandchildren, …), depth-first. */
+export function getCategoryDescendants(catId: string): string[] {
+  const cats = getCategoryDoc().categories;
+  const out = [catId];
+  for (const c of cats) if (c.parent && out.includes(c.parent) && !out.includes(c.id)) out.push(c.id);
+  // keep expanding until no new child is found (handles arbitrary nesting depths)
+  for (let i = 0; i < cats.length; i += 1) {
+    for (const c of cats) if (c.parent && out.includes(c.parent) && !out.includes(c.id)) out.push(c.id);
+  }
+  return out;
+}
+
+/** Category id -> number of UNIQUE tools in that category's subtree (self + descendants). */
+export function getCategoryCounts(): Record<string, number> {
+  const tools = getTools();
+  const cats = getCategoryDoc().categories;
+  const counts: Record<string, number> = {};
+  for (const c of cats) {
+    const ids = new Set(getCategoryDescendants(c.id));
+    counts[c.id] = tools.filter((t) => (t.categories || []).some((x) => ids.has(x))).length;
+  }
+  return counts;
+}
+
 export function getCategoryPages(): Set<string> {
   const cats = getCategoryDoc().categories;
-  const index = getCategoryIndex();
+  const counts = getCategoryCounts();
   const pages = new Set<string>();
   for (const cat of cats) {
-    const kids = cats.filter((k) => k.parent === cat.id);
-    const own = (index[cat.id] || []).length;
-    const kidPages = kids.some((k) => (index[k.id] || []).length >= CATEGORY_PAGE_MIN);
-    if (own >= CATEGORY_PAGE_MIN || (kids.length > 0 && kidPages)) pages.add(cat.id);
+    if ((counts[cat.id] || 0) >= CATEGORY_PAGE_MIN) pages.add(cat.id);
   }
   return pages;
 }
@@ -68,11 +89,7 @@ export function getGroups(): { cat: Category; kids: Category[] }[] {
 }
 
 export function groupCount(catId: string): number {
-  const cats = getCategoryDoc().categories;
-  const index = getCategoryIndex();
-  let n = (index[catId] || []).length;
-  for (const c of cats) if (c.parent === catId) n += (index[c.id] || []).length;
-  return n;
+  return getCategoryCounts()[catId] || 0;
 }
 
 export function getCollections(): Collection[] {

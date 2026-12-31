@@ -11,6 +11,7 @@ type Props = {
   tools: SearchTool[];
   categoryNames: Record<string, string>;
   categoryOptions: { id: string; label: string }[];
+  categoryMatch: Record<string, string[]>;
   total: number;
 };
 
@@ -38,8 +39,13 @@ function matches(
   pricing: string,
   flag: string,
   categoryNames: Record<string, string>,
+  categoryMatch: Record<string, string[]>,
 ): boolean {
-  if (category && !t.categories?.includes(category)) return false;
+  if (category) {
+    // A parent category matches every tool in its subtree, not only tools tagged with the parent id.
+    const ids = categoryMatch[category] ?? [category];
+    if (!t.categories?.some((c) => ids.includes(c))) return false;
+  }
   if (pricing && t.pricing.model !== pricing) return false;
   if (flag === 'self_hosted' && t.self_hosted !== true) return false;
   if (flag === 'open_source' && t.open_source !== true) return false;
@@ -66,7 +72,7 @@ function matches(
   return true;
 }
 
-export function ToolList({ tools, categoryNames, categoryOptions, total }: Props) {
+export function ToolList({ tools, categoryNames, categoryOptions, categoryMatch, total }: Props) {
   const router = useRouter();
   const pathname = usePathname() || '/tools';
   const searchParams = useSearchParams();
@@ -104,9 +110,9 @@ export function ToolList({ tools, categoryNames, categoryOptions, total }: Props
   const rows: Row[] = useMemo(
     () =>
       tools
-        .filter((t) => matches(t, deferredQ.trim(), category, pricing, flag, categoryNames))
+        .filter((t) => matches(t, deferredQ.trim(), category, pricing, flag, categoryNames, categoryMatch))
         .map((t) => rowFromSearchTool(t, categoryNames)),
-    [tools, deferredQ, category, pricing, flag, categoryNames],
+    [tools, deferredQ, category, pricing, flag, categoryNames, categoryMatch],
   );
 
   const active = Boolean(q || category || pricing || flag);

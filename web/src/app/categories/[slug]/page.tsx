@@ -6,6 +6,7 @@ import { ToolRows } from '@/components/tool-row';
 import { Breadcrumbs, PageHeader, Tag } from '@/components/ui';
 import {
   CATEGORY_PAGE_MIN,
+  getCategoryCounts,
   getCategoryDoc,
   getCategoryIndex,
   getCategoryNameMap,
@@ -13,6 +14,7 @@ import {
   getStats,
 } from '@/lib/data';
 import { rowFromTool } from '@/lib/rows';
+import type { Tool } from '@/lib/types';
 import { SITE_NAME, asset } from '@/lib/site';
 
 type Params = { params: Promise<{ slug: string }> };
@@ -25,11 +27,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const cat = getCategoryDoc().categories.find((c) => c.id === slug);
   if (!cat) return {};
-  const index = getCategoryIndex();
-  const kids = getCategoryDoc().categories.filter(
-    (k) => k.parent === cat.id && (index[k.id] || []).length >= CATEGORY_PAGE_MIN,
-  );
-  const n = (index[cat.id] || []).length + kids.reduce((a, k) => a + (index[k.id] || []).length, 0);
+  const n = getCategoryCounts()[cat.id] || 0;
   return {
     title: `${cat.name} tools — ${SITE_NAME}`,
     description: `${cat.description || ''} ${n} reviewed listings with licence, pricing and self-hosting details.`.trim().slice(0, 160),
@@ -48,14 +46,37 @@ export default async function CategoryPage({ params }: Params) {
   const names = getCategoryNameMap();
   const { builtDate } = getStats();
   const items = [...(index[cat.id] || [])].sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
-  const kids = cats.filter(
-    (k) => k.parent === cat.id && (index[k.id] || []).length >= CATEGORY_PAGE_MIN && catPages.has(k.id),
+  const children = cats.filter((k) => k.parent === cat.id);
+  const kids = children.filter(
+    (k) => (index[k.id] || []).length >= CATEGORY_PAGE_MIN && catPages.has(k.id),
   );
+  const smallKids = children.filter((k) => {
+    const c = (index[k.id] || []).length;
+    return c > 0 && c < CATEGORY_PAGE_MIN;
+  });
   const parent = cat.parent ? cats.find((c) => c.id === cat.parent) : null;
-  const n = items.length + kids.reduce((a, k) => a + (index[k.id] || []).length, 0);
   const related = (cat.related || []).filter((r) => catPages.has(r));
 
-  const allTools = [...items, ...kids.flatMap((k) => index[k.id] || [])];
+  // Unique tools across the whole subtree — header count and stats must not double count tools
+  // that sit in several subcategories, and tools in subcategories too small for their own page
+  // must still be listed on the parent page (otherwise they are invisible in the category view).
+  const seen = new Set<string>();
+  const allTools: Tool[] = [];
+  for (const t of [
+    ...items,
+    ...kids.flatMap((k) => index[k.id] || []),
+    ...smallKids.flatMap((k) => index[k.id] || []),
+  ]) {
+    if (!seen.has(t.id)) {
+      seen.add(t.id);
+      allTools.push(t);
+    }
+  }
+  const shown = new Set<string>([...items, ...kids.flatMap((k) => index[k.id] || [])].map((t) => t.id));
+  const extraTools = allTools
+    .filter((t) => !shown.has(t.id))
+    .sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
+  const n = allTools.length;
   const summary = [
     { label: 'Listings', value: n },
     { label: 'Verified', value: allTools.filter((t) => t.verification.status === 'verified').length },
@@ -138,6 +159,16 @@ export default async function CategoryPage({ params }: Params) {
           />
         </section>
       ))}
+
+      {extraTools.length > 0 ? (
+        <section className="block">
+          <div className="block-head">
+            <h2>Also in {cat.name}</h2>
+            <span className="text-sm text-muted">{extraTools.length} tools</span>
+          </div>
+          <ToolRows rows={extraTools.map((t) => rowFromTool(t, names, { showCats: false }))} />
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <p className="mt-4 flex flex-wrap items-center gap-2 text-sm">
