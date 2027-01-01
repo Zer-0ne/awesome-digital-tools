@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "true-cost-calculator",
+  "name": "True Cost Calculator",
+  "description": "Browser-based ownership calculator that estimates 3-year total cost and cost per use for consumer products by factoring in purchase price, consumables, replacement intervals, and expected lifespan.",
+  "website": "https://isitworthbuying.org/tools/true-cost-calculator/",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "calculators",
+    "ecommerce"
+  ],
+  "tags": [
+    "cost-per-use",
+    "ownership-calculator",
+    "consumer-tools",
+    "browser-calculator"
+  ],
+  "capabilities": [
+    "local-processing"
+  ],
+  "use_cases": [
+    "research",
+    "ecommerce"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "cli": false,
+    "webhooks": false
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Estimates depend on user-supplied lifespan and usage frequency assumptions."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://isitworthbuying.org/tools/true-cost-calculator/"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by site maintainer."
+  },
+  "submitted_by": "Alexlovereading",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}
