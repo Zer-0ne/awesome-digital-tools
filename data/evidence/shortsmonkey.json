@@ -37,18 +37,179 @@
     "checked_at": "2027-01-01",
     "claims": [
       {
+        "claim": "name",
+        "supported": true,
+        "kind": "quote",
+        "quote": "ShortsMonkey is a YouTube outlier finder and Shorts analyzer.",
+        "source": "https://shortsmonkey.com/llms.txt"
+      },
+      {
         "claim": "website",
         "supported": true,
         "kind": "metadata",
-        "quote": "YouTube Outlier Finder & Shorts Analyzer — Viral Videos from Small Channels | ShortsMonkey",
+        "quote": "https://shortsmonkey.com returned HTTP 200 and redirected to https://www.shortsmonkey.com/en with title: YouTube Outlier Finder & Shorts Analyzer — Viral Videos from Small Channels | ShortsMonkey",
         "source": "https://shortsmonkey.com"
       },
       {
-        "claim": "pricing.limitations",
+        "claim": "documentation",
+        "supported": true,
+        "kind": "quote",
+        "quote": "REST API data operations allow 10 calls per account per day; MCP has no daily call cap.",
+        "source": "https://shortsmonkey.com/en/docs"
+      },
+      {
+        "claim": "description.views_subscribers",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Research YouTube ideas from small-channel videos. Compare public views, subscriber counts and video formats.",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "description.shorts_long",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Both Shorts and long-form videos are covered.",
+        "source": "https://shortsmonkey.com/llms.txt"
+      },
+      {
+        "claim": "description.mcp",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Create an account token and connect ShortsMonkey hot-video rankings, outlier search, and single-video analysis to Cursor Agent.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "description.mcp_search",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Search outlier videos by keyword, region, time range, and V/S ratio.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "description.mcp_video_lookup",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Analyze the channel and performance of a specific YouTube video.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "capabilities.mcp_server",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Three tools available today",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "capabilities.search",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Search outlier videos by keyword, region, time range, and V/S ratio.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "use_cases.creators",
+        "supported": true,
+        "kind": "quote",
+        "quote": "For YouTube creators & teams",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "use_cases.research",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Public metrics to support your own research",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Optional subscriptions support ShortsMonkey and currently provide the same features and search allowance as free access.",
+        "source": "https://shortsmonkey.com/llms.txt"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Rankings, video details and CSV exports are free. Sign in for 10 searches per account each day.",
+        "source": "https://shortsmonkey.com/llms.txt"
+      },
+      {
+        "claim": "pricing.currency",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Starter USD 19.90 /month",
+        "source": "https://shortsmonkey.com/en/pricing"
+      },
+      {
+        "claim": "pricing.limitations.website_searches",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Each account gets 10 free searches per day.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "pricing.limitations.rest_api",
         "supported": true,
         "kind": "quote",
         "quote": "Free read-only YouTube opportunity data. REST business calls share 10 requests per account per Asia/Shanghai day. MCP has no daily call cap. API keys, safety budgets and rate limits still apply.",
         "source": "https://api.shortsmonkey.com/openapi.json"
+      },
+      {
+        "claim": "pricing.limitations.rest_api_calls",
+        "supported": true,
+        "kind": "quote",
+        "quote": "REST API allows 10 calls per account per day, shared by all API keys.",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "limitations.mcp_key",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Bearer sm_live_your_api_key_here",
+        "source": "https://shortsmonkey.com/en/youtube-mcp"
+      },
+      {
+        "claim": "limitations.public_metrics",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Public metrics to support your own research",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "integrations.mcp_endpoint",
+        "supported": true,
+        "kind": "quote",
+        "quote": "MCP: https://mcp.shortsmonkey.com/mcp",
+        "source": "https://shortsmonkey.com/en/docs"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Hosted web product at https://shortsmonkey.com (HTTP 200, sign-in web UI) with a remote MCP server at https://mcp.shortsmonkey.com/mcp; no installable desktop or mobile package is offered.",
+        "source": "https://shortsmonkey.com/en/docs"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Categorised under marketing and mcp-servers: the site targets YouTube creators doing video research and documents a hosted MCP server.",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "tags",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Tags youtube, video research, shorts match the site's YouTube Shorts outlier research positioning.",
+        "source": "https://shortsmonkey.com/en"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Entry sets maintainer_affiliation true; the PR body ticks the maintainer-affiliation box and states 'Agent-assisted submission on behalf of the tool maintainer'.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/69"
       }
     ]
   }
