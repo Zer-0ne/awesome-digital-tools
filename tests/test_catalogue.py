@@ -390,6 +390,29 @@ someone
         self.assertEqual(entry["verification"]["status"], "maintainer_submitted")
         self.assertEqual(entry["website"], "https://acme-notes.com")
 
+    def test_short_affiliation_heading_is_parsed(self):
+        import issue_to_entry as I
+
+        body = """### Tool name
+Acme Notes
+
+### Website URL
+https://acme-notes.com
+
+### One-sentence description
+Local-first Markdown notes with a CLI and a web reader.
+
+### Primary category
+productivity
+
+### Are you the maintainer or affiliated?
+Yes, submitting on behalf of the founder.
+"""
+        fields = I.parse_issue_body(body)
+        entry, problems = I.build_entry(fields, "someone")
+        self.assertEqual(problems, [])
+        self.assertTrue(entry["maintainer_affiliation"])
+
 
 if __name__ == "__main__":
     unittest.main()

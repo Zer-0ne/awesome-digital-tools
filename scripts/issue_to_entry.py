@@ -44,6 +44,7 @@ LABEL_MAP = {
     "limitations": "limitations",
     "why should this be listed": "why",
     "are you the maintainer or affiliated with this tool": "affiliation",
+    "are you the maintainer or affiliated": "affiliation",
     "your name or github handle": "submitter",
     "confirmation": "confirmation",
     "evidence": "evidence",
