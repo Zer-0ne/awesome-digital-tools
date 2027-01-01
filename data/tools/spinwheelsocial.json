@@ -1,0 +1,76 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "spinwheelsocial",
+  "name": "SpinWheelSocial",
+  "description": "Browser-based 3D random name picker and decision wheel using Web Crypto CSPRNG rejection sampling, synthesized Web Audio click feedback, shareable wheel links, and transparent OBS overlay mode.",
+  "website": "https://spinwheelsocial.com/wheel-of-names",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "browser-utilities",
+    "education",
+    "productivity"
+  ],
+  "tags": [
+    "random-picker",
+    "wheel-of-names",
+    "classroom",
+    "giveaway",
+    "obs-overlay"
+  ],
+  "capabilities": [
+    "local-processing"
+  ],
+  "use_cases": [
+    "learning",
+    "collaboration",
+    "communication"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "cli": false,
+    "webhooks": false
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Custom wheel presets stored locally in the browser unless exported via a share link."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://spinwheelsocial.com/wheel-of-names",
+      "https://spinwheelsocial.com/fairness"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by site maintainer."
+  },
+  "submitted_by": "Alexlovereading",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}
