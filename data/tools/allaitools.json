@@ -1,0 +1,71 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "allaitools",
+  "name": "AITools (AllAITools)",
+  "description": "Bilingual English and Chinese directory indexing 107 editorially reviewed AI tools and models across 18 categories with pricing tiers, side-by-side comparisons, and a local AI stack builder.",
+  "website": "https://allaitools.app/",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "tool-registries",
+    "ai-assistants"
+  ],
+  "tags": [
+    "ai-directory",
+    "ai-tools",
+    "comparisons",
+    "bilingual"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "use_cases": [
+    "research"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": null,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "cli": false,
+    "webhooks": false
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Editorial directory coverage focuses on major web AI apps and APIs rather than every GitHub release."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://allaitools.app/"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by site maintainer."
+  },
+  "submitted_by": "Alexlovereading",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}
