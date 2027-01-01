@@ -1,0 +1,72 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "gradecalculator-top",
+  "name": "GradeCalculator.top",
+  "description": "Client-side suite of 26 grade, final exam, EZ grader, curve, and GPA calculators covering weighted course grading and 8 university registrar GPA rule sets without sign-up.",
+  "website": "https://gradecalculator.top/final-grade-calculator",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "calculators",
+    "education"
+  ],
+  "tags": [
+    "grade-calculator",
+    "gpa-calculator",
+    "final-exam",
+    "ez-grader",
+    "students"
+  ],
+  "capabilities": [
+    "local-processing"
+  ],
+  "use_cases": [
+    "learning"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "cli": false,
+    "webhooks": false
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Students should verify institution-specific repeat or pass/fail policies with their registrar."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://gradecalculator.top/final-grade-calculator"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by site maintainer."
+  },
+  "submitted_by": "Alexlovereading",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}
