@@ -1,0 +1,55 @@
+{
+  "id": "shortsmonkey",
+  "fetched_at": "2027-01-01",
+  "website": {
+    "url": "https://shortsmonkey.com",
+    "status": 200,
+    "final_url": "https://www.shortsmonkey.com/en",
+    "title": "YouTube Outlier Finder & Shorts Analyzer — Viral Videos from Small Channels | ShortsMonkey"
+  },
+  "github": null,
+  "license_source": null,
+  "claims_supported": [
+    "name",
+    "description",
+    "website",
+    "documentation",
+    "categories",
+    "tags",
+    "capabilities",
+    "use_cases",
+    "supported_platforms",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.currency",
+    "pricing.limitations",
+    "limitations",
+    "submitted_by",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository",
+    "pricing.price"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2027-01-01",
+    "claims": [
+      {
+        "claim": "website",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "YouTube Outlier Finder & Shorts Analyzer — Viral Videos from Small Channels | ShortsMonkey",
+        "source": "https://shortsmonkey.com"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Free read-only YouTube opportunity data. REST business calls share 10 requests per account per Asia/Shanghai day. MCP has no daily call cap. API keys, safety budgets and rate limits still apply.",
+        "source": "https://api.shortsmonkey.com/openapi.json"
+      }
+    ]
+  }
+}
