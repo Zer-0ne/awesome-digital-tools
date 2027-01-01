@@ -1,0 +1,71 @@
+{
+ "$schema_version": "1.0.0",
+ "id": "korea-public-events",
+ "name": "Korea Public Events",
+ "description": "Daily-updated JSON dataset of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides, also served as a keyless REST API with an OpenAPI 3.1 spec.",
+ "website": "https://maldives7700-commits.github.io",
+ "repository": null,
+ "documentation": "https://maldives7700-commits.github.io/openapi.json",
+ "categories": [
+  "public-apis"
+ ],
+ "tags": [
+  "korea",
+  "events",
+  "open-data",
+  "json-api"
+ ],
+ "capabilities": [],
+ "use_cases": [
+  "data-analysis",
+  "research"
+ ],
+ "supported_platforms": [
+  "web",
+  "api"
+ ],
+ "pricing": {
+  "model": "free",
+  "free_plan": true,
+  "price": null,
+  "currency": null,
+  "limitations": []
+ },
+ "open_source": null,
+ "license": "CC-BY-4.0",
+ "self_hosted": null,
+ "no_signup": true,
+ "offline_support": null,
+ "privacy": {
+  "local_processing": null,
+  "account_required": false,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": true,
+  "api_documentation": "https://maldives7700-commits.github.io/openapi.json",
+  "mcp": false,
+  "mcp_endpoint": null,
+  "cli": false,
+  "webhooks": false
+ },
+ "alternatives_to": [],
+ "limitations": [
+  "Event listings and announcements are written in Korean; English companion indexes and 1,166 English guides are available via llms-en.txt."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2026-12-30",
+  "sources": [
+   "https://maldives7700-commits.github.io",
+   "https://maldives7700-commits.github.io/openapi.json"
+  ],
+  "checked_by": "submitter (@maldives7700-commits)",
+  "notes": "Submitted through a pull request; awaiting maintainer verification."
+ },
+ "submitted_by": "maldives7700-commits",
+ "maintainer_affiliation": true,
+ "added_at": "2026-12-30",
+ "updated_at": "2026-12-30",
+ "status": "active"
+}
