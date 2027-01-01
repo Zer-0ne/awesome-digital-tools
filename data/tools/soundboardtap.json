@@ -1,0 +1,74 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "soundboardtap",
+  "name": "SoundboardTap",
+  "description": "Browser soundboard studio with 340 clickable sound pads and a 12-pad custom board maker driven by 376 Web Audio API synthesizer presets, supporting local 44.1kHz 16-bit WAV export and URL-hash board sharing.",
+  "website": "https://soundboardtap.com/meme-soundboard",
+  "repository": null,
+  "documentation": null,
+  "categories": [
+    "audio-utilities",
+    "browser-utilities"
+  ],
+  "tags": [
+    "soundboard",
+    "web-audio",
+    "wav-export",
+    "streaming",
+    "sound-effects"
+  ],
+  "capabilities": [
+    "audio-editing",
+    "local-processing"
+  ],
+  "use_cases": [
+    "audio-editing",
+    "communication"
+  ],
+  "supported_platforms": [
+    "web"
+  ],
+  "pricing": {
+    "model": "free",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+  },
+  "open_source": false,
+  "license": null,
+  "self_hosted": false,
+  "no_signup": true,
+  "offline_support": null,
+  "privacy": {
+    "local_processing": true,
+    "account_required": false,
+    "data_collection": "minimal"
+  },
+  "integrations": {
+    "api": false,
+    "api_documentation": null,
+    "mcp": false,
+    "mcp_endpoint": null,
+    "cli": false,
+    "webhooks": false
+  },
+  "alternatives_to": [],
+  "limitations": [
+    "Synthesizes audio in real time via Web Audio API rather than hosting copyrighted third-party clips."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://soundboardtap.com/meme-soundboard"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by site maintainer."
+  },
+  "submitted_by": "Alexlovereading",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}
