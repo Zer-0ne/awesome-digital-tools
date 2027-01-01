@@ -4,7 +4,7 @@ Part of **Agent Ecosystem**.
 
 Servers exposing tools and data to MCP clients.
 
-18 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+19 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Servers exposing tools and data to MCP clients.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source | unknown |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source | yes |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source | unknown |
+| [ShortsMonkey](https://shortsmonkey.com) | Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic. | — | freemium | unknown |
 | [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium | unknown |
 
 Related categories: AI Agents, Tool Registries, Public APIs.

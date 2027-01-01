@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 223 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 224 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -10,9 +10,9 @@ Generated index of 223 reviewed tools, grouped by category. The source of truth 
 - [Developer Tools](#developer-tools) (81)
 - [Infrastructure](#infrastructure) (64)
 - [Everyday Digital Tools](#everyday-tools) (36)
-- [Business and Startup Tools](#business-startup) (27)
+- [Business and Startup Tools](#business-startup) (28)
 - [Privacy and Security](#privacy-security) (21)
-- [Agent Ecosystem](#agent-ecosystem) (36)
+- [Agent Ecosystem](#agent-ecosystem) (37)
 - [Other Categories](#other) (36)
 
 ## Artificial Intelligence (40)
@@ -645,7 +645,7 @@ Sending files directly or through short-lived links.
 | [PairDrop](https://pairdrop.net) | Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords. | GPL-3.0 | open\_source |
 | [Wormhole](https://wormhole.app) | End-to-end encrypted file sharing with links that expire after download or 24 hours. | — | free |
 
-## Business and Startup Tools (27)
+## Business and Startup Tools (28)
 
 Tools for building, selling, marketing and running a small company.
 
@@ -690,6 +690,7 @@ Campaign tools, email marketing and landing pages.
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source |
 | [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester) | Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged. | — | freemium |
+| [ShortsMonkey](https://shortsmonkey.com) | Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic. | — | freemium |
 
 ### Analytics
 
@@ -836,7 +837,7 @@ Removing identifying metadata before publishing a file.
 | [ExifTool](https://exiftool.org) | Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files. | GPL-3.0 | open\_source |
 | [Metaryo](https://metaryo.scriptiii.com) | Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding. | Proprietary | free |
 
-## Agent Ecosystem (36)
+## Agent Ecosystem (37)
 
 MCP servers, agent frameworks, memory, orchestration and the registries that index them.
 
@@ -863,6 +864,7 @@ Servers exposing tools and data to MCP clients.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |
+| [ShortsMonkey](https://shortsmonkey.com) | Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic. | — | freemium |
 | [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium |
 
 ### Agent Frameworks

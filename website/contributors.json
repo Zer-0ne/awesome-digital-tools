@@ -74,6 +74,12 @@
       "last_commit": "2026-12-31"
     },
     {
+      "name": "cuilinhao",
+      "commits": 1,
+      "first_commit": "2027-01-01",
+      "last_commit": "2027-01-01"
+    },
+    {
       "name": "gaultier-1337",
       "commits": 1,
       "first_commit": "2027-01-01",
@@ -117,6 +123,10 @@
     },
     {
       "login": "azeemkafridi",
+      "listings": 1
+    },
+    {
+      "login": "cuilinhao",
       "listings": 1
     },
     {
@@ -173,8 +183,8 @@
     }
   ],
   "counts": {
-    "code_contributors": 16,
-    "listing_contributors": 18,
-    "listed_by_community": 19
+    "code_contributors": 17,
+    "listing_contributors": 19,
+    "listed_by_community": 20
   }
 }

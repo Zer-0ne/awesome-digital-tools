@@ -22,6 +22,7 @@ table does not change just because it was rebuilt.
 | Robert Keus | 1 | 2026-12-30 | 2026-12-30 |
 | Tech | 1 | 2026-12-30 | 2026-12-30 |
 | Zhihao Kang | 1 | 2026-12-31 | 2026-12-31 |
+| cuilinhao | 1 | 2027-01-01 | 2027-01-01 |
 | gaultier-1337 | 1 | 2027-01-01 | 2027-01-01 |
 | klcautomation | 1 | 2026-12-30 | 2026-12-30 |
 | not1103 | 1 | 2027-01-01 | 2027-01-01 |

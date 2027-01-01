@@ -4,7 +4,7 @@ Part of **Business and Startup Tools**.
 
 Campaign tools, email marketing and landing pages.
 
-6 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+7 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Campaign tools, email marketing and landing pages.
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source | yes |
 | [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester) | Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged. | — | freemium | unknown |
+| [ShortsMonkey](https://shortsmonkey.com) | Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic. | — | freemium | unknown |
 
 Related categories: SaaS Products, Startup Resources.
 

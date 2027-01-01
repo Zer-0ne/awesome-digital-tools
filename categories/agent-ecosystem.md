@@ -4,7 +4,7 @@ MCP servers, agent frameworks, memory, orchestration and the registries that ind
 
 Subcategories: Agent Communication, [Agent Frameworks](agent-frameworks.md), [Agent Memory](agent-memory.md), [Agent Orchestration](agent-orchestration.md), Agent Skills, [Browser Agents](browser-agents.md), [MCP Servers](mcp-servers.md), Public APIs, [Tool Registries](tool-registries.md)
 
-36 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+37 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Subcategories: Agent Communication, [Agent Frameworks](agent-frameworks.md), [Ag
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source | unknown |
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source | unknown |
 | [Scriptiii AI Tools](https://aitools.scriptiii.com) | Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers. | Proprietary | free | unknown |
+| [ShortsMonkey](https://shortsmonkey.com) | Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic. | — | freemium | unknown |
 | [Stagehand](https://stagehand.dev) | Browser automation framework that mixes deterministic Playwright actions with model-driven ones. | MIT | open\_source | unknown |
 | [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium | unknown |
 

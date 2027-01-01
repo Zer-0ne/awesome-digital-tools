@@ -4,7 +4,7 @@
  "version": "1.0.0",
  "schema_version": "1.0.0",
  "generated_at": "2027-01-01T00:00:00Z",
- "count": 223,
+ "count": 224,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -12613,6 +12613,61 @@
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
    "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "shortsmonkey",
+   "name": "ShortsMonkey",
+   "description": "Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic.",
+   "website": "https://shortsmonkey.com",
+   "documentation": "https://shortsmonkey.com/en/docs",
+   "repository": null,
+   "categories": [
+    "marketing",
+    "mcp-servers"
+   ],
+   "tags": [
+    "youtube",
+    "video research",
+    "shorts"
+   ],
+   "capabilities": [
+    "mcp-server",
+    "search"
+   ],
+   "use_cases": [
+    "research",
+    "marketing"
+   ],
+   "supported_platforms": [
+    "web"
+   ],
+   "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": "USD",
+    "limitations": [
+     "Signed-in users get 10 free searches a day. The REST API separately allows 10 data requests per account per day."
+    ]
+   },
+   "limitations": [
+    "The hosted MCP connection requires a key. View counts and subscriber counts are public metrics."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2027-01-01",
+    "sources": [
+     "https://shortsmonkey.com/en",
+     "https://shortsmonkey.com/en/youtube-mcp",
+     "https://api.shortsmonkey.com/openapi.json"
+    ]
+   },
+   "submitted_by": "cuilinhao",
+   "maintainer_affiliation": true,
+   "status": "active",
+   "added_at": "2027-01-01",
+   "updated_at": "2027-01-01"
   },
   {
    "$schema_version": "1.0.0",

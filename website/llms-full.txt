@@ -1624,6 +1624,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## ShortsMonkey
+- id: shortsmonkey
+- website: https://shortsmonkey.com
+- repository: none
+- categories: marketing, mcp-servers
+- summary: Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-01
+
 ## SQLite
 - id: sqlite
 - website: https://sqlite.org
