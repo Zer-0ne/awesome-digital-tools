@@ -4,7 +4,7 @@ AI assistants, agents, generators, local models and the infrastructure around th
 
 Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI Audio Tools](ai-audio.md), [AI Automation](ai-automation.md), [AI Coding Tools](ai-coding.md), [AI Image Tools](ai-image.md), AI Video Tools, AI Writing Tools, [LLM Infrastructure](llm-infrastructure.md), [Local AI](local-ai.md), [RAG Tools](rag-tools.md)
 
-40 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+40 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

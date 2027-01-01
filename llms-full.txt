@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2026-12-31. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2027-01-01. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -21,6 +21,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: MIT-licensed workflow automation with pieces for common SaaS tools and an AI step.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: verified as of 2026-12-28
+
+## Adspy
+- id: adspy
+- website: https://adspy.sh
+- repository: none
+- categories: marketing, mcp-servers
+- summary: MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS.
+- pricing: paid; licence: unknown; open source: False; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-01
 
 ## age
 - id: age

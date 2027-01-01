@@ -4,10 +4,11 @@ Part of **Business and Startup Tools**.
 
 Campaign tools, email marketing and landing pages.
 
-5 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+6 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
+| [Adspy](https://adspy.sh) | MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS. | — | paid | no |
 | [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium | no |
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source | yes |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source | yes |

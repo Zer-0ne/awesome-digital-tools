@@ -3,8 +3,8 @@
  "description": "Curated directory of digital tools, open-source software, developer utilities, AI agents, MCP servers, APIs and self-hosted apps.",
  "version": "1.0.0",
  "schema_version": "1.0.0",
- "generated_at": "2026-12-31T00:00:00Z",
- "count": 222,
+ "generated_at": "2027-01-01T00:00:00Z",
+ "count": 223,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -149,6 +149,71 @@
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
    "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "adspy",
+   "name": "Adspy",
+   "description": "MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS.",
+   "website": "https://adspy.sh",
+   "documentation": "https://adspy.sh/connect",
+   "repository": null,
+   "categories": [
+    "marketing",
+    "mcp-servers"
+   ],
+   "tags": [
+    "ad library",
+    "competitor research",
+    "meta ads",
+    "google ads",
+    "tiktok ads",
+    "mcp"
+   ],
+   "capabilities": [
+    "mcp-server",
+    "search"
+   ],
+   "use_cases": [
+    "marketing",
+    "research"
+   ],
+   "supported_platforms": [
+    "web"
+   ],
+   "pricing": {
+    "model": "paid",
+    "free_plan": false,
+    "price": "Starter $19, Pro $39, Scale $99 a month; Enterprise on contract",
+    "currency": "USD",
+    "limitations": [
+     "No free plan. The first subscription starts with a 3-day free trial, card required."
+    ]
+   },
+   "open_source": false,
+   "license": null,
+   "self_hosted": false,
+   "no_signup": false,
+   "limitations": [
+    "Public ads and posts only: no spend, conversions, reach or ROAS, and it never connects your own ad or social accounts.",
+    "TikTok ads cover ads shown in Europe, the UK, Switzerland, Turkey and Brazil; Pinterest ads those shown in the EU, Norway, Turkey and Brazil.",
+    "Starter covers one source (Meta, Google, TikTok or Pinterest); Pro and Scale cover all four."
+   ],
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2027-01-01",
+    "sources": [
+     "https://adspy.sh/llms.txt",
+     "https://adspy.sh/pricing"
+    ],
+    "checked_by": null,
+    "notes": "Submitted by the maker (BURIZA, publisher of Adspy). Facts read on the site's llms.txt and pricing page on 1 Jan 2027. Not affiliated with AdSpy (adspy.com)."
+   },
+   "submitted_by": "gaultier-1337",
+   "maintainer_affiliation": true,
+   "status": "active",
+   "added_at": "2027-01-01",
+   "updated_at": "2027-01-01"
   },
   {
    "$schema_version": "1.0.0",

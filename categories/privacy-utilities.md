@@ -4,7 +4,7 @@ Part of **Privacy and Security**.
 
 Blocking trackers, spoofing and reducing exposure.
 
-7 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+7 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

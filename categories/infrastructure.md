@@ -4,7 +4,7 @@ Self-hosting, containers, databases, observability and deployment.
 
 Subcategories: [CI/CD](ci-cd.md), Cloud Platforms, [Databases](databases.md), [DevOps](devops.md), [Docker and Podman](containers.md), [Hosting and Deployment](hosting.md), Logging, [Monitoring](monitoring.md), [Networking](networking.md), [Self-Hosted Software](self-hosted.md), [Vector Databases](vector-databases.md)
 
-64 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+64 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

@@ -27,7 +27,7 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**222 reviewed tools** · 170 open source · 73 self-hostable · 13 free to use · 14 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**223 reviewed tools** · 170 open source · 73 self-hostable · 13 free to use · 14 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
@@ -35,15 +35,16 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 | [Developer Tools](categories/developer-tools.md) | 81 | Everything used to write, test, debug, ship and document software. |
 | [Infrastructure](categories/infrastructure.md) | 64 | Self-hosting, containers, databases, observability and deployment. |
 | [Everyday Digital Tools](categories/everyday-tools.md) | 36 | Practical utilities for documents, media and files — mostly free, many browser-based. |
-| [Business and Startup Tools](categories/business-startup.md) | 26 | Tools for building, selling, marketing and running a small company. |
+| [Business and Startup Tools](categories/business-startup.md) | 27 | Tools for building, selling, marketing and running a small company. |
 | [Privacy and Security](categories/privacy-security.md) | 21 | Encryption, authentication, auditing and tools that keep data on your device. |
-| [Agent Ecosystem](categories/agent-ecosystem.md) | 35 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
+| [Agent Ecosystem](categories/agent-ecosystem.md) | 36 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 36 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 222 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 223 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
+- [Adspy](data/tools/adspy.json) — MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their orga
 - [Zetrenoid](data/tools/zetrenoid.json) — Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view
 - [QueryLatch](data/tools/querylatch.json) — Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude und
 - [Libo MCP](data/tools/libo-mcp.json) — A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrie
@@ -51,7 +52,6 @@ All 222 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools
 - [WorldMoney Board](data/tools/worldmoney-board.json) — A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof
 - [Prism](data/tools/prism.json) — Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags c
 - [MartLLM](data/tools/martllm.json) — Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with
-- [Leadsets](data/tools/leadsets.json) — Hosted data service for finding B2B prospects, enriching people and company records, and checking work email a
 
 ### Collections with a stated criterion
 

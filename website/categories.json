@@ -864,7 +864,7 @@
     "startup-resources"
    ],
    "description": "Campaign tools, email marketing and landing pages.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "analytics",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 17
+   "count": 18
   },
   {
    "id": "agent-frameworks",

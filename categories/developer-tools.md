@@ -4,7 +4,7 @@ Everything used to write, test, debug, ship and document software.
 
 Subcategories: [API Development](api-development.md), [API Testing](api-testing.md), [CLI Tools](cli-tools.md), [Code Editors](code-editors.md), Code Generators, Debugging, [Developer Productivity](developer-productivity.md), [Documentation Tools](documentation.md), [Git Utilities](git-utilities.md), IDEs, [Package Management](package-management.md), SDKs and Libraries, [Testing](testing.md)
 
-81 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+81 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

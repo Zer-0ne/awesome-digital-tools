@@ -4,11 +4,12 @@ Tools for building, selling, marketing and running a small company.
 
 Subcategories: AEO, [Analytics](analytics.md), Automation, CRM, [Customer Support](customer-support.md), E-commerce, GEO, [Marketing](marketing.md), Productivity, Project Management, [SaaS Products](saas.md), SEO, Startup Resources
 
-26 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+27 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
 | [Activepieces](https://activepieces.com) | MIT-licensed workflow automation with pieces for common SaaS tools and an AI step. | MIT | open\_source | yes |
+| [Adspy](https://adspy.sh) | MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS. | — | paid | no |
 | [AppFlowy](https://appflowy.io) | Local-first workspace for notes, documents and kanban boards, built as an open-source Notion alternative. | AGPL-3.0 | open\_source | unknown |
 | [Baserow](https://baserow.io) | Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment. | MIT | open\_source | yes |
 | [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium | no |

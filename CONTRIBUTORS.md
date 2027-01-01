@@ -10,7 +10,7 @@ table does not change just because it was rebuilt.
 
 | Contributor | Commits | First commit | Last commit |
 |---|---:|---|---|
-| Sahil Khan | 43 | 2026-12-28 | 2026-12-31 |
+| Sahil Khan | 45 | 2026-12-28 | 2027-01-01 |
 | AL Global | 1 | 2026-12-30 | 2026-12-30 |
 | Arslan Nasir | 1 | 2026-12-30 | 2026-12-30 |
 | FastFaceSwap | 1 | 2026-12-31 | 2026-12-31 |
@@ -22,6 +22,7 @@ table does not change just because it was rebuilt.
 | Robert Keus | 1 | 2026-12-30 | 2026-12-30 |
 | Tech | 1 | 2026-12-30 | 2026-12-30 |
 | Zhihao Kang | 1 | 2026-12-31 | 2026-12-31 |
+| gaultier-1337 | 1 | 2027-01-01 | 2027-01-01 |
 | klcautomation | 1 | 2026-12-30 | 2026-12-30 |
 | not1103 | 1 | 2027-01-01 | 2027-01-01 |
 | swswordholy-tech | 1 | 2026-12-29 | 2026-12-29 |

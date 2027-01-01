@@ -4,10 +4,11 @@ MCP servers, agent frameworks, memory, orchestration and the registries that ind
 
 Subcategories: Agent Communication, [Agent Frameworks](agent-frameworks.md), [Agent Memory](agent-memory.md), [Agent Orchestration](agent-orchestration.md), Agent Skills, [Browser Agents](browser-agents.md), [MCP Servers](mcp-servers.md), Public APIs, [Tool Registries](tool-registries.md)
 
-35 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+36 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
+| [Adspy](https://adspy.sh) | MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS. | — | paid | no |
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium | yes |
 | [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free | no |
 | [AutoGen](https://microsoft.github.io/autogen) | Microsoft's framework for multi-agent conversations and event-driven agent systems. | CC-BY-4.0 | open\_source | unknown |

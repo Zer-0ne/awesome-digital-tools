@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 222 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 223 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -10,9 +10,9 @@ Generated index of 222 reviewed tools, grouped by category. The source of truth 
 - [Developer Tools](#developer-tools) (81)
 - [Infrastructure](#infrastructure) (64)
 - [Everyday Digital Tools](#everyday-tools) (36)
-- [Business and Startup Tools](#business-startup) (26)
+- [Business and Startup Tools](#business-startup) (27)
 - [Privacy and Security](#privacy-security) (21)
-- [Agent Ecosystem](#agent-ecosystem) (35)
+- [Agent Ecosystem](#agent-ecosystem) (36)
 - [Other Categories](#other) (36)
 
 ## Artificial Intelligence (40)
@@ -645,7 +645,7 @@ Sending files directly or through short-lived links.
 | [PairDrop](https://pairdrop.net) | Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords. | GPL-3.0 | open\_source |
 | [Wormhole](https://wormhole.app) | End-to-end encrypted file sharing with links that expire after download or 24 hours. | — | free |
 
-## Business and Startup Tools (26)
+## Business and Startup Tools (27)
 
 Tools for building, selling, marketing and running a small company.
 
@@ -684,6 +684,7 @@ Campaign tools, email marketing and landing pages.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Adspy](https://adspy.sh) | MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS. | — | paid |
 | [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
@@ -835,7 +836,7 @@ Removing identifying metadata before publishing a file.
 | [ExifTool](https://exiftool.org) | Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files. | GPL-3.0 | open\_source |
 | [Metaryo](https://metaryo.scriptiii.com) | Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding. | Proprietary | free |
 
-## Agent Ecosystem (35)
+## Agent Ecosystem (36)
 
 MCP servers, agent frameworks, memory, orchestration and the registries that index them.
 
@@ -845,6 +846,7 @@ Servers exposing tools and data to MCP clients.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Adspy](https://adspy.sh) | MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS. | — | paid |
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium |
 | [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |

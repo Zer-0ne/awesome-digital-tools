@@ -4,7 +4,7 @@ Encryption, authentication, auditing and tools that keep data on your device.
 
 Subcategories: [Authentication](authentication.md), [Encryption](encryption.md), [Metadata Removal](metadata-removal.md), [Password Managers](password-managers.md), [Privacy Utilities](privacy-utilities.md), Secure File Sharing, Security Auditing
 
-21 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+21 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
