@@ -1,0 +1,43 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "ai-health-export",
+  "name": "AI Health Export",
+  "description": "Mobile app for exporting Apple Health metrics from iPhone and iPad to CSV for use in a spreadsheet, with optional in-app chat to explore the data.",
+  "website": "https://aihealthexport.com",
+  "documentation": "https://apps.apple.com/us/app/ai-health-export/id6754156359",
+  "categories": [
+    "mobile-apps"
+  ],
+  "supported_platforms": [
+    "ios"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": "$14.99 USD for Lifetime Export. Optional AI Health Chat is $14.99/month or $149.99/year.",
+    "currency": "USD",
+    "limitations": [
+      "Basic CSV export covers the most recent seven days and up to 20 selectable metrics."
+    ]
+  },
+  "open_source": false,
+  "self_hosted": false,
+  "limitations": [
+    "Available for iPhone and iPad. The supported Apple Health metrics depend on the device and OS.",
+    "CSV export runs locally. Optional AI Health Chat uses Gemini with the user's consent."
+  ],
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-28",
+    "sources": [
+      "https://aihealthexport.com",
+      "https://apps.apple.com/us/app/ai-health-export/id6754156359"
+    ],
+    "checked_by": "shifteddevlabs"
+  },
+  "submitted_by": "shifteddevlabs",
+  "maintainer_affiliation": true,
+  "added_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "status": "active"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ai-health-export",
+  "fetched_at": "2026-12-28",
+  "website": {
+    "url": "https://aihealthexport.com"
+  },
+  "claims_supported": [
+    "supported_platforms",
+    "pricing"
+  ],
+  "verification_pass_2": {
+    "claims": [
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "source": "https://apps.apple.com/us/app/ai-health-export/id6754156359",
+        "kind": "metadata"
+      },
+      {
+        "claim": "pricing",
+        "supported": true,
+        "source": "https://aihealthexport.com",
+        "kind": "pass1_text"
+      }
+    ]
+  }
+}
