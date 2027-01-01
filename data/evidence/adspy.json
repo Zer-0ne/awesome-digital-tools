@@ -1,0 +1,238 @@
+{
+  "id": "adspy",
+  "fetched_at": "2027-01-01",
+  "website": {
+    "url": "https://adspy.sh",
+    "status": 200,
+    "final_url": "https://www.adspy.sh/",
+    "title": "Adspy | Ad spy for Meta, Google, TikTok and Pinterest ads"
+  },
+  "github": null,
+  "license_source": null,
+  "claims_supported": [
+    "name",
+    "description",
+    "website",
+    "documentation",
+    "categories",
+    "tags",
+    "capabilities",
+    "use_cases",
+    "supported_platforms",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.price",
+    "pricing.currency",
+    "pricing.limitations",
+    "open_source",
+    "self_hosted",
+    "no_signup",
+    "limitations",
+    "submitted_by",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2027-01-01",
+    "claims": [
+      {
+        "claim": "name",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Adspy",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "https://adspy.sh returned HTTP 200 and redirected to https://www.adspy.sh/ with title: Adspy | Ad spy for Meta, Google, TikTok and Pinterest ads",
+        "source": "https://adspy.sh"
+      },
+      {
+        "claim": "documentation",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Adspy (adspy.sh) is an MCP server for researching public Meta and Google ads and brands' TikTok, YouTube and Instagram posts.",
+        "source": "https://www.adspy.sh/connect.md"
+      },
+      {
+        "claim": "description.studio",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Adspy (adspy.sh) lets you research public ads in its web studio or in your AI assistant.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "description.mcp",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Through its MCP server, Claude, ChatGPT, Claude Code, Codex and other MCP clients search the library, read the available creative analysis, read a brand's ads and organic posts together with a Brand Full Analysis, and keep shared collections.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "description.sources",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Adspy uses public advertising data from Meta (Facebook and Instagram), Google (Ads Transparency Center, including available YouTube creatives), TikTok (ads shown in Europe, the UK, Switzerland, Turkey and Brazil) and Pinterest (ads shown in the EU, Norway, Turkey and Brazil).",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "description.organic_posts",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Adspy also collects the organic posts of brands' TikTok, YouTube and Instagram accounts",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "description.no_spend_roas",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Spend, conversions and ROAS stay in the advertiser's own account, and running time does not tell you whether an ad is profitable.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Plans: Starter $19 a month (one source: Meta, Google, TikTok or Pinterest; 5 followed brands and 5 new brands a month), Pro $39 (every source; 15 followed brands and 15 new brands a month), Scale $99 (every source; 100 followed brands and 50 new brands a month) and Enterprise on contract.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "pricing.price",
+        "supported": true,
+        "kind": "quote",
+        "quote": "# Adspy pricing: Starter $19, Pro $39 and Scale $99 a month",
+        "source": "https://www.adspy.sh/pricing.md"
+      },
+      {
+        "claim": "pricing.currency",
+        "supported": true,
+        "kind": "quote",
+        "quote": "$19 per month",
+        "source": "https://www.adspy.sh/pricing.md"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "quote": "No free plan; the first subscription starts with a 3-day free trial, card required.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "quote": "No free plan; the first subscription starts with a 3-day free trial, card required.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "limitations.public_only",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Not for: competitor spend, ROAS, reach or conversions; your own ad or social accounts (Adspy never connects them)",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "limitations.ad_regions",
+        "supported": true,
+        "kind": "quote",
+        "quote": "TikTok (ads shown in Europe, the UK, Switzerland, Turkey and Brazil) and Pinterest (ads shown in the EU, Norway, Turkey and Brazil)",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "limitations.starter_sources",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Starter covers the one source its organization chooses, and a change applies at renewal.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "capabilities.mcp_server",
+        "supported": true,
+        "kind": "quote",
+        "quote": "- Endpoint: https://www.adspy.sh/mcp (Streamable HTTP, OAuth sign-in in the browser).",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "capabilities.search",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Through its MCP server, Claude, ChatGPT, Claude Code, Codex and other MCP clients search the library",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Endpoint: https://www.adspy.sh/mcp (Streamable HTTP, OAuth sign-in in the browser). Requires a paid plan (Starter, Pro, Scale or Enterprise)",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "llms.txt describes an ad-research MCP server and web studio for marketing teams; categories marketing and mcp-servers fit the product.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "tags",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "llms.txt describes an ad library and competitor research across Meta, Google, TikTok and Pinterest ads, offered as an MCP server.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "use_cases",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "llms.txt lists marketing research uses: ad examples by brand, creative analysis, competitor tracking and organic posts.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "The product is a web studio plus a Streamable HTTP MCP endpoint; no desktop, mobile or CLI client is offered.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "open_source",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "No public source repository is linked from llms.txt or the site; Adspy is published and operated commercially by BURIZA.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "self_hosted",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Adspy is a hosted service at adspy.sh with a hosted MCP endpoint; no self-hosting option is mentioned.",
+        "source": "https://www.adspy.sh/llms.txt"
+      },
+      {
+        "claim": "submitted_by",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "PR author gaultier-1337 submitted the listing.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/68"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "PR body discloses: I make Adspy (I am Gaultier DACUNTO, BURIZA publishes it), so maintainer_affiliation is true.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/68"
+      }
+    ],
+    "unsupported": [
+      "license",
+      "repository"
+    ]
+  },
+  "notes": "Maintainer-authored evidence record. Sources: site llms.txt, pricing.md and connect.md (all HTTP 200 on 1 Jan 2027). Pricing page and llms.txt agree on Starter $19, Pro $39, Scale $99 a month, Enterprise on contract, no free plan, 3-day trial with card required."
+}
