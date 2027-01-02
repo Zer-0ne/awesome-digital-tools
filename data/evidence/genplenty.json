@@ -1,0 +1,204 @@
+{
+  "id": "genplenty",
+  "fetched_at": "2027-01-02",
+  "website": {
+    "url": "https://genplenty.com",
+    "status": 200,
+    "final_url": "https://genplenty.com",
+    "title": "Generate AI Videos & AI Images with leading models | GenPlenty AI Video Generator"
+  },
+  "github": {
+    "full_name": "CreativeValue/genplenty-mcp",
+    "license": null,
+    "archived": false,
+    "stars": 0,
+    "pushed_at": "2026-12-19",
+    "description": "Generate AI images and videos, check costs, and download files with GenPlenty MCP."
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "name",
+    "description",
+    "website",
+    "categories",
+    "tags",
+    "capabilities.image_generation",
+    "capabilities.image_editing",
+    "capabilities.mcp_server",
+    "supported_platforms",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.currency",
+    "pricing.limitations",
+    "integrations.mcp",
+    "integrations.mcp_endpoint",
+    "maintainer_affiliation",
+    "submitted_by"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository",
+    "pricing.price"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2027-01-02",
+    "claims": [
+      {
+        "claim": "name",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Generate AI Videos & AI Images with leading models",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "description.image_to_video",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Upload a starting image, describe the movement and explore compatible video models in one GenPlenty workspace.",
+        "source": "https://genplenty.com/image-to-video"
+      },
+      {
+        "claim": "description.directions",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Describe subject action separately from camera movement.",
+        "source": "https://genplenty.com/image-to-video"
+      },
+      {
+        "claim": "description.credit_estimate",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Compare the estimated credit cost across models and settings, then choose the balance of quality and cost that works for your final export.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "description.estimate_before_render",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Review the supported output settings and credit estimate in the live workspace before generating.",
+        "source": "https://genplenty.com/image-to-video"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "https://genplenty.com returned HTTP 200 with title: Generate AI Videos & AI Images with leading models | GenPlenty AI Video Generator",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "capabilities.image_generation",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Turn a written prompt into artwork, portraits, or product visuals.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "capabilities.image_editing",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Upload an image and describe the changes you want to make.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "capabilities.mcp_server",
+        "supported": true,
+        "kind": "quote",
+        "quote": "GenPlenty hosts the MCP server.",
+        "source": "https://github.com/CreativeValue/genplenty-mcp"
+      },
+      {
+        "claim": "integrations.mcp",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Generate images and videos from your coding agent.",
+        "source": "https://github.com/CreativeValue/genplenty-mcp"
+      },
+      {
+        "claim": "integrations.mcp_endpoint",
+        "supported": true,
+        "kind": "quote",
+        "quote": "https://genplenty.com/api/mcp",
+        "source": "https://github.com/CreativeValue/genplenty-mcp"
+      },
+      {
+        "claim": "integrations.mcp_transport",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Streamable HTTP",
+        "source": "https://github.com/CreativeValue/genplenty-mcp"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Lite For occasional projects Regular price $8 $5.60 / month",
+        "source": "https://genplenty.com/pricing"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Eligible new users get 60 free credits when they sign up.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "pricing.currency",
+        "supported": true,
+        "kind": "quote",
+        "quote": "currency:\"USD\"",
+        "source": "https://genplenty.com/pricing"
+      },
+      {
+        "claim": "pricing.limitations.shared_balance",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Each estimate uses your full monthly credit balance, shared across images and videos.",
+        "source": "https://genplenty.com/pricing"
+      },
+      {
+        "claim": "pricing.limitations.promotional_credits",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Eligible new users get 60 free credits when they sign up.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Hosted web app at https://genplenty.com (HTTP 200, sign-in) with a browser editor for image and video generation; no installable desktop or mobile package is offered.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Categorised under ai-video and ai-image: the site is an AI video and image generator with image-to-video, text-to-video, text-to-image and image-to-image tools.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "tags",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Tags image-to-video, video-generation, image-generation match the site's image and video generation tool set.",
+        "source": "https://genplenty.com"
+      },
+      {
+        "claim": "submitted_by",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "PR #72 was opened by GitHub user ShakeLv, matching the entry's submitted_by value.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/72"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Entry sets maintainer_affiliation true; the PR body ticks the affiliation box and states 'I work on marketing for GenPlenty.'",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/72"
+      }
+    ],
+    "unsupported": []
+  }
+}
