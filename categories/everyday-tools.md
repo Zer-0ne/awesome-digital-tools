@@ -4,7 +4,7 @@ Practical utilities for documents, media and files — mostly free, many browser
 
 Subcategories: Audio Utilities, [Browser Utilities](browser-utilities.md), Calculators, Compression, [File Converters](file-converters.md), [File Management](file-management.md), [File Sharing](file-sharing.md), [Image Utilities](image-utilities.md), Metadata Tools, OCR, [PDF Tools](pdf-tools.md), QR Code Tools, [Video Utilities](video-utilities.md)
 
-36 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+36 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

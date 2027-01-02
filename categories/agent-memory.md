@@ -4,7 +4,7 @@ Part of **Agent Ecosystem**.
 
 Persistent memory layers for agents.
 
-3 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+3 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

@@ -71,7 +71,7 @@
     "ai-agents"
    ],
    "description": "Image generation, editing and upscaling.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "ai-video",
@@ -86,7 +86,7 @@
     "ai-agents"
    ],
    "description": "Video generation, editing and lip-sync.",
-   "count": 2
+   "count": 3
   },
   {
    "id": "ai-audio",

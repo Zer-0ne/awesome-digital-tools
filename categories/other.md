@@ -4,7 +4,7 @@ Desktop and mobile apps, browser extensions, design, data and collaboration.
 
 Subcategories: [Browser Extensions](browser-extensions.md), [Collaboration](collaboration.md), [Data Processing](data-processing.md), [Design Tools](design-tools.md), [Desktop Applications](desktop-apps.md), Educational Software, Mobile Applications, Open-Source Alternatives, Real-Time Communication
 
-36 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+36 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

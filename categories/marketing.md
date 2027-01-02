@@ -4,7 +4,7 @@ Part of **Business and Startup Tools**.
 
 Campaign tools, email marketing and landing pages.
 
-7 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+7 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

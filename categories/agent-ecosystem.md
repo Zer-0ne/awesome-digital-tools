@@ -4,7 +4,7 @@ MCP servers, agent frameworks, memory, orchestration and the registries that ind
 
 Subcategories: Agent Communication, [Agent Frameworks](agent-frameworks.md), [Agent Memory](agent-memory.md), [Agent Orchestration](agent-orchestration.md), Agent Skills, [Browser Agents](browser-agents.md), [MCP Servers](mcp-servers.md), Public APIs, [Tool Registries](tool-registries.md)
 
-37 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+37 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

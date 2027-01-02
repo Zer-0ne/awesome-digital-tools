@@ -20,6 +20,7 @@ table does not change just because it was rebuilt.
 | Muhammad Azeem | 1 | 2026-12-30 | 2026-12-30 |
 | Pluginmd | 1 | 2026-12-28 | 2026-12-28 |
 | Robert Keus | 1 | 2026-12-30 | 2026-12-30 |
+| ShakeLv | 1 | 2027-01-02 | 2027-01-02 |
 | Tech | 1 | 2026-12-30 | 2026-12-30 |
 | Zhihao Kang | 1 | 2026-12-31 | 2026-12-31 |
 | cuilinhao | 1 | 2027-01-01 | 2027-01-01 |

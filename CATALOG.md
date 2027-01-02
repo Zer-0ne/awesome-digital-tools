@@ -1,12 +1,12 @@
 # Catalog
 
-Generated index of 224 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 225 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (40)
+- [Artificial Intelligence](#artificial-intelligence) (41)
 - [Developer Tools](#developer-tools) (81)
 - [Infrastructure](#infrastructure) (64)
 - [Everyday Digital Tools](#everyday-tools) (36)
@@ -15,7 +15,7 @@ Generated index of 224 reviewed tools, grouped by category. The source of truth 
 - [Agent Ecosystem](#agent-ecosystem) (37)
 - [Other Categories](#other) (36)
 
-## Artificial Intelligence (40)
+## Artificial Intelligence (41)
 
 AI assistants, agents, generators, local models and the infrastructure around them.
 
@@ -47,6 +47,7 @@ Image generation, editing and upscaling.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [ComfyUI](https://comfy.org) | Node-based interface for image diffusion workflows that run locally and can be scripted through an API. | GPL-3.0 | open\_source |
+| [GenPlenty](https://genplenty.com) | Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering. | — | paid |
 | [InvokeAI](https://invoke.com) | Local image generation studio with a unified canvas, model management and a web interface. | Apache-2.0 | open\_source |
 | [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API. | AGPL-3.0 | open\_source |
@@ -59,6 +60,7 @@ Video generation, editing and lip-sync.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [FastFaceSwap](https://fastfaceswap.live) | Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live streams, used in the browser, through a Chrome extension with a virtual camera, or in a Windows and macOS desktop app. | — | free\_trial |
+| [GenPlenty](https://genplenty.com) | Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering. | — | paid |
 | [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 
 ### AI Audio Tools

@@ -4,7 +4,7 @@ Tools for building, selling, marketing and running a small company.
 
 Subcategories: AEO, [Analytics](analytics.md), Automation, CRM, [Customer Support](customer-support.md), E-commerce, GEO, [Marketing](marketing.md), Productivity, Project Management, [SaaS Products](saas.md), SEO, Startup Resources
 
-28 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+28 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

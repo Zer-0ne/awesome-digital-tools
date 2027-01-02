@@ -2,9 +2,9 @@
 
 AI assistants, agents, generators, local models and the infrastructure around them.
 
-Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI Audio Tools](ai-audio.md), [AI Automation](ai-automation.md), [AI Coding Tools](ai-coding.md), [AI Image Tools](ai-image.md), AI Video Tools, AI Writing Tools, [LLM Infrastructure](llm-infrastructure.md), [Local AI](local-ai.md), [RAG Tools](rag-tools.md)
+Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI Audio Tools](ai-audio.md), [AI Automation](ai-automation.md), [AI Coding Tools](ai-coding.md), [AI Image Tools](ai-image.md), [AI Video Tools](ai-video.md), AI Writing Tools, [LLM Infrastructure](llm-infrastructure.md), [Local AI](local-ai.md), [RAG Tools](rag-tools.md)
 
-40 listed tools · generated from `data/tools/` on 2027-01-01 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+41 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI
 | [Firecrawl](https://firecrawl.dev) | Crawler and scraper that returns LLM-ready Markdown or structured JSON, available hosted or self-hosted. | AGPL-3.0 | open\_source | yes |
 | [Flowise](https://flowiseai.com) | Drag-and-drop builder for LLM chains and agents, packaged as a Node application with an API. | Apache-2.0 | open\_source | yes |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Open-source terminal agent from Google that reads a codebase, runs tools and edits files using Gemini models. | Apache-2.0 | open\_source | unknown |
+| [GenPlenty](https://genplenty.com) | Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering. | — | paid | unknown |
 | [GPT4All](https://nomic.ai/gpt4all) | Desktop app and Python SDK for running quantised models locally, with a built-in local document chat. | MIT | open\_source | unknown |
 | [Hugging Face Hub](https://huggingface.co) | Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing. | — | freemium | unknown |
 | [InvokeAI](https://invoke.com) | Local image generation studio with a unified canvas, model management and a web interface. | Apache-2.0 | open\_source | yes |

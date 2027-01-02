@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2027-01-01. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2027-01-02. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -678,6 +678,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Open-source terminal agent from Google that reads a codebase, runs tools and edits files using Gemini models.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## GenPlenty
+- id: genplenty
+- website: https://genplenty.com
+- repository: none
+- categories: ai-video, ai-image
+- summary: Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering.
+- pricing: paid; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: True
+- verification: maintainer_submitted as of 2027-01-02
 
 ## Ghost
 - id: ghost
