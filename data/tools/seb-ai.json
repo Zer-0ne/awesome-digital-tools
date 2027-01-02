@@ -12,8 +12,8 @@
     "model": "freemium",
     "free_plan": true,
     "price": null,
-    "currency": "USD",
-    "limitations": ["Premium models S4/S4.1 are paid; free models are S1 Mini/S1/S1 Pro/S2/Coder/S3."]
+    "currency": "GBP",
+    "limitations": ["Free plan: unlimited messages on free models (S1 Mini/S1/S1 Pro/S2/Coder/S3) and 12 messages a day on premium models S4/S4.1; paid plans £20/month (50/day) and £50/month (200/day)."]
   },
   "verification": {
     "status": "maintainer_submitted",
