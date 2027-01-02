@@ -1,0 +1,29 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "seb-ai",
+  "name": "Seb AI",
+  "description": "Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.",
+  "website": "https://sebaioffical.lovable.app",
+  "categories": ["ai-assistants"],
+  "tags": ["chatbot", "chat-assistant", "free-ai"],
+  "capabilities": ["chat"],
+  "supported_platforms": ["web"],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": "USD",
+    "limitations": ["Premium models S4/S4.1 are paid; free models are S1 Mini/S1/S1 Pro/S2/Coder/S3."]
+  },
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2027-01-02",
+    "sources": ["https://sebaioffical.lovable.app"],
+    "notes": "Agent-assisted submission."
+  },
+  "submitted_by": "UnknownXExploits",
+  "maintainer_affiliation": true,
+  "added_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "status": "active"
+}
