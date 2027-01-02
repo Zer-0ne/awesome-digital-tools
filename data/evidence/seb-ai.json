@@ -1,0 +1,173 @@
+{
+  "id": "seb-ai",
+  "fetched_at": "2027-01-02",
+  "website": {
+    "url": "https://sebaioffical.lovable.app",
+    "status": 200,
+    "final_url": "https://sebaioffical.lovable.app/",
+    "title": "Seb AI — Chat, images and developer API"
+  },
+  "github": null,
+  "license_source": null,
+  "claims_supported": [
+    "name",
+    "description",
+    "website",
+    "categories",
+    "tags",
+    "capabilities",
+    "supported_platforms",
+    "pricing.model",
+    "pricing.free_plan",
+    "pricing.currency",
+    "pricing.limitations",
+    "submitted_by",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository",
+    "pricing.price"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2027-01-02",
+    "claims": [
+      {
+        "claim": "name",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Seb AI is a general-purpose AI chat, image generation, and developer API platform.",
+        "source": "https://sebaioffical.lovable.app/llms.txt"
+      },
+      {
+        "claim": "description.free_chat",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Unlimited messages with free models",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "description.models",
+        "supported": true,
+        "kind": "quote",
+        "quote": "General-purpose conversational AI featuring Seb AI S1–S4.1 and S1 Mini.",
+        "source": "https://sebaioffical.lovable.app/llms.txt"
+      },
+      {
+        "claim": "description.premium_models",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Seb AI S4.1 Flagship intelligence model",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "description.studio",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Seb AI Studio — Web Workspace",
+        "source": "https://sebaioffical.lovable.app/webstudio"
+      },
+      {
+        "claim": "description.studio_llms",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Browser-based development environment with sandbox execution and GitHub repository integration.",
+        "source": "https://sebaioffical.lovable.app/llms.txt"
+      },
+      {
+        "claim": "description.no_signup",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "The chat interface loads with a per-day message counter ('12 messages left today') while logged out; sign-in is optional and only needed to keep chat history ('Sign in to see your past chats here.').",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "https://sebaioffical.lovable.app returned HTTP 200 with title: Seb AI — Chat, images and developer API",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "categories",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Categorised under ai-assistants: the site is a general-purpose conversational AI chat assistant with image generation.",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "tags",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Tags chatbot, chat-assistant, free-ai match the hosted chat assistant and its free plan.",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "capabilities.chat",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Hello there I'm an AI that can generate text and images. How can I help you today?",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "supported_platforms",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Hosted web app at https://sebaioffical.lovable.app (HTTP 200); no installable desktop or mobile package is offered.",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "pricing.model",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Free — £0 Unlimited messages with free models 12 messages a day with premium models",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Free — £0",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "pricing.currency",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Premium — £20 / month 50 messages a day with premium models",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "quote": "Max — £50 / month 200 messages a day with premium models",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "pricing.limitations.free_tier",
+        "supported": true,
+        "kind": "quote",
+        "quote": "12 messages a day with premium models",
+        "source": "https://sebaioffical.lovable.app"
+      },
+      {
+        "claim": "submitted_by",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "PR #73 was opened by GitHub user UnknownXExploits, matching the entry's submitted_by value.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/73"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "kind": "metadata",
+        "quote": "Entry sets maintainer_affiliation true; the PR body ticks the maintainer_affiliation box, the author's GitHub profile name is 'Seb AI' and the site footer reads '© 2026 Seb AI Inc.'.",
+        "source": "https://github.com/Zer-0ne/awesome-digital-tools/pull/73"
+      }
+    ],
+    "unsupported": []
+  },
+  "notes": "Maintainer-authored evidence record (PR #73 arrived with data/tools/seb-ai.json only). Sources fetched 2 Jan 2027: https://sebaioffical.lovable.app (HTTP 200), /llms.txt (HTTP 200), /webstudio (HTTP 200); /pricing returns 404 so plan details come from the site's Buy Seb AI Premium dialog. No public source repository is linked, so license/repository stay unsupported. Premium models S4/S4.1 are usable on the free plan for 12 messages a day; paid plans are Premium GBP 20/month (50/day) and Max GBP 50/month (200/day)."
+}
