@@ -1,0 +1,67 @@
+{
+ "$schema_version": "1.0.0",
+ "id": "nyria",
+ "name": "Nyria",
+ "description": "A hosted service that reads trade alerts from TradingView, Discord, Telegram or a webhook and places the matching orders in your own brokerage or exchange account, with a free paper mode.",
+ "website": "https://nyria.io",
+ "repository": null,
+ "documentation": "https://docs.nyria.io",
+ "categories": [
+  "automation"
+ ],
+ "tags": [],
+ "capabilities": [
+  "workflow-automation",
+  "mcp-server"
+ ],
+ "use_cases": [
+  "automation"
+ ],
+ "supported_platforms": [
+  "web"
+ ],
+ "pricing": {
+  "model": "freemium",
+  "free_plan": true,
+  "price": "Free on paper. Live trading from $15 a month.",
+  "currency": "USD",
+  "limitations": [
+   "Live trading needs a paid plan."
+  ]
+ },
+ "open_source": false,
+ "license": null,
+ "self_hosted": false,
+ "no_signup": false,
+ "offline_support": false,
+ "privacy": {
+  "local_processing": false,
+  "account_required": true,
+  "data_collection": "unknown"
+ },
+ "integrations": {
+  "api": null,
+  "api_documentation": null,
+  "mcp": true,
+  "mcp_endpoint": "https://api.nyria.io/mcp",
+  "cli": null,
+  "webhooks": true
+ },
+ "limitations": [
+  "Live trading needs a paid plan."
+ ],
+ "verification": {
+  "status": "maintainer_submitted",
+  "last_checked": "2027-01-02",
+  "sources": [
+   "https://nyria.io",
+   "https://nyria.io/pricing",
+   "https://docs.nyria.io/alerts/mcp"
+  ]
+ },
+ "submitted_by": "xozxro",
+ "maintainer_affiliation": true,
+ "added_at": "2027-01-02",
+ "updated_at": "2027-01-02",
+ "status": "active"
+}
