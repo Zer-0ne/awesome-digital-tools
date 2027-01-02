@@ -1,0 +1,33 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "genplenty",
+  "name": "GenPlenty",
+  "description": "Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering.",
+  "website": "https://genplenty.com",
+  "categories": ["ai-video", "ai-image"],
+  "tags": ["image-to-video", "video-generation", "image-generation"],
+  "capabilities": ["image-generation", "image-editing", "mcp-server"],
+  "supported_platforms": ["web"],
+  "pricing": {
+    "model": "paid",
+    "free_plan": false,
+    "price": null,
+    "currency": "USD",
+    "limitations": ["Image and video jobs share a subscription credit balance. Promotional credits depend on eligibility."]
+  },
+  "integrations": {
+    "mcp": true,
+    "mcp_endpoint": "https://genplenty.com/api/mcp"
+  },
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2027-01-02",
+    "sources": ["https://genplenty.com/image-to-video", "https://genplenty.com/pricing", "https://github.com/CreativeValue/genplenty-mcp"],
+    "notes": "Agent-assisted submission by the GenPlenty marketing team."
+  },
+  "submitted_by": "ShakeLv",
+  "maintainer_affiliation": true,
+  "added_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "status": "active"
+}
