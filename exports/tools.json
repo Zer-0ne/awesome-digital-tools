@@ -4,7 +4,7 @@
  "version": "1.0.0",
  "schema_version": "1.0.0",
  "generated_at": "2027-01-02T00:00:00Z",
- "count": 225,
+ "count": 226,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -12595,6 +12595,49 @@
    "maintainer_affiliation": true,
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
+   "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "seb-ai",
+   "name": "Seb AI",
+   "description": "Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.",
+   "website": "https://sebaioffical.lovable.app",
+   "categories": [
+    "ai-assistants"
+   ],
+   "tags": [
+    "chatbot",
+    "chat-assistant",
+    "free-ai"
+   ],
+   "capabilities": [
+    "chat"
+   ],
+   "supported_platforms": [
+    "web"
+   ],
+   "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": "GBP",
+    "limitations": [
+     "Free plan: unlimited messages on free models (S1 Mini/S1/S1 Pro/S2/Coder/S3) and 12 messages a day on premium models S4/S4.1; paid plans £20/month (50/day) and £50/month (200/day)."
+    ]
+   },
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2027-01-02",
+    "sources": [
+     "https://sebaioffical.lovable.app"
+    ],
+    "notes": "Agent-assisted submission."
+   },
+   "submitted_by": "UnknownXExploits",
+   "maintainer_affiliation": true,
+   "added_at": "2027-01-02",
+   "updated_at": "2027-01-02",
    "status": "active"
   },
   {

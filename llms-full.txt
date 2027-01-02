@@ -1624,6 +1624,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## Seb AI
+- id: seb-ai
+- website: https://sebaioffical.lovable.app
+- repository: none
+- categories: ai-assistants
+- summary: Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-02
+
 ## ShellCheck
 - id: shellcheck
 - website: https://shellcheck.net

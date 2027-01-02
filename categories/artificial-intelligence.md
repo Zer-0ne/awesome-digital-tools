@@ -4,7 +4,7 @@ AI assistants, agents, generators, local models and the infrastructure around th
 
 Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI Audio Tools](ai-audio.md), [AI Automation](ai-automation.md), [AI Coding Tools](ai-coding.md), [AI Image Tools](ai-image.md), [AI Video Tools](ai-video.md), AI Writing Tools, [LLM Infrastructure](llm-infrastructure.md), [Local AI](local-ai.md), [RAG Tools](rag-tools.md)
 
-41 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+42 listed tools · generated from `data/tools/` on 2027-01-02 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Subcategories: [AI Agents](ai-agents.md), [AI Assistants](ai-assistants.md), [AI
 | [Qdrant](https://qdrant.tech) | Vector database written in Rust with payload filtering, a REST and gRPC API, and a managed cloud option. | Apache-2.0 | open\_source | yes |
 | [RAGFlow](https://ragflow.io) | RAG engine built on deep document understanding, with chunking templates and citation output. | Apache-2.0 | open\_source | yes |
 | [Scriptiii AI Tools](https://aitools.scriptiii.com) | Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers. | Proprietary | free | unknown |
+| [Seb AI](https://sebaioffical.lovable.app) | Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio. | — | freemium | unknown |
 | [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API. | AGPL-3.0 | open\_source | unknown |
 | [Tesseract OCR](https://tesseract-ocr.github.io) | Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages. | Apache-2.0 | open\_source | unknown |
 | [Unstructured](https://unstructured.io) | Python library that cleans and partitions documents into elements for retrieval pipelines. | Apache-2.0 | open\_source | unknown |

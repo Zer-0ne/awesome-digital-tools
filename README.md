@@ -27,11 +27,11 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**225 reviewed tools** · 170 open source · 73 self-hostable · 13 free to use · 15 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**226 reviewed tools** · 170 open source · 73 self-hostable · 13 free to use · 15 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
-| [Artificial Intelligence](categories/artificial-intelligence.md) | 41 | AI assistants, agents, generators, local models and the infrastructure around them. |
+| [Artificial Intelligence](categories/artificial-intelligence.md) | 42 | AI assistants, agents, generators, local models and the infrastructure around them. |
 | [Developer Tools](categories/developer-tools.md) | 81 | Everything used to write, test, debug, ship and document software. |
 | [Infrastructure](categories/infrastructure.md) | 64 | Self-hosting, containers, databases, observability and deployment. |
 | [Everyday Digital Tools](categories/everyday-tools.md) | 36 | Practical utilities for documents, media and files — mostly free, many browser-based. |
@@ -40,10 +40,11 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 | [Agent Ecosystem](categories/agent-ecosystem.md) | 37 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 36 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 225 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 226 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
+- [Seb AI](data/tools/seb-ai.json) — Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1
 - [GenPlenty](data/tools/genplenty.json) — Generate still images and animate them with camera or subject directions in a web editor that estimates credit
 - [ShortsMonkey](data/tools/shortsmonkey.json) — Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from smal
 - [Adspy](data/tools/adspy.json) — MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their orga
@@ -51,7 +52,6 @@ All 225 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools
 - [QueryLatch](data/tools/querylatch.json) — Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude und
 - [Libo MCP](data/tools/libo-mcp.json) — A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrie
 - [FastFaceSwap](data/tools/fastfaceswap.json) — Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live strea
-- [WorldMoney Board](data/tools/worldmoney-board.json) — A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof
 
 ### Collections with a stated criterion
 

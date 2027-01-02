@@ -1,12 +1,12 @@
 # Catalog
 
-Generated index of 225 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 226 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (41)
+- [Artificial Intelligence](#artificial-intelligence) (42)
 - [Developer Tools](#developer-tools) (81)
 - [Infrastructure](#infrastructure) (64)
 - [Everyday Digital Tools](#everyday-tools) (36)
@@ -15,7 +15,7 @@ Generated index of 225 reviewed tools, grouped by category. The source of truth 
 - [Agent Ecosystem](#agent-ecosystem) (37)
 - [Other Categories](#other) (36)
 
-## Artificial Intelligence (41)
+## Artificial Intelligence (42)
 
 AI assistants, agents, generators, local models and the infrastructure around them.
 
@@ -28,6 +28,7 @@ General-purpose chat assistants and copilots.
 | [AnythingLLM](https://anythingllm.com) | All-in-one desktop and server app for chatting with documents, with workspace isolation and multiple model providers. | MIT | open\_source |
 | [Open WebUI](https://openwebui.com) | Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with users, workspaces and document chat. | BSD-3-Clause | open\_source |
 | [Scriptiii AI Tools](https://aitools.scriptiii.com) | Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers. | Proprietary | free |
+| [Seb AI](https://sebaioffical.lovable.app) | Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio. | — | freemium |
 
 ### AI Agents
 

@@ -62,6 +62,12 @@
       "last_commit": "2026-12-30"
     },
     {
+      "name": "Seb AI",
+      "commits": 1,
+      "first_commit": "2027-01-02",
+      "last_commit": "2027-01-02"
+    },
+    {
       "name": "ShakeLv",
       "commits": 1,
       "first_commit": "2027-01-02",
@@ -190,11 +196,15 @@
     {
       "login": "ThamaraiselvanS2005",
       "listings": 1
+    },
+    {
+      "login": "UnknownXExploits",
+      "listings": 1
     }
   ],
   "counts": {
-    "code_contributors": 18,
-    "listing_contributors": 20,
-    "listed_by_community": 21
+    "code_contributors": 19,
+    "listing_contributors": 21,
+    "listed_by_community": 22
   }
 }
