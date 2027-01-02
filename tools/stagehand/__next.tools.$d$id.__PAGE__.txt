@@ -1,0 +1,289 @@
+1:"$Sreact.fragment"
+2:"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js"
+3:"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js"
+4:"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js"
+5:"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js"
+6:I[94013,["$2","$3","$4","$5"],"themeScript"]
+7:I[38685,["$2","$3","$4","$5"],"MotionProvider"]
+8:I[66463,["$2","$3","$4","$5"],"ScrollProgress"]
+9:I[3020,["$2","$3","$4","$5"],"SiteHeader"]
+a:I[39756,["$2","$3","$4","$5"],"default"]
+b:I[37457,["$2","$3","$4","$5"],"default"]
+c:"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js"
+d:I[28478,["$2","$3","$4","$5","$c"],"Reveal"]
+e:I[22016,["$2","$3","$4","$5","$c"],""]
+:HL["/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","style"]
+11:X
+15:X
+15:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L1a","p":"$@1b","v":null,"s":"$11"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"stagehand","s":[]},"h":96,"d":{"r":"$L17","p":"$@18","v":"$15","s":"$11"},"c":"$Q19"}]]
+12:[["children",{"s":"tools","h":96,"d":{"r":"$L13","p":"$@14","v":"$15","s":"$11"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","precedence":"next"}],["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js","async":true}],["$","script","script-1",{"src":"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js","async":true}],["$","script","script-2",{"src":"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js","async":true}],["$","script","script-3",{"src":"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"-3IG9q_variable bFdhha_variable wsaeHG_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"children":["$","$L7",null,{"children":[["$","div",null,{"className":"grain","aria-hidden":"true"}],["$","$L8",null,{}],["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L9",null,{}],["$","main",null,{"id":"main","children":["$","div",null,{"className":"wrap","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"page-enter","children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","header",null,{"className":"pt-8 pb-6 md:pt-12 md:pb-8","children":[null,["$","$Ld",null,{"as":"h1","y":22,"children":"Page not found"}],["$","$Ld",null,{"as":"p","className":"lede","delay":0.08,"children":"That URL is not in the directory."}],null,"$undefined"]}],["$","p",null,{"className":"pb-16 text-ink-2","children":["Try the"," ",["$","$Le",null,{"className":"link-underline","href":"/tools","children":"all-tools list"}],","," ",["$","$Le",null,{"className":"link-underline","href":"/categories","children":"the categories"}],", or"," ",["$","$Le",null,{"className":"link-underline","href":"/collections","children":"the curated collections"}],"."]}]],[]]}]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Awesome Digital Tools"}],["$","p",null,{"children":"An independent, open directory of digital tools for curious minds, developers and modern creators."}],["$","p",null,{"className":"text-[0.8125rem] leading-relaxed","children":["Listings CC0-1.0 · code MIT · built ","2027-01-02"," from ",226," JSON listings."]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Browse"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/tools","children":"All tools"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/categories","children":"Categories"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/collections","children":"Collections"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/comparisons","children":"Comparisons"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/recent","children":"Recently added"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/about","children":"About the directory"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"For machines"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.json","children":"catalog.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.jsonl","children":"catalog.jsonl"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.csv","children":"catalog.csv"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/schema.json","children":"schema.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/llms.txt","children":"llms.txt"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Contribute"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/contribute","children":"Submit a tool"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/contributing","children":"Contributing guide"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/contributors","children":"Contributors"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/methodology","children":"Methodology"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/verification","children":"Verification"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/embed","children":"Embed the catalog"}]}]]}]]}]]}],["$","$Le",null,{"className":"footer-mega","href":"/tools","children":["Browse all ",226," tools ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","div",null,{"className":"footer-base","children":[["$","span",null,{"children":["© ","2027"," ","Awesome Digital Tools"," · independent and unsponsored"]}],"$Lf"]}]]}]}]]}]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":"$L1c","p":"$@1d","v":null,"s":"$11"}},"u":"$@1e","b":"MtqakNMlEx92z-GF-5FZk"}
+2b:"ViewportBoundary"
+2c:I[97367,["$2","$3","$4","$5"],"$2b"]
+2d:"MetadataBoundary"
+2e:I[97367,["$2","$3","$4","$5"],"$2d"]
+2f:"$Sreact.suspense"
+30:I[27201,["$2","$3","$4","$5"],"IconMark"]
+f:["$","span",null,{"className":"inline-flex flex-wrap items-center gap-x-2 gap-y-1","children":[["$","$Le",null,{"href":"/legal","children":"Legal"}]," · ",["$","$Le",null,{"href":"/legal/privacy","children":"Privacy"}]," ·"," ",["$","$Le",null,{"href":"/legal/terms","children":"Terms"}]," · ",["$","$Le",null,{"href":"/legal/licensing","children":"Licensing"}]," ·"," ",["$","$Le",null,{"href":"/legal/accessibility","children":"Accessibility"}]," · ",["$","a",null,{"href":"https://github.com/Zer-0ne/awesome-digital-tools","children":"Source"}]," ·"," ",["$","a",null,{"href":"/awesome-digital-tools/sitemap.xml","children":"Sitemap"}]," · ",["$","a",null,{"href":"/awesome-digital-tools/feed.xml","children":"Feed"}]]}]
+13:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+17:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+1a:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Stagehand\",\"description\":\"Browser automation framework that mixes deterministic Playwright actions with model-driven ones.\",\"url\":\"https://stagehand.dev\",\"applicationCategory\":\"Browser Agents\",\"operatingSystem\":\"linux, macos, windows\",\"license\":\"MIT\",\"sameAs\":[\"https://github.com/browserbase/stagehand\"]},{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"All tools\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Browser Agents\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Stagehand\"}]}]"}}],["$","nav",null,{"className":"breadcrumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[["$","li","Home-0",{"children":["$","$Le",null,{"href":"/","children":"Home"}]}],["$","li","All tools-1",{"children":["$","$Le",null,{"href":"/tools","children":"All tools"}]}],["$","li","Browser Agents-2",{"children":["$","$Le",null,{"href":"/categories/browser-agents","children":"Browser Agents"}]}],["$","li","Stagehand-3",{"children":["$","span",null,{"aria-current":"page","children":"Stagehand"}]}]]}]}],["$","div",null,{"className":"pb-12 pt-6","children":[["$","$Ld",null,{"as":"h1","y":18,"className":"tool-title","children":"Stagehand"}],["$","$Ld",null,{"as":"p","className":"lede","delay":0.06,"children":"Browser automation framework that mixes deterministic Playwright actions with model-driven ones."}],["$","$Ld",null,{"as":"p","className":"flex flex-wrap items-center gap-2","delay":0.1,"children":[["$","span",null,{"className":"pill pill-verified","children":"Verified"}],["$","span",null,{"className":"text-sm text-muted","children":["Last checked ","2026-12-28"]}]]}],["$","$Ld",null,{"className":"mt-5 flex flex-wrap items-center gap-3","delay":0.14,"children":[["$","a",null,{"className":"btn","href":"https://stagehand.dev","rel":"noopener noreferrer","children":"Visit website"}],["$","a",null,{"className":"btn btn-ghost","href":"https://github.com/browserbase/stagehand","rel":"noopener noreferrer","children":"Source code"}],null]}],null,null,["$","$Ld",null,{"children":[["$","h2",null,{"className":"mb-4 mt-8 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"Facts"}],["$","dl",null,{"className":"facts","children":[["$","div","Website",{"children":[["$","dt",null,{"children":"Website"}],["$","dd",null,{"children":["$","a",null,{"href":"https://stagehand.dev","rel":"noopener noreferrer","children":"stagehand.dev"}]}]]}],["$","div","Repository",{"children":[["$","dt",null,{"children":"Repository"}],["$","dd",null,{"children":["$","a",null,{"href":"https://github.com/browserbase/stagehand","rel":"noopener noreferrer","children":"github.com/browserbase/stagehand"}]}]]}],["$","div","Categories",{"children":[["$","dt",null,{"children":"Categories"}],["$","dd",null,{"children":["$","span",null,{"className":"inline-flex flex-wrap gap-1.5","children":[["$","$Le","browser-agents",{"className":"tag","href":"/categories/browser-agents","children":"Browser Agents"}],["$","$Le","developer-tools",{"className":"tag","href":"/categories/developer-tools","children":"Developer Tools"}]]}]}]]}],["$","div","Pricing",{"children":[["$","dt",null,{"children":"Pricing"}],["$","dd",null,{"children":"Open source licence — price not recorded"}]]}],["$","div","Licence",{"children":[["$","dt",null,{"children":"Licence"}],["$","dd",null,{"children":"MIT"}]]}],["$","div","Open source",{"children":[["$","dt",null,{"children":"Open source"}],["$","dd",null,{"children":"yes"}]]}],["$","div","Self-hostable",{"children":[["$","dt",null,{"children":"Self-hostable"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","No signup",{"children":[["$","dt",null,{"children":"No signup"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","Works offline",{"children":[["$","dt",null,{"children":"Works offline"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","Processes locally",{"children":[["$","dt",null,{"children":"Processes locally"}],["$","dd",null,{"children":"yes"}]]}],["$","div","Data collection",{"children":[["$","dt",null,{"children":"Data collection"}],["$","dd",null,{"children":"unknown"}]]}],["$","div","API",{"children":["$L1f","$L20"]}],"$L21","$L22","$L23"]}]]}],"$L24",null,null,"$L25","$L26","$L27","$L28"]}]],["$L29"],"$L2a"]}]
+1c:["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f0","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#101110","media":"(prefers-color-scheme: dark)"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Stagehand — Browser Agents | Awesome Digital Tools — Awesome Digital Tools"}],["$","meta","1",{"name":"description","content":"Browser automation framework that mixes deterministic Playwright actions with model-driven ones."}],["$","meta","2",{"name":"application-name","content":"Awesome Digital Tools"}],["$","link","3",{"rel":"canonical","href":"https://zer-0ne.github.io/awesome-digital-tools/tools/stagehand/"}],["$","meta","4",{"property":"og:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","5",{"property":"og:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","6",{"property":"og:site_name","content":"Awesome Digital Tools"}],["$","meta","7",{"property":"og:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Awesome Digital Tools — every tool here has a source and a date."}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","14",{"name":"twitter:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","15",{"name":"twitter:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","link","16",{"rel":"icon","href":"/awesome-digital-tools/favicon.svg","type":"image/svg+xml"}],["$","$L30","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+5c:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+1f:["$","dt",null,{"children":"API"}]
+20:["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]
+21:["$","div","CLI",{"children":[["$","dt",null,{"children":"CLI"}],["$","dd",null,{"children":"yes"}]]}]
+22:["$","div","MCP",{"children":[["$","dt",null,{"children":"MCP"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}]
+23:["$","div","Platforms",{"children":[["$","dt",null,{"children":"Platforms"}],["$","dd",null,{"children":"Linux, macOS, Windows"}]]}]
+24:["$","$Ld",null,{"children":[["$","h2",null,{"className":"mb-4 mt-10 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"Listing record"}],["$","dl",null,{"className":"ledger","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Listing id"}],["$","dd",null,{"className":"font-mono text-sm","children":"stagehand"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Added"}],["$","dd",null,{"className":"meta-num","children":"2026-12-28"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Last updated"}],["$","dd",null,{"className":"meta-num","children":"2026-12-28"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Submitted by"}],["$","dd",null,{"children":"catalogue-bootstrap"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verification"}],["$","dd",null,{"children":["verified"," · checked ","2026-12-28"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Record status"}],["$","dd",null,{"children":"active"}]]}]]}],["$","p",null,{"className":"text-sm text-muted","children":["Corrections welcome:"," ",["$","a",null,{"className":"link-underline","href":"https://github.com/Zer-0ne/awesome-digital-tools/blob/main/data/tools/stagehand.json","rel":"noopener noreferrer","children":"view the source JSON"}]," ","or"," ",["$","a",null,{"className":"link-underline","href":"https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=report-incorrect.yml","rel":"noopener noreferrer","children":"report an incorrect listing"}],"."]}]]}]
+25:["$","section",null,{"className":"mt-8","children":[["$","h2",null,{"className":"mb-3 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"What it does"}],["$","p",null,{"className":"flex flex-wrap items-center gap-2 text-sm","children":[["$","strong",null,{"children":"Capabilities"}],[["$","span","browser-automation",{"className":"tag","children":"Browser automation"}]]]}],["$","p",null,{"className":"flex flex-wrap items-center gap-2 text-sm","children":[["$","strong",null,{"children":"Use cases"}],[["$","span","browser-automation",{"className":"tag","children":"Browser automation"}],["$","span","testing",{"className":"tag","children":"Testing"}]]]}]]}]
+31:T534,import { localBrowser, Stagehand } from "@browserbasehq/stagehand";
+import { z } from "zod/v4";
+
+// Cookies persist in ./browser-data, so the next run starts already signed in
+const browser = await localBrowser.launch({ userDataDir: "./browser-data" });
+const stagehand = await Stagehand.create({
+  browser,
+  model: { modelName: "openai/gpt-5.4-mini", apiKey: process.env.OPENAI_API_KEY },
+});
+
+const [page] = await browser.context.pages();
+await page.goto("https://app.example.com/login");
+
+// observe() returns real selectors, so credentials never reach the model
+const { data: email } = await stagehand.observe("find the email input");
+const { data: password } = await stagehand.observe("find the password input");
+await page.locator(email[0].selector).fill(process.env.APP_EMAIL!);
+await page.locator(password[0].selector).fill(process.env.APP_PASSWORD!);
+
+// act() self-heals when the site redesigns its form
+await stagehand.act("click the sign in button");
+await stagehand.act("open the billing page");
+
+// extract() returns schema-validated data
+const { data } = await stagehand.extract(
+  "extract every invoice in the table",
+  z.object({
+    invoices: z.array(z.object({ number: z.string(), amount: z.number(), paid: z.boolean() })),
+  }),
+);
+
+console.log(data.invoices);
+
+await stagehand.close();
+await browser.close();
+32:T68d,import asyncio
+import os
+
+from pydantic import BaseModel
+from stagehand import Stagehand, local_browser
+
+
+class Invoice(BaseModel):
+    number: str
+    amount: float
+    paid: bool
+
+
+class Invoices(BaseModel):
+    invoices: list[Invoice]
+
+
+async def main() -> None:
+    # Cookies persist in ./browser-data, so the next run starts already signed in
+    browser = await local_browser.launch(user_data_dir="./browser-data")
+    try:
+        stagehand = await Stagehand.create(
+            browser=browser,
+            model="openai/gpt-5.4-mini",
+            model_api_key=os.environ["OPENAI_API_KEY"],
+        )
+        try:
+            page = (await browser.context.pages())[0]
+            await page.goto("https://app.example.com/login")
+
+            # observe() returns real selectors, so credentials never reach the model
+            email = await stagehand.observe("find the email input")
+            password = await stagehand.observe("find the password input")
+            await page.locator(email.data[0].selector).fill(os.environ["APP_EMAIL"])
+            await page.locator(password.data[0].selector).fill(os.environ["APP_PASSWORD"])
+
+            # act() self-heals when the site redesigns its form
+            await stagehand.act("click the sign in button")
+            await stagehand.act("open the billing page")
+
+            # extract() returns schema-validated data
+            result = await stagehand.extract(
+                "extract every invoice in the table",
+                Invoices,
+            )
+            print(result.data.invoices)
+        finally:
+            await stagehand.close()
+    finally:
+        await browser.close()
+
+
+asyncio.run(main())
+26:["$","section",null,{"className":"block","children":[["$","div",null,{"className":"bento-head","children":[["$","div",null,{"children":[["$","span",null,{"className":"bento-overline","children":"From the repository"}],["$","h2",null,{"className":"bento-title","children":"README"}]]}],["$","a",null,{"className":"more","href":"https://github.com/browserbase/stagehand#readme","target":"_blank","rel":"noopener noreferrer","children":["Open on GitHub ",["$","span",null,{"className":"more-arrow","aria-hidden":"true","children":"→"}]]}]]}],["$","div",null,{"className":"readme-box","children":["$","div",null,{"className":"readme","children":["\n","\n","\n","\n","\n",["$","h3","h2-0",{"children":"AI that uses the browser like humans."}],"\n",["$","p","p-0",{"children":"Sign in once, keep the session, and pull structured data out the other side."}],"\n",["$","pre","pre-0",{"children":["$","code","code-0",{"className":"language-typescript","children":"$31"}]}],"\n","\n",["$","pre","pre-1",{"children":["$","code","code-0",{"className":"language-python","children":"$32"}]}],"\n","\n","\n","$L33","\n","\n","$L34","\n","$L35","\n","\n","$L36","\n","\n","\n","$L37","\n","\n","$L38","\n","\n","$L39","\n","$L3a","\n","$L3b","\n","\n","$L3c","\n","\n","$L3d","\n","$L3e","\n","$L3f","\n","\n","$L40","\n","\n","\n","$L41","\n","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","\n","$L46","\n","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a"]}]}],"$L5b"]}]
+27:["$","section",null,{"className":"block mt-10","children":[["$","div",null,{"className":"block-head","children":[["$","h2",null,{"children":["More in ","Browser Agents"]}],["$","$Le",null,{"className":"more","href":"/categories/browser-agents","children":["See all ",["$","span",null,{"className":"more-arrow","aria-hidden":"true","children":"→"}]]}]]}],["$","ul",null,{"className":"rows ","children":[["$","li","browser-use",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/browser-use","children":[["$","span",null,{"className":"row-name","children":"Browser Use"}],["$","span",null,{"className":"row-desc","children":"Python library that gives an LLM control of a Chrome browser to complete web tasks."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"open source licence · CLI · API"}],["$","span",null,{"className":"pill pill-verified","children":"Verified"}]]}]]}]]}]}],["$","li","crawl4ai",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/crawl4ai","children":[["$","span",null,{"className":"row-name","children":"Crawl4AI"}],["$","span",null,{"className":"row-desc","children":"Python crawler that turns web pages into LLM-friendly Markdown with extraction strategies and caching."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"open source licence · CLI · API"}],["$","span",null,{"className":"pill pill-verified","children":"Verified"}]]}]]}]]}]}],["$","li","firecrawl",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/firecrawl","children":[["$","span",null,{"className":"row-name","children":"Firecrawl"}],["$","span",null,{"className":"row-desc","children":"Crawler and scraper that returns LLM-ready Markdown or structured JSON, available hosted or self-hosted."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"open source licence · self-hosted · CLI · API"}],["$","span",null,{"className":"pill pill-verified","children":"Verified"}]]}]]}]]}]}]]}]]}]
+28:["$","section",null,{"className":"block","children":["$","div",null,{"className":"panel bg-surface-2","children":[["$","h3",null,{"className":"mb-2","children":"How this listing was checked"}],["$","p",null,{"className":"text-sm text-ink-2","children":"pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"}],["$","p",null,{"className":"text-sm text-muted","children":"Verified: every non-null claim is backed by official text, repository metadata or the first-pass quote check. Structural guesses (e.g. from the distribution model) are not counted."}],["$","ul",null,{"className":"text-sm","children":[["$","li","https://stagehand.dev",{"className":"break-words","children":["$","a",null,{"href":"https://stagehand.dev","rel":"noopener noreferrer","className":"underline decoration-accent underline-offset-4","children":"https://stagehand.dev"}]}],["$","li","https://github.com/browserbase/stagehand",{"className":"break-words","children":["$","a",null,{"href":"https://github.com/browserbase/stagehand","rel":"noopener noreferrer","className":"underline decoration-accent underline-offset-4","children":"https://github.com/browserbase/stagehand"}]}]]}]]}]}]
+29:["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js","async":true}]
+2a:["$","$L5c",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@5d"}]}]
+1e:true
+11:300
+5e:T9a8,package main
+
+import (
+	"context"
+	"errors"
+	"fmt"
+	"log"
+	"os"
+
+	stagehand "github.com/browserbase/stagehand/packages/sdk-go/v4"
+)
+
+type invoice struct {
+	Number string  `json:"number"`
+	Amount float64 `json:"amount"`
+	Paid   bool    `json:"paid"`
+}
+
+type invoices struct {
+	Invoices []invoice `json:"invoices"`
+}
+
+func main() {
+	if err := run(context.Background()); err != nil {
+		log.Fatal(err)
+	}
+}
+
+func run(ctx context.Context) (err error) {
+	// Cookies persist in ./browser-data, so the next run starts already signed in
+	browser, err := stagehand.LaunchLocalBrowser(ctx, &stagehand.LocalBrowserLaunchOptions{
+		UserDataDir: "./browser-data",
+	})
+	if err != nil {
+		return err
+	}
+	defer func() { err = errors.Join(err, browser.Close(ctx)) }()
+
+	modelAPIKey := os.Getenv("OPENAI_API_KEY")
+	client, err := stagehand.Create(ctx, stagehand.CreateOptions{
+		Browser: browser,
+		Model: &stagehand.ModelConfig{
+			ModelName: "openai/gpt-5.4-mini",
+			APIKey:    &modelAPIKey,
+		},
+	})
+	if err != nil {
+		return err
+	}
+	defer func() { err = errors.Join(err, client.Close(ctx)) }()
+
+	browserContext, err := browser.Context()
+	if err != nil {
+		return err
+	}
+	pages, err := browserContext.Pages(ctx)
+	if err != nil {
+		return err
+	}
+	page := pages[0]
+	if _, err := page.Goto(ctx, "https://app.example.com/login", nil); err != nil {
+		return err
+	}
+
+	// Observe returns real selectors, so credentials never reach the model
+	emailInstruction := "find the email input"
+	email, err := client.Observe(ctx, &emailInstruction, nil)
+	if err != nil {
+		return err
+	}
+	if err := page.Locator(email.Data[0].Selector).Fill(ctx, os.Getenv("APP_EMAIL")); err != nil {
+		return err
+	}
+
+	passwordInstruction := "find the password input"
+	password, err := client.Observe(ctx, &passwordInstruction, nil)
+	if err != nil {
+		return err
+	}
+	if err := page.Locator(password.Data[0].Selector).Fill(ctx, os.Getenv("APP_PASSWORD")); err != nil {
+		return err
+	}
+
+	// Act self-heals when the site redesigns its form
+	if _, err := client.Act(ctx, stagehand.ActInstruction("click the sign in button"), nil); err != nil {
+		return err
+	}
+	if _, err := client.Act(ctx, stagehand.ActInstruction("open the billing page"), nil); err != nil {
+		return err
+	}
+
+	// Extract returns data decoded into a Go type
+	extracted, err := stagehand.Extract[invoices](
+		ctx,
+		client,
+		"extract every invoice in the table",
+		nil,
+	)
+	if err != nil {
+		return err
+	}
+	fmt.Println(extracted.Data.Invoices)
+
+	return nil
+}
+33:["$","pre","pre-2",{"children":["$","code","code-0",{"className":"language-go","children":"$5e"}]}]
+34:["$","h3","h2-1",{"children":"Install"}]
+35:["$","pre","pre-3",{"children":["$","code","code-0",{"className":"language-bash","children":"pnpm add @browserbasehq/stagehand 'zod@~4.4.3'\n"}]}]
+36:["$","pre","pre-4",{"children":["$","code","code-0",{"className":"language-bash","children":"pip install stagehand\n"}]}]
+37:["$","pre","pre-5",{"children":["$","code","code-0",{"className":"language-bash","children":"go get github.com/browserbase/stagehand/packages/sdk-go/v4@v4.0.0\n"}]}]
+38:["$","p","p-1",{"children":["Local runs need ",["$","a","a-0",{"href":"https://www.google.com/chrome/","children":"Chrome","target":"_blank","rel":"noopener noreferrer"}]," installed. Full setup: ",["$","a","a-1",{"href":"https://docs.stagehand.dev/v4/first-steps/quickstart","children":"Quickstart","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+39:["$","p","p-2",{"children":["Install the ",["$","code","code-0",{"children":"browse"}]," CLI and skill instead of using the SDK directly:"]}]
+3a:["$","pre","pre-6",{"children":["$","code","code-0",{"className":"language-bash","children":"npm install -g browse\nnpx skills add browserbase/stagehand --skill browse\nbrowse open https://example.com --local\nbrowse snapshot\nbrowse get title\n"}]}]
+3b:["$","p","p-3",{"children":["No LLM key or Browserbase account needed for local use. See ",["$","a","a-0",{"href":"https://docs.stagehand.dev/v4/first-steps/choosing-your-path","children":"CLI vs SDK vs hosted MCP","target":"_blank","rel":"noopener noreferrer"}]," for when to use each."]}]
+3c:["$","h3","h2-2",{"children":"Why Stagehand"}]
+3d:["$","h3","h2-3",{"children":"Run it on Browserbase"}]
+3e:["$","p","p-4",{"children":["Point the same script at ",["$","a","a-0",{"href":"https://www.browserbase.com","children":"Browserbase","target":"_blank","rel":"noopener noreferrer"}]," and get 2x faster execution than Playwright cloud equivalent browsers. Configure the ",["$","a","a-1",{"href":"https://docs.stagehand.dev/v4/configuration/models#model-gateway","children":"Model Gateway","target":"_blank","rel":"noopener noreferrer"}]," so you never wire up a provider, and enable ",["$","a","a-2",{"href":"https://docs.stagehand.dev/v4/best-practices/caching","children":"server-side caching","target":"_blank","rel":"noopener noreferrer"}]," to cache repeated actions."]}]
+3f:["$","pre","pre-7",{"children":["$","code","code-0",{"className":"language-typescript","children":"import { browserbase, Stagehand } from \"@browserbasehq/stagehand\";\n\nconst browser = await browserbase.launch({ apiKey: process.env.BROWSERBASE_API_KEY! });\n\n// No model configuration: the Model Gateway picks the cheapest model for each action\n// cache: true: identical calls come back from Browserbase, no tokens spent\nconst stagehand = await Stagehand.create({ browser, cache: true });\n"}]}]
+40:["$","pre","pre-8",{"children":["$","code","code-0",{"className":"language-python","children":"import os\n\nfrom stagehand import Stagehand, browserbase\n\nbrowser = await browserbase.launch(api_key=os.environ[\"BROWSERBASE_API_KEY\"])\n\n# No model configuration: the Model Gateway picks the cheapest model for each action\n# cache=True: identical calls come back from Browserbase, no tokens spent\nstagehand = await Stagehand.create(browser=browser, cache=True)\n"}]}]
+41:["$","pre","pre-9",{"children":["$","code","code-0",{"className":"language-go","children":"browser, err := stagehand.LaunchBrowserbase(ctx, stagehand.BrowserbaseLaunchOptions{\n\tAPIKey: os.Getenv(\"BROWSERBASE_API_KEY\"),\n})\nif err != nil {\n\treturn err\n}\n\n// No model configuration: the Model Gateway picks the cheapest model for each action\n// CacheEnabled(true): identical calls come back from Browserbase, no tokens spent\ncache := stagehand.CacheEnabled(true)\nclient, err := stagehand.Create(ctx, stagehand.CreateOptions{\n\tBrowser: browser,\n\tCache:   &cache,\n})\nif err != nil {\n\treturn err\n}\n"}]}]
+42:["$","p","p-5",{"children":[["$","a","a-0",{"href":"https://docs.browserbase.com/platform/identity/verified-customization","children":"Verified mode","target":"_blank","rel":"noopener noreferrer"}],", ",["$","a","a-1",{"href":"https://docs.browserbase.com/platform/identity/proxies","children":"residential proxies","target":"_blank","rel":"noopener noreferrer"}],", ",["$","a","a-2",{"href":"https://docs.browserbase.com/platform/browser/core-features/contexts","children":"persistent contexts","target":"_blank","rel":"noopener noreferrer"}],", and ",["$","a","a-3",{"href":"https://docs.browserbase.com/platform/browser/observability/session-replay","children":"session recordings","target":"_blank","rel":"noopener noreferrer"}]," come with it. ",["$","a","a-4",{"href":"https://www.browserbase.com/overview","children":"Get an API key","target":"_blank","rel":"noopener noreferrer"}]," and learn how to configure your browser ",["$","a","a-5",{"href":"https://docs.stagehand.dev/v4/configuration/browser","children":"here","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+43:["$","h3","h2-4",{"children":"Hosted MCP: browser tools without installing anything"}]
+44:["$","p","p-6",{"children":["The hosted Browserbase ",["$","a","a-0",{"href":"https://docs.stagehand.dev/integrations/mcp/setup","children":"MCP server","target":"_blank","rel":"noopener noreferrer"}]," puts ",["$","code","code-0",{"children":"navigate"}],", ",["$","code","code-1",{"children":"act"}],", ",["$","code","code-2",{"children":"observe"}],", and ",["$","code","code-3",{"children":"extract"}]," in any MCP client — no install, no local browser. Requires a ",["$","a","a-1",{"href":"https://www.browserbase.com/overview","children":"Browserbase API key","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+45:["$","pre","pre-10",{"children":["$","code","code-0",{"className":"language-bash","children":"claude mcp add --transport http browserbase https://mcp.browserbase.com/mcp \\\n  --header \"Authorization: Bearer $BROWSERBASE_API_KEY\"\n"}]}]
+46:["$","pre","pre-11",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"browserbase\": {\n      \"url\": \"https://mcp.browserbase.com/mcp\",\n      \"headers\": { \"Authorization\": \"Bearer YOUR_BROWSERBASE_API_KEY\" }\n    }\n  }\n}\n"}]}]
+47:["$","p","p-7",{"children":["For local browsing without an API key, use the ",["$","a","a-0",{"href":"https://github.com/browserbase/stagehand/tree/main/packages/cli#readme","children":[["$","code","code-0",{"children":"browse"}]," CLI"],"target":"_blank","rel":"noopener noreferrer"}]," instead."]}]
+48:["$","h3","h2-5",{"children":"Search and fetch without a browser"}]
+49:["$","p","p-8",{"children":[["$","a","a-0",{"href":"https://docs.stagehand.dev/v4/add-ons/fetch","children":"Fetch","target":"_blank","rel":"noopener noreferrer"}]," lets you grab the content of any URL as markdown. ",["$","a","a-1",{"href":"https://docs.stagehand.dev/v4/add-ons/search","children":"Search","target":"_blank","rel":"noopener noreferrer"}]," provides fast, token-efficient web search results.\nBoth as a lightweight complement to browser sessions."]}]
+4a:["$","pre","pre-12",{"children":["$","code","code-0",{"className":"language-typescript","children":"import { browserbase } from \"@browserbasehq/stagehand\";\n\nconst { results } = await browserbase.search({\n  apiKey: process.env.BROWSERBASE_API_KEY!,\n  query: \"browser agent frameworks\",\n  numResults: 5,\n});\n\nconst fetched = await browserbase.fetch({\n  apiKey: process.env.BROWSERBASE_API_KEY!,\n  url: results[0].url,\n  format: \"markdown\",\n});\n\nconsole.log(fetched.content);\n"}]}]
+4b:["$","h3","h2-6",{"children":"Docs and resources"}]
+4c:["$","h3","h2-7",{"children":"Join the community"}]
+4d:["$","p","p-9",{"children":"Stagehand is built in the open, and the fastest way to shape it is to show up."}]
+4e:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":["$","a","a-0",{"href":"https://github.com/browserbase/stagehand","children":"⭐ Star this repo","target":"_blank","rel":"noopener noreferrer"}]}]," — it is how most people find Stagehand"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["$","a","a-0",{"href":"https://discord.gg/stagehand","children":"💬 Join the Discord","target":"_blank","rel":"noopener noreferrer"}]}]," — questions, support, and what we are building next"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":["$","a","a-0",{"href":"https://github.com/browserbase/stagehand/issues","children":"🐛 Open an issue","target":"_blank","rel":"noopener noreferrer"}]}]," — bug reports are the most useful contribution"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":["$","a","a-0",{"href":"https://x.com/stagehanddev","children":"𝕏 Follow @stagehanddev","target":"_blank","rel":"noopener noreferrer"}]}]," — releases and demos"]}],"\n"]}]
+4f:["$","h4","h3-0",{"children":"Contributing"}]
+50:["$","p","p-10",{"children":["We're focused on improving reliability, extensibility, speed, and cost, in that order. ",["$","strong","strong-0",{"children":"Bug fixes and small improvements are the best way to get started."}]," For anything larger, reach out to ",["$","a","a-0",{"href":"https://x.com/miguel_gonzf","children":"Miguel Gonzalez","target":"_blank","rel":"noopener noreferrer"}]," or ",["$","a","a-1",{"href":"https://x.com/pk_iv","children":"Paul Klein","target":"_blank","rel":"noopener noreferrer"}]," on ",["$","a","a-2",{"href":"https://discord.gg/stagehand","children":"Discord","target":"_blank","rel":"noopener noreferrer"}]," first so we can make sure it lands."]}]
+51:["$","p","p-11",{"children":["Stagehand is a TypeScript, Python, and Go monorepo driven by ",["$","a","a-0",{"href":"https://github.com/casey/just","children":["$","code","code-0",{"children":"just"}],"target":"_blank","rel":"noopener noreferrer"}],":"]}]
+52:["$","pre","pre-13",{"children":["$","code","code-0",{"className":"language-bash","children":"git clone https://github.com/browserbase/stagehand.git\ncd stagehand\njust install\njust generate\njust build\n\nexport OPENAI_API_KEY=\"your-openai-api-key\"\njust example act # runs packages/sdk-ts/examples/act.ts\n"}]}]
+53:["$","p","p-12",{"children":["See ",["$","a","a-0",{"href":"https://github.com/browserbase/stagehand/blob/main/CONTRIBUTING.md","children":"CONTRIBUTING.md","target":"_blank","rel":"noopener noreferrer"}]," for the full TypeScript, Python, and Go setup."]}]
+54:["$","h3","h2-8",{"children":"Acknowledgements"}]
+55:["$","p","p-13",{"children":"We'd like to thank the following people for their major contributions to Stagehand:"}]
+56:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["$","a","a-0",{"href":"https://github.com/pkiv","children":"Paul Klein","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-1",{"children":["$","a","a-0",{"href":"https://github.com/seanmcguire12","children":"Sean McGuire","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-2",{"children":["$","a","a-0",{"href":"https://github.com/miguelg719","children":"Miguel Gonzalez","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-3",{"children":["$","a","a-0",{"href":"https://github.com/sameelarif","children":"Sameel Arif","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-4",{"children":["$","a","a-0",{"href":"https://github.com/tkattkat","children":"Thomas Katwan","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-5",{"children":["$","a","a-0",{"href":"https://github.com/filip-michalsky","children":"Filip Michalsky","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-6",{"children":["$","a","a-0",{"href":"https://github.com/kamath","children":"Anirudh Kamath","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-7",{"children":["$","a","a-0",{"href":"https://x.com/jeremypress","children":"Jeremy Press","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-8",{"children":["$","a","a-0",{"href":"https://github.com/navidpour","children":"Navid Pour","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-9",{"children":["$","a","a-0",{"href":"https://github.com/pirate","children":"Nick Sweeting","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-10",{"children":["$","a","a-0",{"href":"https://github.com/monadoid","children":"Sam Finton","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-11",{"children":["$","a","a-0",{"href":"https://github.com/shrey150","children":"Shrey Pandya","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-12",{"children":["$","a","a-0",{"href":"https://github.com/shriyatheunicorn","children":"Shriya Lolabattu","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-13",{"children":["$","a","a-0",{"href":"https://github.com/akeimach","children":"Alyssa Maruyama","target":"_blank","rel":"noopener noreferrer"}]}],"\n",["$","li","li-14",{"children":["$","a","a-0",{"href":"https://github.com/bosniankicks","children":"Amel Bajramovic","target":"_blank","rel":"noopener noreferrer"}]}],"\n"]}]
+57:["$","h3","h2-9",{"children":"License"}]
+58:["$","p","p-14",{"children":"Licensed under the MIT License."}]
+59:["$","p","p-15",{"children":"Copyright 2026 Browserbase, Inc."}]
+5a:["$","p","p-16",{"children":"\"Stagehand\" is a trademark of Browserbase, Inc."}]
+5b:["$","p",null,{"className":"mt-3 text-sm text-muted","children":["Pulled automatically from the project's GitHub repository"," (fetched 2027-01-02)",". Images and raw HTML are not loaded here — open it on GitHub for the full version."]}]
+5d:null
+11:C
+18:"$undefined"
+14:"$undefined"
+1d:"$undefined"
+10:"$undefined"
+1b:"$undefined"

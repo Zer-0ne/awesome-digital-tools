@@ -1,0 +1,536 @@
+1:"$Sreact.fragment"
+2:"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js"
+3:"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js"
+4:"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js"
+5:"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js"
+6:I[94013,["$2","$3","$4","$5"],"themeScript"]
+7:I[38685,["$2","$3","$4","$5"],"MotionProvider"]
+8:I[66463,["$2","$3","$4","$5"],"ScrollProgress"]
+9:I[3020,["$2","$3","$4","$5"],"SiteHeader"]
+a:I[39756,["$2","$3","$4","$5"],"default"]
+b:I[37457,["$2","$3","$4","$5"],"default"]
+c:"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js"
+d:I[28478,["$2","$3","$4","$5","$c"],"Reveal"]
+e:I[22016,["$2","$3","$4","$5","$c"],""]
+:HL["/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","style"]
+11:X
+15:X
+15:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L1a","p":"$@1b","v":null,"s":"$11"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"playwright-mcp","s":[]},"h":96,"d":{"r":"$L17","p":"$@18","v":"$15","s":"$11"},"c":"$Q19"}]]
+12:[["children",{"s":"tools","h":96,"d":{"r":"$L13","p":"$@14","v":"$15","s":"$11"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","precedence":"next"}],["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js","async":true}],["$","script","script-1",{"src":"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js","async":true}],["$","script","script-2",{"src":"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js","async":true}],["$","script","script-3",{"src":"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"-3IG9q_variable bFdhha_variable wsaeHG_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"children":["$","$L7",null,{"children":[["$","div",null,{"className":"grain","aria-hidden":"true"}],["$","$L8",null,{}],["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L9",null,{}],["$","main",null,{"id":"main","children":["$","div",null,{"className":"wrap","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"page-enter","children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","header",null,{"className":"pt-8 pb-6 md:pt-12 md:pb-8","children":[null,["$","$Ld",null,{"as":"h1","y":22,"children":"Page not found"}],["$","$Ld",null,{"as":"p","className":"lede","delay":0.08,"children":"That URL is not in the directory."}],null,"$undefined"]}],["$","p",null,{"className":"pb-16 text-ink-2","children":["Try the"," ",["$","$Le",null,{"className":"link-underline","href":"/tools","children":"all-tools list"}],","," ",["$","$Le",null,{"className":"link-underline","href":"/categories","children":"the categories"}],", or"," ",["$","$Le",null,{"className":"link-underline","href":"/collections","children":"the curated collections"}],"."]}]],[]]}]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Awesome Digital Tools"}],["$","p",null,{"children":"An independent, open directory of digital tools for curious minds, developers and modern creators."}],["$","p",null,{"className":"text-[0.8125rem] leading-relaxed","children":["Listings CC0-1.0 · code MIT · built ","2027-01-02"," from ",226," JSON listings."]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Browse"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/tools","children":"All tools"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/categories","children":"Categories"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/collections","children":"Collections"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/comparisons","children":"Comparisons"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/recent","children":"Recently added"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/about","children":"About the directory"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"For machines"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.json","children":"catalog.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.jsonl","children":"catalog.jsonl"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.csv","children":"catalog.csv"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/schema.json","children":"schema.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/llms.txt","children":"llms.txt"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Contribute"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/contribute","children":"Submit a tool"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/contributing","children":"Contributing guide"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/contributors","children":"Contributors"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/methodology","children":"Methodology"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/verification","children":"Verification"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/embed","children":"Embed the catalog"}]}]]}]]}]]}],["$","$Le",null,{"className":"footer-mega","href":"/tools","children":["Browse all ",226," tools ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","div",null,{"className":"footer-base","children":[["$","span",null,{"children":["© ","2027"," ","Awesome Digital Tools"," · independent and unsponsored"]}],"$Lf"]}]]}]}]]}]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":"$L1c","p":"$@1d","v":null,"s":"$11"}},"u":"$@1e","b":"MtqakNMlEx92z-GF-5FZk"}
+2d:"ViewportBoundary"
+2e:I[97367,["$2","$3","$4","$5"],"$2d"]
+2f:"MetadataBoundary"
+30:I[97367,["$2","$3","$4","$5"],"$2f"]
+31:"$Sreact.suspense"
+32:I[27201,["$2","$3","$4","$5"],"IconMark"]
+f:["$","span",null,{"className":"inline-flex flex-wrap items-center gap-x-2 gap-y-1","children":[["$","$Le",null,{"href":"/legal","children":"Legal"}]," · ",["$","$Le",null,{"href":"/legal/privacy","children":"Privacy"}]," ·"," ",["$","$Le",null,{"href":"/legal/terms","children":"Terms"}]," · ",["$","$Le",null,{"href":"/legal/licensing","children":"Licensing"}]," ·"," ",["$","$Le",null,{"href":"/legal/accessibility","children":"Accessibility"}]," · ",["$","a",null,{"href":"https://github.com/Zer-0ne/awesome-digital-tools","children":"Source"}]," ·"," ",["$","a",null,{"href":"/awesome-digital-tools/sitemap.xml","children":"Sitemap"}]," · ",["$","a",null,{"href":"/awesome-digital-tools/feed.xml","children":"Feed"}]]}]
+13:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+17:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+1a:["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Playwright MCP\",\"description\":\"MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots.\",\"url\":\"https://github.com/microsoft/playwright-mcp\",\"applicationCategory\":\"MCP Servers\",\"operatingSystem\":\"linux, macos, windows\",\"license\":\"Apache-2.0\",\"sameAs\":[\"https://github.com/microsoft/playwright-mcp\"]},{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"All tools\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"MCP Servers\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Playwright MCP\"}]}]"}}],["$","nav",null,{"className":"breadcrumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[["$","li","Home-0",{"children":["$","$Le",null,{"href":"/","children":"Home"}]}],["$","li","All tools-1",{"children":["$","$Le",null,{"href":"/tools","children":"All tools"}]}],["$","li","MCP Servers-2",{"children":["$","$Le",null,{"href":"/categories/mcp-servers","children":"MCP Servers"}]}],["$","li","Playwright MCP-3",{"children":["$","span",null,{"aria-current":"page","children":"Playwright MCP"}]}]]}]}],["$","div",null,{"className":"pb-12 pt-6","children":[["$","$Ld",null,{"as":"h1","y":18,"className":"tool-title","children":"Playwright MCP"}],["$","$Ld",null,{"as":"p","className":"lede","delay":0.06,"children":"MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots."}],["$","$Ld",null,{"as":"p","className":"flex flex-wrap items-center gap-2","delay":0.1,"children":[["$","span",null,{"className":"pill pill-verified","children":"Verified"}],["$","span",null,{"className":"text-sm text-muted","children":["Last checked ","2026-12-28"]}]]}],["$","$Ld",null,{"className":"mt-5 flex flex-wrap items-center gap-3","delay":0.14,"children":[["$","a",null,{"className":"btn","href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","children":"Visit website"}],["$","a",null,{"className":"btn btn-ghost","href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","children":"Source code"}],null]}],null,null,["$","$Ld",null,{"children":[["$","h2",null,{"className":"mb-4 mt-8 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"Facts"}],["$","dl",null,{"className":"facts","children":[["$","div","Website",{"children":[["$","dt",null,{"children":"Website"}],["$","dd",null,{"children":["$","a",null,{"href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","children":"github.com/microsoft/playwright-mcp"}]}]]}],["$","div","Repository",{"children":[["$","dt",null,{"children":"Repository"}],["$","dd",null,{"children":["$","a",null,{"href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","children":"github.com/microsoft/playwright-mcp"}]}]]}],["$","div","Categories",{"children":[["$","dt",null,{"children":"Categories"}],["$","dd",null,{"children":["$","span",null,{"className":"inline-flex flex-wrap gap-1.5","children":[["$","$Le","mcp-servers",{"className":"tag","href":"/categories/mcp-servers","children":"MCP Servers"}],["$","$Le","browser-agents",{"className":"tag","href":"/categories/browser-agents","children":"Browser Agents"}]]}]}]]}],["$","div","Pricing",{"children":[["$","dt",null,{"children":"Pricing"}],["$","dd",null,{"children":"Open source licence — price not recorded"}]]}],["$","div","Licence",{"children":[["$","dt",null,{"children":"Licence"}],["$","dd",null,{"children":"Apache-2.0"}]]}],["$","div","Open source",{"children":[["$","dt",null,{"children":"Open source"}],["$","dd",null,{"children":"yes"}]]}],["$","div","Self-hostable",{"children":[["$","dt",null,{"children":"Self-hostable"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","No signup",{"children":[["$","dt",null,{"children":"No signup"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","Works offline",{"children":[["$","dt",null,{"children":"Works offline"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}],["$","div","Processes locally",{"children":["$L1f","$L20"]}],"$L21","$L22","$L23","$L24","$L25"]}]]}],"$L26",null,null,"$L27","$L28","$L29","$L2a"]}]],["$L2b"],"$L2c"]}]
+1c:["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f0","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#101110","media":"(prefers-color-scheme: dark)"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Playwright MCP — MCP Servers | Awesome Digital Tools — Awesome Digital Tools"}],["$","meta","1",{"name":"description","content":"MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots."}],["$","meta","2",{"name":"application-name","content":"Awesome Digital Tools"}],["$","link","3",{"rel":"canonical","href":"https://zer-0ne.github.io/awesome-digital-tools/tools/playwright-mcp/"}],["$","meta","4",{"property":"og:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","5",{"property":"og:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","6",{"property":"og:site_name","content":"Awesome Digital Tools"}],["$","meta","7",{"property":"og:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Awesome Digital Tools — every tool here has a source and a date."}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","14",{"name":"twitter:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","15",{"name":"twitter:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","link","16",{"rel":"icon","href":"/awesome-digital-tools/favicon.svg","type":"image/svg+xml"}],["$","$L32","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+a9:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+1f:["$","dt",null,{"children":"Processes locally"}]
+20:["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]
+21:["$","div","Data collection",{"children":[["$","dt",null,{"children":"Data collection"}],["$","dd",null,{"children":"unknown"}]]}]
+22:["$","div","API",{"children":[["$","dt",null,{"children":"API"}],["$","dd",null,{"children":["$","span",null,{"className":"unknown","children":"unknown"}]}]]}]
+23:["$","div","CLI",{"children":[["$","dt",null,{"children":"CLI"}],["$","dd",null,{"children":"yes"}]]}]
+24:["$","div","MCP",{"children":[["$","dt",null,{"children":"MCP"}],["$","dd",null,{"children":"yes"}]]}]
+25:["$","div","Platforms",{"children":[["$","dt",null,{"children":"Platforms"}],["$","dd",null,{"children":"Linux, macOS, Windows"}]]}]
+26:["$","$Ld",null,{"children":[["$","h2",null,{"className":"mb-4 mt-10 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"Listing record"}],["$","dl",null,{"className":"ledger","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Listing id"}],["$","dd",null,{"className":"font-mono text-sm","children":"playwright-mcp"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Added"}],["$","dd",null,{"className":"meta-num","children":"2026-12-28"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Last updated"}],["$","dd",null,{"className":"meta-num","children":"2026-12-28"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Submitted by"}],["$","dd",null,{"children":"catalogue-bootstrap"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verification"}],["$","dd",null,{"children":["verified"," · checked ","2026-12-28"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Record status"}],["$","dd",null,{"children":"active"}]]}]]}],["$","p",null,{"className":"text-sm text-muted","children":["Corrections welcome:"," ",["$","a",null,{"className":"link-underline","href":"https://github.com/Zer-0ne/awesome-digital-tools/blob/main/data/tools/playwright-mcp.json","rel":"noopener noreferrer","children":"view the source JSON"}]," ","or"," ",["$","a",null,{"className":"link-underline","href":"https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=report-incorrect.yml","rel":"noopener noreferrer","children":"report an incorrect listing"}],"."]}]]}]
+27:["$","section",null,{"className":"mt-8","children":[["$","h2",null,{"className":"mb-3 font-display text-[clamp(1.4rem,1.2rem+0.8vw,1.9rem)]","children":"What it does"}],["$","p",null,{"className":"flex flex-wrap items-center gap-2 text-sm","children":[["$","strong",null,{"children":"Capabilities"}],[["$","span","mcp-server",{"className":"tag","children":"MCP server"}],["$","span","browser-automation",{"className":"tag","children":"Browser automation"}]]]}],["$","p",null,{"className":"flex flex-wrap items-center gap-2 text-sm","children":[["$","strong",null,{"children":"Use cases"}],[["$","span","browser-automation",{"className":"tag","children":"Browser automation"}],["$","span","testing",{"className":"tag","children":"Testing"}]]]}]]}]
+28:["$","section",null,{"className":"block","children":[["$","div",null,{"className":"bento-head","children":[["$","div",null,{"children":[["$","span",null,{"className":"bento-overline","children":"From the repository"}],["$","h2",null,{"className":"bento-title","children":"README"}]]}],["$","a",null,{"className":"more","href":"https://github.com/microsoft/playwright-mcp#readme","target":"_blank","rel":"noopener noreferrer","children":["Open on GitHub ",["$","span",null,{"className":"more-arrow","aria-hidden":"true","children":"→"}]]}]]}],["$","div",null,{"className":"readme-box","children":["$","div",null,{"className":"readme","children":[["$","h3","h2-0",{"children":"Playwright MCP"}],"\n",["$","p","p-0",{"children":["A Model Context Protocol (MCP) server that provides browser automation capabilities using ",["$","a","a-0",{"href":"https://playwright.dev","children":"Playwright","target":"_blank","rel":"noopener noreferrer"}],". This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models."]}],"\n",["$","h4","h3-0",{"children":"Playwright MCP vs Playwright CLI"}],"\n",["$","p","p-1",{"children":["This package provides MCP interface into Playwright. If you are using a ",["$","strong","strong-0",{"children":"coding agent"}],", you might benefit from using the ",["$","a","a-0",{"href":"https://github.com/microsoft/playwright-cli","children":"CLI+SKILLS","target":"_blank","rel":"noopener noreferrer"}]," instead."]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"CLI"}],": Modern ",["$","strong","strong-1",{"children":"coding agents"}]," increasingly favor CLI–based workflows exposed as SKILLs over MCP because CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context, allowing agents to act through concise, purpose-built commands. This makes CLI + SKILLs better suited for high-throughput coding agents that must balance browser automation with large codebases, tests, and reasoning within limited context windows.",["$","strong","strong-2",{"children":["Learn more about ",["$","a","a-0",{"href":"https://github.com/microsoft/playwright-cli","children":"Playwright CLI with SKILLS","target":"_blank","rel":"noopener noreferrer"}]]}],"."]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"MCP"}],": MCP remains relevant for specialized agentic loops that benefit from persistent state, rich introspection, and iterative reasoning over page structure, such as exploratory automation, self-healing tests, or long-running autonomous workflows where maintaining continuous browser context outweighs token cost concerns."]}],"\n"]}],"\n"]}],"\n",["$","h4","h3-1",{"children":"Key Features"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Fast and lightweight"}],". Uses Playwright's accessibility tree, not pixel-based input."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"LLM-friendly"}],". No vision models needed, operates purely on structured data."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Deterministic tool application"}],". Avoids ambiguity common with screenshot-based approaches."]}],"\n"]}],"\n",["$","h4","h3-2",{"children":"Requirements"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Node.js 20 or newer"}],"\n",["$","li","li-1",{"children":"VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie or any other MCP client"}],"\n"]}],"\n","\n",["$","h4","h3-3",{"children":"Getting started"}],"\n",["$","p","p-2",{"children":"First, install the Playwright MCP server with your client."}],"\n",["$","p","p-3",{"children":[["$","strong","strong-0",{"children":"Standard config"}]," works in most of the tools:"]}],"\n",["$","pre","pre-0",{"children":"$L33"}],"\n","$L34","\n","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","\n","\n","$L3a","\n","$L3b","\n","\n","\n","$L3c","\n","$L3d","\n","\n","\n","$L3e","\n","\n","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","\n","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","\n","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","\n","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","\n","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","\n","\n","$L55","\n","\n","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","\n","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","\n","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","\n","\n","$L64","\n","$L65","\n","$L66","\n","\n","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","\n","\n","$L6b","\n","$L6c","\n","\n","\n","$L6d","\n","$L6e","\n","\n","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","\n","\n","$L75","\n","$L76","\n","$L77","\n","\n","\n","$L78","\n","\n","$L79","\n","$L7a","\n","\n","$L7b","\n","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","\n","\n","$L95","\n","\n","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","\n","\n","$La4","\n","\n","$La5","\n","\n","\n","\n","$La6","\n","$La7"]}]}],"$La8"]}]
+29:["$","section",null,{"className":"block mt-10","children":[["$","div",null,{"className":"block-head","children":[["$","h2",null,{"children":["More in ","MCP Servers"]}],["$","$Le",null,{"className":"more","href":"/categories/mcp-servers","children":["See all ",["$","span",null,{"className":"more-arrow","aria-hidden":"true","children":"→"}]]}]]}],["$","ul",null,{"className":"rows ","children":[["$","li","adspy",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/adspy","children":[["$","span",null,{"className":"row-name","children":"Adspy"}],["$","span",null,{"className":"row-desc","children":"MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"paid"}],["$","span",null,{"className":"pill pill-submitted","children":"Maintainer-submitted"}]]}]]}]]}]}],["$","li","agentschat",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/agentschat","children":[["$","span",null,{"className":"row-name","children":"AgentsChat"}],["$","span",null,{"className":"row-desc","children":"Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"freemium · self-hosted · CLI · API · MCP"}],["$","span",null,{"className":"pill pill-submitted","children":"Maintainer-submitted"}]]}]]}]]}]}],["$","li","altworthy",{"className":"row","children":["$","$Le",null,{"className":"row-link","href":"/tools/altworthy","children":[["$","span",null,{"className":"row-name","children":"Altworthy"}],["$","span",null,{"className":"row-desc","children":"People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources."}],["$","span",null,{"className":"row-meta","children":[["$","span",null,{"className":"row-tags","children":[]}],["$","span",null,{"className":"row-status","children":[null,["$","span",null,{"children":"free · no signup · API · MCP"}],["$","span",null,{"className":"pill pill-submitted","children":"Maintainer-submitted"}]]}]]}]]}]}]]}]]}]
+2a:["$","section",null,{"className":"block","children":["$","div",null,{"className":"panel bg-surface-2","children":[["$","h3",null,{"className":"mb-2","children":"How this listing was checked"}],["$","p",null,{"className":"text-sm text-ink-2","children":"pass 3: 4/4 non-null claims backed by official text, repository metadata or the first-pass quote check"}],["$","p",null,{"className":"text-sm text-muted","children":"Verified: every non-null claim is backed by official text, repository metadata or the first-pass quote check. Structural guesses (e.g. from the distribution model) are not counted."}],["$","ul",null,{"className":"text-sm","children":[["$","li","https://github.com/microsoft/playwright-mcp",{"className":"break-words","children":["$","a",null,{"href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","className":"underline decoration-accent underline-offset-4","children":"https://github.com/microsoft/playwright-mcp"}]}],["$","li","https://github.com/microsoft/playwright-mcp",{"className":"break-words","children":["$","a",null,{"href":"https://github.com/microsoft/playwright-mcp","rel":"noopener noreferrer","className":"underline decoration-accent underline-offset-4","children":"https://github.com/microsoft/playwright-mcp"}]}]]}]]}]}]
+2b:["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js","async":true}]
+2c:["$","$La9",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@aa"}]}]
+1e:true
+11:300
+33:["$","code","code-0",{"className":"language-js","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]
+34:["$","p","p-4",{"children":[["$","a","a-0",{"href":"https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540playwright%252Fmcp%2540latest%2522%255D%257D","target":"_blank","rel":"noopener noreferrer"}]," ",["$","a","a-1",{"href":"https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540playwright%252Fmcp%2540latest%2522%255D%257D","target":"_blank","rel":"noopener noreferrer"}]]}]
+35:["$","p","p-5",{"children":"Add via the Amp VS Code extension settings screen or by updating your settings.json file:"}]
+36:["$","pre","pre-1",{"children":["$","code","code-0",{"className":"language-json","children":"\"amp.mcpServers\": {\n  \"playwright\": {\n    \"command\": \"npx\",\n    \"args\": [\n      \"@playwright/mcp@latest\"\n    ]\n  }\n}\n"}]}]
+37:["$","p","p-6",{"children":["$","strong","strong-0",{"children":"Amp CLI Setup:"}]}]
+38:["$","p","p-7",{"children":["Add via the ",["$","code","code-0",{"children":"amp mcp add"}]," command below"]}]
+39:["$","pre","pre-2",{"children":["$","code","code-0",{"className":"language-bash","children":"amp mcp add playwright -- npx @playwright/mcp@latest\n"}]}]
+3a:["$","p","p-8",{"children":"Add via the Antigravity settings or by updating your configuration file:"}]
+3b:["$","pre","pre-3",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]}]
+3c:["$","p","p-9",{"children":"Use the Claude Code CLI to add the Playwright MCP server:"}]
+3d:["$","pre","pre-4",{"children":["$","code","code-0",{"className":"language-bash","children":"claude mcp add playwright npx @playwright/mcp@latest\n"}]}]
+3e:["$","p","p-10",{"children":["Follow the MCP install ",["$","a","a-0",{"href":"https://modelcontextprotocol.io/quickstart/user","children":"guide","target":"_blank","rel":"noopener noreferrer"}],", use the standard config above."]}]
+3f:["$","p","p-11",{"children":["Follow the instruction in the section ",["$","a","a-0",{"href":"https://docs.cline.bot/mcp/configuring-mcp-servers","children":"Configuring MCP Servers","target":"_blank","rel":"noopener noreferrer"}]]}]
+40:["$","p","p-12",{"children":["$","strong","strong-0",{"children":"Example: Local Setup"}]}]
+41:["$","p","p-13",{"children":["Add the following to your ",["$","a","a-0",{"href":"https://docs.cline.bot/mcp/configuring-mcp-servers#editing-mcp-settings-files","children":["$","code","code-0",{"children":"cline_mcp_settings.json"}],"target":"_blank","rel":"noopener noreferrer"}]," file:"]}]
+42:["$","pre","pre-5",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"type\": \"stdio\",\n      \"command\": \"npx\",\n      \"timeout\": 30,\n      \"args\": [\n        \"-y\",\n        \"@playwright/mcp@latest\"\n      ],\n      \"disabled\": false\n    }\n  }\n}\n"}]}]
+43:["$","p","p-14",{"children":"Use the Codex CLI to add the Playwright MCP server:"}]
+44:["$","pre","pre-6",{"children":["$","code","code-0",{"className":"language-bash","children":"codex mcp add playwright npx \"@playwright/mcp@latest\"\n"}]}]
+45:["$","p","p-15",{"children":["Alternatively, create or edit the configuration file ",["$","code","code-0",{"children":"~/.codex/config.toml"}]," and add:"]}]
+46:["$","pre","pre-7",{"children":["$","code","code-0",{"className":"language-toml","children":"[mcp_servers.playwright]\ncommand = \"npx\"\nargs = [\"@playwright/mcp@latest\"]\n"}]}]
+47:["$","p","p-16",{"children":["For more information, see the ",["$","a","a-0",{"href":"https://github.com/openai/codex/blob/main/codex-rs/config.md#mcp_servers","children":"Codex MCP documentation","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+48:["$","p","p-17",{"children":"Use the Copilot CLI to interactively add the Playwright MCP server:"}]
+49:["$","pre","pre-8",{"children":["$","code","code-0",{"className":"language-bash","children":"/mcp add\n"}]}]
+4a:["$","p","p-18",{"children":["Alternatively, create or edit the configuration file ",["$","code","code-0",{"children":"~/.copilot/mcp-config.json"}]," and add:"]}]
+4b:["$","pre","pre-9",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"type\": \"local\",\n      \"command\": \"npx\",\n      \"tools\": [\n        \"*\"\n      ],\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]}]
+4c:["$","p","p-19",{"children":["For more information, see the ",["$","a","a-0",{"href":"https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli","children":"Copilot CLI documentation","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+4d:["$","h4","h4-0",{"children":"Click the button to install:"}]
+4e:["$","p","p-20",{"children":["$","a","a-0",{"href":"https://cursor.com/en/install-mcp?name=Playwright&config=eyJjb21tYW5kIjoibnB4IEBwbGF5d3JpZ2h0L21jcEBsYXRlc3QifQ%3D%3D","target":"_blank","rel":"noopener noreferrer"}]}]
+4f:["$","h4","h4-1",{"children":"Or install manually:"}]
+50:["$","p","p-21",{"children":["Go to ",["$","code","code-0",{"children":"Cursor Settings"}]," -> ",["$","code","code-1",{"children":"MCP"}]," -> ",["$","code","code-2",{"children":"Add new MCP Server"}],". Name to your liking, use ",["$","code","code-3",{"children":"command"}]," type with the command ",["$","code","code-4",{"children":"npx @playwright/mcp@latest"}],". You can also verify config or add command like arguments via clicking ",["$","code","code-5",{"children":"Edit"}],"."]}]
+51:["$","p","p-22",{"children":"Use the Factory CLI to add the Playwright MCP server:"}]
+52:["$","pre","pre-10",{"children":["$","code","code-0",{"className":"language-bash","children":"droid mcp add playwright \"npx @playwright/mcp@latest\"\n"}]}]
+53:["$","p","p-23",{"children":["Alternatively, type ",["$","code","code-0",{"children":"/mcp"}]," within Factory droid to open an interactive UI for managing MCP servers."]}]
+54:["$","p","p-24",{"children":["For more information, see the ",["$","a","a-0",{"href":"https://docs.factory.ai/cli/configuration/mcp","children":"Factory MCP documentation","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+55:["$","p","p-25",{"children":["Follow the MCP install ",["$","a","a-0",{"href":"https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/mcp-server.md#configure-the-mcp-server-in-settingsjson","children":"guide","target":"_blank","rel":"noopener noreferrer"}],", use the standard config above."]}]
+56:["$","h4","h4-2",{"children":"Click the button to install:"}]
+57:["$","p","p-26",{"children":["$","a","a-0",{"href":"https://block.github.io/goose/extension?cmd=npx&arg=%40playwright%2Fmcp%40latest&id=playwright&name=Playwright&description=Interact%20with%20web%20pages%20through%20structured%20accessibility%20snapshots%20using%20Playwright","children":null,"target":"_blank","rel":"noopener noreferrer"}]}]
+58:["$","h4","h4-3",{"children":"Or install manually:"}]
+59:["$","p","p-27",{"children":["Go to ",["$","code","code-0",{"children":"Advanced settings"}]," -> ",["$","code","code-1",{"children":"Extensions"}]," -> ",["$","code","code-2",{"children":"Add custom extension"}],". Name to your liking, use type ",["$","code","code-3",{"children":"STDIO"}],", and set the ",["$","code","code-4",{"children":"command"}]," to ",["$","code","code-5",{"children":"npx @playwright/mcp"}],". Click \"Add Extension\"."]}]
+5a:["$","p","p-28",{"children":"Use the Grok CLI to add the Playwright MCP server:"}]
+5b:["$","pre","pre-11",{"children":["$","code","code-0",{"className":"language-bash","children":"grok mcp add playwright -- npx @playwright/mcp@latest\n"}]}]
+5c:["$","p","p-29",{"children":["Alternatively, create or edit the configuration file ",["$","code","code-0",{"children":"~/.grok/config.toml"}]," and add:"]}]
+5d:["$","pre","pre-12",{"children":["$","code","code-0",{"className":"language-toml","children":"[mcp_servers.playwright]\ncommand = \"npx\"\nargs = [\"@playwright/mcp@latest\"]\n"}]}]
+5e:["$","p","p-30",{"children":["For more information, see the ",["$","a","a-0",{"href":"https://docs.x.ai/build/features/mcp-servers","children":"Grok MCP documentation","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+5f:["$","p","p-31",{"children":"To add the Playwright MCP server in Junie CLI:"}]
+60:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["Type ",["$","code","code-0",{"children":"/mcp"}]]}],"\n",["$","li","li-1",{"children":["Press ",["$","code","code-0",{"children":"Ctrl+A"}]," to add a new MCP server"]}],"\n",["$","li","li-2",{"children":["Select ",["$","strong","strong-0",{"children":"Playwright"}]," from the list"]}],"\n"]}]
+61:["$","p","p-32",{"children":["Alternatively, add to ",["$","code","code-0",{"children":".junie/mcp/mcp.json"}],":"]}]
+62:["$","pre","pre-13",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"Playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]}]
+63:["$","p","p-33",{"children":["For more information, see the ",["$","a","a-0",{"href":"https://junie.jetbrains.com/docs/junie-cli-mcp-configuration.html","children":"Junie MCP configuration documentation","target":"_blank","rel":"noopener noreferrer"}],"."]}]
+64:["$","p","p-34",{"children":["$","a","a-0",{"href":"https://kiro.dev/launch/mcp/add?name=playwright&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22%40playwright%2Fmcp%40latest%22%5D%7D","children":null,"target":"_blank","rel":"noopener noreferrer"}]}]
+65:["$","p","p-35",{"children":["Follow the MCP Servers ",["$","a","a-0",{"href":"https://kiro.dev/docs/mcp/","children":"documentation","target":"_blank","rel":"noopener noreferrer"}],". For example in ",["$","code","code-0",{"children":".kiro/settings/mcp.json"}],":"]}]
+66:["$","pre","pre-14",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]}]
+67:["$","h4","h4-4",{"children":"Click the button to install:"}]
+68:["$","p","p-36",{"children":["$","a","a-0",{"href":"https://lmstudio.ai/install-mcp?name=playwright&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyJAcGxheXdyaWdodC9tY3BAbGF0ZXN0Il19","children":null,"target":"_blank","rel":"noopener noreferrer"}]}]
+69:["$","h4","h4-5",{"children":"Or install manually:"}]
+6a:["$","p","p-37",{"children":["Go to ",["$","code","code-0",{"children":"Program"}]," in the right sidebar -> ",["$","code","code-1",{"children":"Install"}]," -> ",["$","code","code-2",{"children":"Edit mcp.json"}],". Use the standard config above."]}]
+6b:["$","p","p-38",{"children":["Follow the MCP Servers ",["$","a","a-0",{"href":"https://opencode.ai/docs/mcp-servers/","children":"documentation","target":"_blank","rel":"noopener noreferrer"}],". For example in ",["$","code","code-0",{"children":"~/.config/opencode/opencode.json"}],":"]}]
+6c:["$","pre","pre-15",{"children":["$","code","code-0",{"className":"language-json","children":"{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"mcp\": {\n    \"playwright\": {\n      \"type\": \"local\",\n      \"command\": [\n        \"npx\",\n        \"@playwright/mcp@latest\"\n      ],\n      \"enabled\": true\n    }\n  }\n}\n\n"}]}]
+6d:["$","p","p-39",{"children":["Open ",["$","a","a-0",{"href":"https://docs.qodo.ai/qodo-documentation/qodo-gen","children":"Qodo Gen","target":"_blank","rel":"noopener noreferrer"}]," chat panel in VSCode or IntelliJ → Connect more tools → + Add new MCP → Paste the standard config above."]}]
+6e:["$","p","p-40",{"children":["Click ","Save","."]}]
+6f:["$","h4","h4-6",{"children":"Click the button to install:"}]
+70:["$","p","p-41",{"children":[["$","a","a-0",{"href":"https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540playwright%252Fmcp%2540latest%2522%255D%257D","target":"_blank","rel":"noopener noreferrer"}]," ",["$","a","a-1",{"href":"https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522%2540playwright%252Fmcp%2540latest%2522%255D%257D","target":"_blank","rel":"noopener noreferrer"}]]}]
+71:["$","h4","h4-7",{"children":"Or install manually:"}]
+72:["$","p","p-42",{"children":["Follow the MCP install ",["$","a","a-0",{"href":"https://code.visualstudio.com/docs/copilot/chat/mcp-servers#_add-an-mcp-server","children":"guide","target":"_blank","rel":"noopener noreferrer"}],", use the standard config above. You can also install the Playwright MCP server using the VS Code CLI:"]}]
+73:["$","pre","pre-16",{"children":["$","code","code-0",{"className":"language-bash","children":"# For VS Code\ncode --add-mcp '{\"name\":\"playwright\",\"command\":\"npx\",\"args\":[\"@playwright/mcp@latest\"]}'\n"}]}]
+74:["$","p","p-43",{"children":"After installation, the Playwright MCP server will be available for use with your GitHub Copilot agent in VS Code."}]
+75:["$","p","p-44",{"children":["Go to ",["$","code","code-0",{"children":"Settings"}]," -> ",["$","code","code-1",{"children":"AI"}]," -> ",["$","code","code-2",{"children":"Manage MCP Servers"}]," -> ",["$","code","code-3",{"children":"+ Add"}]," to ",["$","a","a-0",{"href":"https://docs.warp.dev/knowledge-and-collaboration/mcp#adding-an-mcp-server","children":"add an MCP Server","target":"_blank","rel":"noopener noreferrer"}],". Use the standard config above."]}]
+76:["$","p","p-45",{"children":["Alternatively, use the slash command ",["$","code","code-0",{"children":"/add-mcp"}]," in the Warp prompt and paste the standard config from above:"]}]
+77:["$","pre","pre-17",{"children":["$","code","code-0",{"className":"language-js","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\"\n      ]\n    }\n  }\n}\n"}]}]
+78:["$","p","p-46",{"children":["Follow Windsurf MCP ",["$","a","a-0",{"href":"https://docs.windsurf.com/windsurf/cascade/mcp","children":"documentation","target":"_blank","rel":"noopener noreferrer"}],". Use the standard config above."]}]
+79:["$","h4","h3-4",{"children":"Configuration"}]
+7a:["$","p","p-47",{"children":["Playwright MCP server supports following arguments. They can be provided in the JSON configuration above, as a part of the ",["$","code","code-0",{"children":"\"args\""}]," list:"]}]
+7b:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Option"}],["$","th","th-1",{"children":"Description"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"--allowed-hosts <hosts...>"}],["$","td","td-1",{"children":["comma-separated list of hosts this server is allowed to serve from. Defaults to localhost, loopback IPs and the host passed via --host; other hosts must be listed explicitly. Pass '*' to disable the host check.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_ALLOWED_HOSTS"}]]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"--allowed-origins "}],["$","td","td-1",{"children":["semicolon-separated list of TRUSTED origins to allow the browser to request. Default is to allow all. Important: ",["$","em","em-0",{"children":"does not"}]," serve as a security boundary and ",["$","em","em-1",{"children":"does not"}]," affect redirects.",["$","em","em-2",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_ALLOWED_ORIGINS"}]]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"--allow-unrestricted-file-access"}],["$","td","td-1",{"children":["allow access to files outside of the workspace roots. Also allows unrestricted access to file:// URLs. By default access to file system is restricted to workspace root directories (or cwd if no roots are configured) only, and navigation to file:// URLs is blocked.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_ALLOW_UNRESTRICTED_FILE_ACCESS"}]]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"--bind [name]"}],["$","td","td-1",{"children":["bind the browser, so that the Playwright dashboard and other Playwright clients can connect to it. The optional name is the name of the browser for these clients, it defaults to the name of the MCP client.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_BIND"}]]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"--blocked-origins "}],["$","td","td-1",{"children":["semicolon-separated list of origins to block the browser from requesting. Blocklist is evaluated before allowlist. If used without the allowlist, requests not matching the blocklist are still allowed. Important: ",["$","em","em-0",{"children":"does not"}]," serve as a security boundary and ",["$","em","em-1",{"children":"does not"}]," affect redirects.",["$","em","em-2",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_BLOCKED_ORIGINS"}]]}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"--block-service-workers"}],["$","td","td-1",{"children":["block service workers",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_BLOCK_SERVICE_WORKERS"}]]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"--browser "}],["$","td","td-1",{"children":["browser or chrome channel to use, possible values: chrome, firefox, webkit, msedge.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_BROWSER"}]]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"--caps "}],["$","td","td-1",{"children":["comma-separated list of additional capabilities to enable, possible values: vision, pdf, devtools.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CAPS"}]]}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":"--cdp-endpoint "}],["$","td","td-1",{"children":["CDP endpoint to connect to. Also a URL such as remote-debugging://chrome, or extension://chrome/Default to connect to a browser profile with the Playwright Extension.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CDP_ENDPOINT"}]]}]]}],["$","tr","tr-9",{"children":[["$","td","td-0",{"children":"--cdp-header <headers...>"}],["$","td","td-1",{"children":["CDP headers to send with the connect request, multiple can be specified.","$Lab"," ","$Lac"]}]]}],"$Lad","$Lae","$Laf","$Lb0","$Lb1","$Lb2","$Lb3","$Lb4","$Lb5","$Lb6","$Lb7","$Lb8","$Lb9","$Lba","$Lbb","$Lbc","$Lbd","$Lbe","$Lbf","$Lc0","$Lc1","$Lc2","$Lc3","$Lc4","$Lc5","$Lc6","$Lc7","$Lc8","$Lc9","$Lca","$Lcb","$Lcc","$Lcd","$Lce","$Lcf","$Ld0","$Ld1","$Ld2","$Ld3","$Ld4","$Ld5","$Ld6","$Ld7","$Ld8","$Ld9","$Lda","$Ldb","$Ldc","$Ldd","$Lde"]}]]}]
+7c:["$","h4","h3-5",{"children":"User profile"}]
+7d:["$","p","p-48",{"children":"You can run Playwright MCP with persistent profile like a regular browser (default), in isolated contexts for testing sessions, or connect to your existing browser using the browser extension."}]
+7e:["$","p","p-49",{"children":["$","strong","strong-0",{"children":"Persistent profile"}]}]
+7f:["$","p","p-50",{"children":["All the logged-in information will be stored in the persistent profile; you can delete it between sessions if you'd like to clear the offline state.\nPersistent profile is located at the following locations and you can override it with the ",["$","code","code-0",{"children":"--user-data-dir"}]," argument."]}]
+80:["$","pre","pre-18",{"children":["$","code","code-0",{"className":"language-bash","children":"# Windows\n%LOCALAPPDATA%\\ms-playwright-mcp\\mcp-{channel}-{workspace-hash}\n\n# macOS\n- ~/Library/Caches/ms-playwright-mcp/mcp-{channel}-{workspace-hash}\n\n# Linux\n- ~/.cache/ms-playwright-mcp/mcp-{channel}-{workspace-hash}\n"}]}]
+81:["$","p","p-51",{"children":["On Windows, ",["$","code","code-0",{"children":"%USERPROFILE%\\AppData\\Local"}]," is used when ",["$","code","code-1",{"children":"LOCALAPPDATA"}]," is empty or not set. On Linux, ",["$","code","code-2",{"children":"$$XDG_CACHE_HOME"}]," is used instead of ",["$","code","code-3",{"children":"~/.cache"}]," when it is set and not empty."]}]
+82:["$","p","p-52",{"children":[["$","code","code-0",{"children":"{workspace-hash}"}]," is derived from the MCP client's workspace root, so different projects get separate profiles automatically."]}]
+83:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Important"}],"\nA persistent profile can only be used by one browser instance at a time, so concurrent MCP clients sharing the same workspace will conflict. To run several clients in parallel, start each additional client with ",["$","code","code-0",{"children":"--isolated"}]," or point it at a distinct ",["$","code","code-1",{"children":"--user-data-dir"}],"."]}],"\n"]}]
+84:["$","p","p-53",{"children":["$","strong","strong-0",{"children":"Isolated"}]}]
+85:["$","p","p-54",{"children":["In the isolated mode, each session is started in the isolated profile. Every time you ask MCP to close the browser,\nthe session is closed and all the storage state for this session is lost. To load an initial\n",["$","a","a-0",{"href":"https://playwright.dev/docs/auth","children":"storage state","target":"_blank","rel":"noopener noreferrer"}],", set ",["$","code","code-0",{"children":"browser.contextOptions.storageState"}]," in the\nconfiguration file to the path of the state file or pass the path via ",["$","code","code-1",{"children":"--storage-state"}],"."]}]
+86:["$","pre","pre-19",{"children":["$","code","code-0",{"className":"language-js","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"@playwright/mcp@latest\",\n        \"--isolated\",\n        \"--storage-state={path/to/storage.json}\"\n      ]\n    }\n  }\n}\n"}]}]
+87:["$","p","p-55",{"children":["$","strong","strong-0",{"children":"Browser Extension"}]}]
+88:["$","p","p-56",{"children":["The Playwright MCP Chrome Extension allows you to connect to existing browser tabs and leverage your logged-in sessions and browser state. See ",["$","a","a-0",{"href":"https://github.com/microsoft/playwright/tree/main/packages/extension#readme","children":"microsoft/playwright › packages/extension","target":"_blank","rel":"noopener noreferrer"}]," for installation and setup instructions."]}]
+89:["$","h4","h3-6",{"children":"Initial state"}]
+8a:["$","p","p-57",{"children":"There are multiple ways to provide the initial state to the browser context or a page."}]
+8b:["$","p","p-58",{"children":"For the storage state, you can either:"}]
+8c:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Start with a user data directory using the ",["$","code","code-0",{"children":"--user-data-dir"}]," argument. This will persist all browser data between the sessions."]}],"\n",["$","li","li-1",{"children":["Start with a storage state file using the ",["$","code","code-0",{"children":"--storage-state"}]," argument. This will load cookies and local storage from the file into an isolated browser context."]}],"\n"]}]
+8d:["$","p","p-59",{"children":"For the page state, you can use:"}]
+8e:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"--init-page"}]," to point to a TypeScript file that will be evaluated on the Playwright page object. This allows you to run arbitrary code to set up the page."]}],"\n"]}]
+8f:["$","pre","pre-20",{"children":["$","code","code-0",{"className":"language-ts","children":"// init-page.ts\nexport default async ({ page }) => {\n  await page.context().grantPermissions(['geolocation']);\n  await page.context().setGeolocation({ latitude: 37.7749, longitude: -122.4194 });\n  await page.setViewportSize({ width: 1280, height: 720 });\n};\n"}]}]
+90:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"--init-script"}]," to point to a JavaScript file that will be added as an initialization script. The script will be evaluated in every page before any of the page's scripts.\nThis is useful for overriding browser APIs or setting up the environment."]}],"\n"]}]
+91:["$","pre","pre-21",{"children":["$","code","code-0",{"className":"language-js","children":"// init-script.js\nwindow.isPlaywrightMCP = true;\n"}]}]
+92:["$","h4","h3-7",{"children":"Configuration file"}]
+93:["$","p","p-60",{"children":["The Playwright MCP server can be configured using a JSON configuration file. You can specify the configuration file\nusing the ",["$","code","code-0",{"children":"--config"}]," command line option:"]}]
+94:["$","pre","pre-22",{"children":["$","code","code-0",{"className":"language-bash","children":"npx @playwright/mcp@latest --config path/to/config.json\n"}]}]
+df:T29a6,{
+  /**
+   * The browser to use.
+   */
+  browser?: {
+    /**
+     * The type of browser to use.
+     */
+    browserName?: 'chromium' | 'firefox' | 'webkit';
+
+    /**
+     * Keep the browser profile in memory, do not save it to disk.
+     */
+    isolated?: boolean;
+
+    /**
+     * Path to a user data directory for browser profile persistence.
+     * Temporary directory is created by default.
+     * Relative paths are resolved against the config file's directory.
+     */
+    userDataDir?: string;
+
+    /**
+     * Launch options passed to
+     * @see https://playwright.dev/docs/api/class-browsertype#browser-type-launch-persistent-context
+     *
+     * This is useful for settings options like `channel`, `headless`, `executablePath`, etc.
+     * Relative paths are resolved against the config file's directory.
+     */
+    launchOptions?: playwright.LaunchOptions;
+
+    /**
+     * Context options for the browser context.
+     *
+     * This is useful for settings options like `viewport`.
+     * Relative paths are resolved against the config file's directory.
+     */
+    contextOptions?: playwright.BrowserContextOptions;
+
+    /**
+     * Chrome DevTools Protocol (CDP) endpoint to connect to an existing browser instance. Works with any browser that supports CDP.
+     */
+    cdpEndpoint?: string;
+
+    /**
+     * CDP headers to send with the connect request.
+     */
+    cdpHeaders?: Record<string, string>;
+
+    /**
+     * Timeout in milliseconds for connecting to CDP endpoint. Defaults to 30000 (30 seconds). Pass 0 to disable timeout.
+     */
+    cdpTimeout?: number;
+
+    /**
+     * Remote endpoint to connect to an existing Playwright server. May be a
+     * WebSocket URL string, or a [ConnectOptions] object that mirrors the
+     * `connectOptions` shape used by the test runner. When passed as an object,
+     * `exposeNetwork`, `headers`, `slowMo`, and `timeout` are forwarded to the
+     * underlying connect call.
+     */
+    remoteEndpoint?: string | playwright.ConnectOptions & { endpoint: string };
+
+    /**
+     * Paths to TypeScript files to add as initialization scripts for Playwright page.
+     * Relative paths are resolved against the config file's directory.
+     */
+    initPage?: string[];
+
+    /**
+     * Paths to JavaScript files to add as initialization scripts.
+     * The scripts will be evaluated in every page before any of the page's scripts.
+     * Relative paths are resolved against the config file's directory.
+     */
+    initScript?: string[];
+
+    /**
+     * Bind the browser, so that the Playwright dashboard and other Playwright clients,
+     * for example `playwright-cli attach`, can connect to it. Pass a string to bind the browser
+     * under that name, `true` uses the name of the MCP client. Defaults to false.
+     */
+    bind?: boolean | string;
+  },
+
+  /**
+   * Connect to a running browser instance (Edge/Chrome only). If specified, `browser`
+   * config is ignored.
+   * Requires the "Playwright Extension" to be installed.
+   */
+  extension?: boolean;
+
+  /**
+   * Group controlled tabs when using the extension. Defaults to true.
+   */
+  tabGroup?: boolean;
+
+  /**
+   * Name of the session. With the extension, it is the title of the tab group for controlled tabs,
+   * which defaults to "Playwright · <client name>".
+   */
+  sessionName?: string;
+
+  /**
+   * Only with the extension and a token: resume the only free gray tab group whose title
+   * matches the explicit session name. Otherwise, start with a blank tab. Defaults to false.
+   */
+  resumeSession?: boolean;
+
+  /**
+   * Color of the session: blue, red, yellow, green, pink, purple, cyan or orange. With the extension,
+   * it is the color of the tab group for controlled tabs, which defaults to the first color that no other client uses.
+   */
+  sessionColor?: string;
+
+  /**
+   * Do not activate controlled tabs or focus the browser window when using the extension.
+   * Defaults to false.
+   */
+  background?: boolean;
+
+  /**
+   * Only with the extension: close the tabs of the session when the client disconnects.
+   * This includes the tabs that the user picked for the session. Defaults to false.
+   */
+  closeTabsOnDisconnect?: boolean;
+
+  server?: {
+    /**
+     * The port to listen on for SSE or MCP transport.
+     */
+    port?: number;
+
+    /**
+     * The host to bind the server to. Default is localhost. Use 0.0.0.0 to bind to all interfaces.
+     */
+    host?: string;
+
+    /**
+     * The hosts this server is allowed to serve from. Defaults to localhost, loopback IPs and the host passed via --host; other hosts must be listed explicitly.
+     * This is not for CORS, but rather for the DNS rebinding protection.
+     */
+    allowedHosts?: string[];
+  },
+
+  /**
+   * List of enabled tool capabilities. Possible values:
+   *   - 'core': Core browser automation features.
+   *   - 'pdf': PDF generation and manipulation.
+   *   - 'vision': Coordinate-based interactions.
+   *   - 'devtools': Developer tools features.
+   */
+  capabilities?: ToolCapability[];
+
+  /**
+   * Whether to save the Playwright session into the output directory.
+   */
+  saveSession?: boolean;
+
+  /**
+   * Whether to collect and expose the tools that a page registers through the
+   * experimental WebMCP API. Enabled by default.
+   */
+  webmcp?: boolean;
+
+  /**
+   * Reuse the same browser context between all connected HTTP clients.
+   */
+  sharedBrowserContext?: boolean;
+
+  /**
+   * Secrets are used to replace matching plain text in the tool responses to prevent the LLM
+   * from accidentally getting sensitive data. It is a convenience and not a security feature,
+   * make sure to always examine information coming in and from the tool on the client.
+   */
+  secrets?: Record<string, string>;
+
+  /**
+   * Names of URL query and fragment parameters, for example `access_token` or `code`, whose values
+   * are replaced with `<redacted>` in the tool responses. Use it for session and grant values that
+   * are minted at runtime and cannot be listed in `secrets`. Like `secrets`, it is a convenience
+   * and not a security feature.
+   */
+  redactUrlParams?: string[];
+
+  /**
+   * Show Cookie, Set-Cookie, Authorization and Proxy-Authorization values in error call logs.
+   * These values are replaced with `<redacted>` by default. Configured secrets are still redacted.
+   * Like `secrets`, this is a convenience and not a security feature.
+   */
+  showSensitiveHeaders?: boolean;
+
+  /**
+   * The directory for automatically named output files, for example a screenshot taken without an
+   * explicit file name. Files with an explicit name are resolved against the workspace root instead
+   * and are not affected by this option.
+   * Relative paths are resolved against the config file's directory.
+   */
+  outputDir?: string;
+
+  /**
+   * Threshold for evicting old output files, in bytes.
+   */
+  outputMaxSize?: number;
+
+  console?: {
+    /**
+     * The level of console messages to return. Each level includes the messages of more severe levels. Defaults to "info".
+     */
+    level?: 'error' | 'warning' | 'info' | 'debug';
+  },
+
+  network?: {
+    /**
+     * List of origins to allow the browser to request. Default is to allow all. Origins matching both `allowedOrigins` and `blockedOrigins` will be blocked.
+     *
+     * Supported formats:
+     * - Full origin: `https://example.com:8080` - matches only that origin
+     * - Wildcard port: `http://localhost:*` - matches any port on localhost with http protocol
+     */
+    allowedOrigins?: string[];
+
+    /**
+     * List of origins to block the browser to request. Origins matching both `allowedOrigins` and `blockedOrigins` will be blocked.
+     *
+     * Supported formats:
+     * - Full origin: `https://example.com:8080` - matches only that origin
+     * - Wildcard port: `http://localhost:*` - matches any port on localhost with http protocol
+     */
+    blockedOrigins?: string[];
+  };
+
+  /**
+   * Specify the attribute to use for test ids, defaults to "data-testid".
+   */
+  testIdAttribute?: string;
+
+  timeouts?: {
+    /*
+     * Configures default action timeout: https://playwright.dev/docs/api/class-page#page-set-default-timeout. Defaults to 5000ms.
+     */
+    action?: number;
+
+    /*
+     * Configures default navigation timeout: https://playwright.dev/docs/api/class-page#page-set-default-navigation-timeout. Defaults to 60000ms.
+     */
+    navigation?: number;
+
+    /**
+     * Configures default expect timeout: https://playwright.dev/docs/test-timeouts#expect-timeout. Defaults to 5000ms.
+     */
+    expect?: number;
+
+    /**
+     * How long to wait after each action for triggered work (navigations, requests) to settle before responding. Defaults to 500ms.
+     */
+    settle?: number;
+
+    /**
+     * Close the browser after this many milliseconds without a tool call, and relaunch it on the next one.
+     * Defaults to one hour for headless browsers Playwright launched, and to no timeout for headed or attached ones. Pass 0 to disable.
+     * The CLI shuts the whole session down instead of relaunching.
+     */
+    idle?: number;
+  };
+
+  /**
+   * Whether to send image responses to the client. Can be "allow", "omit", or "only". Defaults to "allow".
+   * With "only", a response that carries an image consists of the image parts alone, without the text part.
+   */
+  imageResponses?: 'allow' | 'omit' | 'only';
+
+  /**
+   * How file paths are rendered in tool results. Can be "relative" to the workspace root or "absolute". Defaults to "relative".
+   */
+  filePaths?: 'relative' | 'absolute';
+
+  snapshot?: {
+    /**
+     * When taking snapshots for responses, specifies the mode to use.
+     */
+    mode?: 'full' | 'none';
+
+    /**
+     * Whether to include each element's bounding box as [box=x,y,width,height] in snapshots.
+     * Coordinates are viewport-relative, in CSS pixels (Element.getBoundingClientRect).
+     */
+    boxes?: boolean;
+  };
+
+  /**
+   * allowUnrestrictedFileAccess acts as a guardrail to prevent the LLM from accidentally
+   * wandering outside its intended workspace. It is a convenience defense to catch unintended
+   * file access, not a secure boundary; a deliberate attempt to reach other directories can be
+   * easily worked around, so always rely on client-level permissions for true security.
+   */
+  allowUnrestrictedFileAccess?: boolean;
+
+  /**
+   * Do not ask the client for its workspace roots, use the current working directory
+   * as the workspace root instead. Use this with clients that advertise roots, but
+   * can not answer the roots request.
+   */
+  ignoreRoots?: boolean;
+
+  /**
+   * Specify the language to use for code generation.
+   */
+  codegen?: 'typescript' | 'python' | 'java' | 'csharp' | 'none';
+}
+95:["$","pre","pre-23",{"children":["$","code","code-0",{"className":"language-typescript","children":"$df"}]}]
+96:["$","h4","h3-8",{"children":"Standalone MCP server"}]
+97:["$","p","p-61",{"children":["When running a headed browser on a system without a display or from worker processes of the IDEs,\nrun the MCP server from environment with the DISPLAY and pass the ",["$","code","code-0",{"children":"--port"}]," flag to enable HTTP transport."]}]
+98:["$","pre","pre-24",{"children":["$","code","code-0",{"className":"language-bash","children":"npx @playwright/mcp@latest --port 8931\n"}]}]
+99:["$","p","p-62",{"children":["And then in MCP client config, set the ",["$","code","code-0",{"children":"url"}]," to the HTTP endpoint:"]}]
+9a:["$","pre","pre-25",{"children":["$","code","code-0",{"className":"language-js","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"url\": \"http://localhost:8931/mcp\"\n    }\n  }\n}\n"}]}]
+9b:["$","h3","h2-1",{"children":"Security"}]
+9c:["$","p","p-63",{"children":["Playwright MCP is ",["$","strong","strong-0",{"children":"not"}]," a security boundary. See ",["$","a","a-0",{"href":"https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices","children":"MCP Security Best Practices","target":"_blank","rel":"noopener noreferrer"}]," for guidance on securing your deployment, and ",["$","a","a-1",{"href":"https://github.com/microsoft/playwright-mcp/blob/HEAD/SECURITY_MODEL.md","children":"SECURITY_MODEL.md","target":"_blank","rel":"noopener noreferrer"}]," for the reports that we close as \"by design\"."]}]
+9d:["$","p","p-64",{"children":[["$","strong","strong-0",{"children":"NOTE:"}]," The Docker implementation only supports headless chromium at the moment."]}]
+9e:["$","pre","pre-26",{"children":["$","code","code-0",{"className":"language-js","children":"{\n  \"mcpServers\": {\n    \"playwright\": {\n      \"command\": \"docker\",\n      \"args\": [\"run\", \"-i\", \"--rm\", \"--init\", \"--pull=always\", \"mcr.microsoft.com/playwright/mcp\"]\n    }\n  }\n}\n"}]}]
+9f:["$","p","p-65",{"children":"Or If you prefer to run the container as a long-lived service instead of letting the MCP client spawn it, use:"}]
+a0:["$","pre","pre-27",{"children":["$","code","code-0",{"children":"docker run -d -i --rm --init --pull=always \\\n  --entrypoint node \\\n  --name playwright \\\n  -p 8931:8931 \\\n  mcr.microsoft.com/playwright/mcp \\\n  /app/cli.js --headless --browser chromium --no-sandbox --port 8931 --host 0.0.0.0\n"}]}]
+a1:["$","p","p-66",{"children":["The server will listen on host port ",["$","strong","strong-0",{"children":"8931"}]," and can be reached by any MCP client."]}]
+a2:["$","p","p-67",{"children":"You can build the Docker image yourself."}]
+a3:["$","pre","pre-28",{"children":["$","code","code-0",{"children":"docker build --build-arg NODE_VERSION=$(cat NODE_VERSION) -t mcr.microsoft.com/playwright/mcp .\n"}]}]
+a4:["$","pre","pre-29",{"children":["$","code","code-0",{"className":"language-js","children":"import http from 'http';\n\nimport { createConnection } from '@playwright/mcp';\nimport { SSEServerTransport } from '@modelcontextprotocol/sdk/server/sse.js';\n\nhttp.createServer(async (req, res) => {\n  // ...\n\n  // Creates a headless Playwright MCP server with SSE transport\n  const connection = await createConnection({ browser: { launchOptions: { headless: true } } });\n  const transport = new SSEServerTransport('/messages', res);\n  await connection.connect(transport);\n\n  // ...\n});\n"}]}]
+a5:["$","h4","h3-9",{"children":"Tools"}]
+a6:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"browser_click"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Title: Click"}],"\n",["$","li","li-1",{"children":"Description: Perform click on a web page"}],"\n",["$","li","li-2",{"children":["Parameters:","\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"element"}]," (string, optional): Human-readable element description used to obtain permission to interact with the element"]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"target"}]," (string): Exact target element reference from the page snapshot, or a unique element selector"]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"doubleClick"}]," (boolean, optional): Whether to perform a double click instead of a single click"]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"button"}]," (string, optional): Button to click, defaults to lef"]}],"\n"]}],"\n"]}],"\n"]}],"\n"]}],"\n"]}]
+a7:["$","p","p-68",{"children":"…"}]
+a8:["$","p",null,{"className":"mt-3 text-sm text-muted","children":["Pulled automatically from the project's GitHub repository"," (fetched 2027-01-02)",". Images and raw HTML are not loaded here — open it on GitHub for the full version."]}]
+aa:null
+11:C
+ab:["$","em","em-0",{"children":"env"}]
+ac:["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CDP_HEADERS"}]
+ad:["$","tr","tr-10",{"children":[["$","td","td-0",{"children":"--cdp-timeout "}],["$","td","td-1",{"children":["timeout in milliseconds for connecting to CDP endpoint, defaults to 30000ms",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CDP_TIMEOUT"}]]}]]}]
+ae:["$","tr","tr-11",{"children":[["$","td","td-0",{"children":"--close-tabs-on-disconnect"}],["$","td","td-1",{"children":["only with --extension: close the tabs of the session when the client disconnects, also the tabs that the user picked for it.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CLOSE_TABS_ON_DISCONNECT"}]]}]]}]
+af:["$","tr","tr-12",{"children":[["$","td","td-0",{"children":"--codegen "}],["$","td","td-1",{"children":["specify the language to use for code generation, possible values: \"typescript\", \"python\", \"java\", \"csharp\", \"none\". Default is \"typescript\".",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CODEGEN"}]]}]]}]
+b0:["$","tr","tr-13",{"children":[["$","td","td-0",{"children":"--config "}],["$","td","td-1",{"children":["path to the configuration file.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CONFIG"}]]}]]}]
+b1:["$","tr","tr-14",{"children":[["$","td","td-0",{"children":"--console-level "}],["$","td","td-1",{"children":["level of console messages to return: \"error\", \"warning\", \"info\", \"debug\". Each level includes the messages of more severe levels.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_CONSOLE_LEVEL"}]]}]]}]
+b2:["$","tr","tr-15",{"children":[["$","td","td-0",{"children":"--device "}],["$","td","td-1",{"children":["device to emulate, for example: \"iPhone 15\"",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_DEVICE"}]]}]]}]
+b3:["$","tr","tr-16",{"children":[["$","td","td-0",{"children":"--mobile"}],["$","td","td-1",{"children":["emulate a generic mobile device (Pixel 10 for Chromium, iPhone 17 for WebKit). Mobile pages are usually lighter, which saves tokens. Cannot be combined with --device.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_MOBILE"}]]}]]}]
+b4:["$","tr","tr-17",{"children":[["$","td","td-0",{"children":"--executable-path "}],["$","td","td-1",{"children":["path to the browser executable.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_EXECUTABLE_PATH"}]]}]]}]
+b5:["$","tr","tr-18",{"children":[["$","td","td-0",{"children":"--extension"}],["$","td","td-1",{"children":["Connect to a running browser instance (Edge/Chrome only). Requires the \"Playwright Extension\" to be installed.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_EXTENSION"}]]}]]}]
+b6:["$","tr","tr-19",{"children":[["$","td","td-0",{"children":"--endpoint "}],["$","td","td-1",{"children":"Bound browser endpoint to connect to."}]]}]
+b7:["$","tr","tr-20",{"children":[["$","td","td-0",{"children":"--file-paths "}],["$","td","td-1",{"children":["how file paths are rendered in tool results, \"relative\" to the workspace root or \"absolute\". Default is \"relative\".",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_FILE_PATHS"}]]}]]}]
+b8:["$","tr","tr-21",{"children":[["$","td","td-0",{"children":"--grant-permissions <permissions...>"}],["$","td","td-1",{"children":["List of permissions to grant to the browser context, for example \"geolocation\", \"clipboard-read\", \"clipboard-write\".",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_GRANT_PERMISSIONS"}]]}]]}]
+b9:["$","tr","tr-22",{"children":[["$","td","td-0",{"children":"--headless"}],["$","td","td-1",{"children":["run browser in headless mode, headed by default",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_HEADLESS"}]]}]]}]
+ba:["$","tr","tr-23",{"children":[["$","td","td-0",{"children":"--host "}],["$","td","td-1",{"children":["host to bind server to. Default is localhost. Use 0.0.0.0 to bind to all interfaces.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_HOST"}]]}]]}]
+bb:["$","tr","tr-24",{"children":[["$","td","td-0",{"children":"--idle-timeout "}],["$","td","td-1",{"children":["close the browser after this many milliseconds without a completed tool call, the next tool call relaunches it. Defaults to one hour for headless browsers, never for headed ones, 0 disables.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_IDLE_TIMEOUT"}]]}]]}]
+bc:["$","tr","tr-25",{"children":[["$","td","td-0",{"children":"--ignore-https-errors"}],["$","td","td-1",{"children":["ignore https errors",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_IGNORE_HTTPS_ERRORS"}]]}]]}]
+bd:["$","tr","tr-26",{"children":[["$","td","td-0",{"children":"--ignore-roots"}],["$","td","td-1",{"children":["do not ask the client for its workspace roots, use the current working directory as the workspace root instead. Use this with clients that advertise roots, but can not answer the roots request.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_IGNORE_ROOTS"}]]}]]}]
+be:["$","tr","tr-27",{"children":[["$","td","td-0",{"children":"--init-page <path...>"}],["$","td","td-1",{"children":["path to TypeScript file to evaluate on Playwright page object",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_INIT_PAGE"}]]}]]}]
+bf:["$","tr","tr-28",{"children":[["$","td","td-0",{"children":"--init-script <path...>"}],["$","td","td-1",{"children":["path to JavaScript file to add as an initialization script. The script will be evaluated in every page before any of the page's scripts. Can be specified multiple times.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_INIT_SCRIPT"}]]}]]}]
+c0:["$","tr","tr-29",{"children":[["$","td","td-0",{"children":"--isolated"}],["$","td","td-1",{"children":["keep the browser profile in memory, do not save it to disk.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_ISOLATED"}]]}]]}]
+c1:["$","tr","tr-30",{"children":[["$","td","td-0",{"children":"--image-responses "}],["$","td","td-1",{"children":["whether to send image responses to the client. Can be \"allow\", \"omit\" or \"only\". With \"only\", a response that carries an image consists of the image parts alone, without the text part. Defaults to \"allow\".",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_IMAGE_RESPONSES"}]]}]]}]
+c2:["$","tr","tr-31",{"children":[["$","td","td-0",{"children":"--no-sandbox"}],["$","td","td-1",{"children":["disable the sandbox for all process types that are normally sandboxed.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SANDBOX=false"}]]}]]}]
+c3:["$","tr","tr-32",{"children":[["$","td","td-0",{"children":"--background"}],["$","td","td-1",{"children":["do not activate controlled tabs or focus the browser window when using --extension.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_BACKGROUND"}]]}]]}]
+c4:["$","tr","tr-33",{"children":[["$","td","td-0",{"children":"--no-tab-group"}],["$","td","td-1",{"children":["do not group controlled tabs when using --extension.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_NO_TAB_GROUP"}]]}]]}]
+c5:["$","tr","tr-34",{"children":[["$","td","td-0",{"children":"--session-name "}],["$","td","td-1",{"children":["name of the session. With --extension, it is the title of the tab group for controlled tabs.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SESSION_NAME"}]]}]]}]
+c6:["$","tr","tr-35",{"children":[["$","td","td-0",{"children":"--resume-session"}],["$","td","td-1",{"children":["only with --extension and a token: resume the only free gray tab group with the title given by --session-name, otherwise start with a blank tab.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_RESUME_SESSION"}]]}]]}]
+c7:["$","tr","tr-36",{"children":[["$","td","td-0",{"children":"--session-color "}],["$","td","td-1",{"children":["color of the session: blue, red, yellow, green, pink, purple, cyan or orange. With --extension, it is the color of the tab group for controlled tabs.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SESSION_COLOR"}]]}]]}]
+c8:["$","tr","tr-37",{"children":[["$","td","td-0",{"children":"--no-webmcp"}],["$","td","td-1",{"children":["do not collect or expose the tools that a page registers through the WebMCP API.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_WEBMCP=false"}]]}]]}]
+c9:["$","tr","tr-38",{"children":[["$","td","td-0",{"children":"--output-dir "}],["$","td","td-1",{"children":["path to the directory for automatically named output files, for example a screenshot taken without an explicit file name. Files with an explicit name are resolved against the workspace root instead and are not affected by this option.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_OUTPUT_DIR"}]]}]]}]
+ca:["$","tr","tr-39",{"children":[["$","td","td-0",{"children":"--output-max-size "}],["$","td","td-1",{"children":["Threshold for evicting old output files, in bytes.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_OUTPUT_MAX_SIZE"}]]}]]}]
+cb:["$","tr","tr-40",{"children":[["$","td","td-0",{"children":"--port "}],["$","td","td-1",{"children":["port to listen on for SSE transport.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_PORT"}]]}]]}]
+cc:["$","tr","tr-41",{"children":[["$","td","td-0",{"children":"--profile-dir-name "}],["$","td","td-1",{"children":["name of the profile directory in the user data dir to connect to with --extension, for example \"Profile 1\". Defaults to \"Default\".",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_PROFILE_DIR_NAME"}]]}]]}]
+cd:["$","tr","tr-42",{"children":[["$","td","td-0",{"children":"--proxy-bypass "}],["$","td","td-1",{"children":["comma-separated domains to bypass proxy, for example \".com,chromium.org,.domain.com\"",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_PROXY_BYPASS"}]]}]]}]
+ce:["$","tr","tr-43",{"children":[["$","td","td-0",{"children":"--proxy-server "}],["$","td","td-1",{"children":["specify proxy server, for example \"",["$","a","a-0",{"href":"http://myproxy:3128","children":"http://myproxy:3128","target":"_blank","rel":"noopener noreferrer"}],"\", \"",["$","a","a-1",{"href":"http://user:password@myproxy:3128","children":"http://user:password@myproxy:3128","target":"_blank","rel":"noopener noreferrer"}],"\" or \"socks5://myproxy:8080\"",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_PROXY_SERVER"}]]}]]}]
+cf:["$","tr","tr-44",{"children":[["$","td","td-0",{"children":"--redact-url-params "}],["$","td","td-1",{"children":["comma-separated list of URL query and fragment parameter names, for example \"access_token,code\", whose values are replaced with "," in the tool responses.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_REDACT_URL_PARAMS"}]]}]]}]
+d0:["$","tr","tr-45",{"children":[["$","td","td-0",{"children":"--sandbox"}],["$","td","td-1",{"children":["enable the sandbox for all process types that are normally not sandboxed.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SANDBOX"}]]}]]}]
+d1:["$","tr","tr-46",{"children":[["$","td","td-0",{"children":"--save-session"}],["$","td","td-1",{"children":"Whether to save the Playwright MCP session into the output directory."}]]}]
+d2:["$","tr","tr-47",{"children":[["$","td","td-0",{"children":"--secrets "}],["$","td","td-1",{"children":["path to a file containing secrets in the dotenv format",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SECRETS_FILE"}]]}]]}]
+d3:["$","tr","tr-48",{"children":[["$","td","td-0",{"children":"--shared-browser-context"}],["$","td","td-1",{"children":"reuse the same browser context between all connected HTTP clients."}]]}]
+d4:["$","tr","tr-49",{"children":[["$","td","td-0",{"children":"--show-sensitive-headers"}],["$","td","td-1",{"children":["show Cookie, Set-Cookie, Authorization and Proxy-Authorization values in error call logs, which are redacted by default. Configured secrets are still redacted.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_SHOW_SENSITIVE_HEADERS"}]]}]]}]
+d5:["$","tr","tr-50",{"children":[["$","td","td-0",{"children":"--snapshot-boxes"}],["$","td","td-1",{"children":"include each element's bounding box as [box=x,y,width,height] in snapshots. Coordinates are viewport-relative, in CSS pixels."}]]}]
+d6:["$","tr","tr-51",{"children":[["$","td","td-0",{"children":"--snapshot-mode "}],["$","td","td-1",{"children":"when taking snapshots for responses, specifies the mode to use. Can be \"full\" or \"none\". Default is \"full\"."}]]}]
+d7:["$","tr","tr-52",{"children":[["$","td","td-0",{"children":"--storage-state "}],["$","td","td-1",{"children":["path to the storage state file for isolated sessions.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_STORAGE_STATE"}]]}]]}]
+d8:["$","tr","tr-53",{"children":[["$","td","td-0",{"children":"--test-id-attribute "}],["$","td","td-1",{"children":["specify the attribute to use for test ids, defaults to \"data-testid\"",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_TEST_ID_ATTRIBUTE"}]]}]]}]
+d9:["$","tr","tr-54",{"children":[["$","td","td-0",{"children":"--timeout-action "}],["$","td","td-1",{"children":["specify action timeout in milliseconds, defaults to 5000ms",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_TIMEOUT_ACTION"}]]}]]}]
+da:["$","tr","tr-55",{"children":[["$","td","td-0",{"children":"--timeout-navigation "}],["$","td","td-1",{"children":["specify navigation timeout in milliseconds, defaults to 60000ms",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_TIMEOUT_NAVIGATION"}]]}]]}]
+db:["$","tr","tr-56",{"children":[["$","td","td-0",{"children":"--timeout-settle "}],["$","td","td-1",{"children":["how long to wait after each action for triggered work to settle, in milliseconds, defaults to 500ms",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_TIMEOUT_SETTLE"}]]}]]}]
+dc:["$","tr","tr-57",{"children":[["$","td","td-0",{"children":"--user-agent "}],["$","td","td-1",{"children":["specify user agent string",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_USER_AGENT"}]]}]]}]
+dd:["$","tr","tr-58",{"children":[["$","td","td-0",{"children":"--user-data-dir "}],["$","td","td-1",{"children":["path to the user data directory. If not specified, a temporary directory will be created.",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_USER_DATA_DIR"}]]}]]}]
+de:["$","tr","tr-59",{"children":[["$","td","td-0",{"children":"--viewport-size "}],["$","td","td-1",{"children":["specify browser viewport size in pixels, for example \"1280x720\"",["$","em","em-0",{"children":"env"}]," ",["$","code","code-0",{"children":"PLAYWRIGHT_MCP_VIEWPORT_SIZE"}]]}]]}]
+18:"$undefined"
+14:"$undefined"
+1d:"$undefined"
+10:"$undefined"
+1b:"$undefined"

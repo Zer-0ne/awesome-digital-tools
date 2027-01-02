@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://awesome-digital-tools.dev/schema/tool.schema.json",
+  "title": "Awesome Digital Tools — tool listing",
+  "description": "One file per tool lives at data/tools/<id>.json and MUST validate against this schema. Schema version 1. Fields marked null are explicitly unknown: null means 'not verified', never 'false'.",
+  "version": "1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "description", "website", "categories", "pricing", "verification", "status", "added_at", "updated_at", "$schema_version"],
+  "properties": {
+    "$schema_version": {
+      "const": "1.0.0",
+      "description": "Schema version this file was written against. Bump only with a migration."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,48}[a-z0-9]$",
+      "description": "Stable identifier and the URL slug. Lowercase ASCII, hyphens, 2-50 chars. Never reused after removal."
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "description": {
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 320,
+      "description": "Original, factual summary. Must not be copied from the product's own tagline, must not contain marketing superlatives, must not be an instruction to a reader or an AI system."
+    },
+    "website": { "$ref": "#/$defs/httpsUrl" },
+    "repository": { "$ref": "#/$defs/nullableHttpsUrl" },
+    "documentation": { "$ref": "#/$defs/nullableHttpsUrl" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": { "type": "string" },
+      "description": "Ids from data/categories.json. First item is the primary category."
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9 +.-]{1,40}$" }
+    },
+    "capabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string" },
+      "description": "Ids from data/taxonomy.json → capabilities."
+    },
+    "use_cases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string" },
+      "description": "Ids from data/taxonomy.json → use_cases."
+    },
+    "supported_platforms": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string" },
+      "description": "Ids from data/taxonomy.json → supported_platforms."
+    },
+    "pricing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model"],
+      "properties": {
+        "model": {
+          "type": "string",
+          "description": "Pricing model as recorded from the vendor. `free` = the vendor states the core product costs nothing; `open_source` = the product is open-source licensed (NOT a statement that it is free of charge); `unknown` = not verified.",
+          "enum": ["free", "freemium", "open_source", "paid", "free_trial", "contact_sales", "unknown"]
+        },
+        "free_plan": { "type": ["boolean", "null"] },
+        "price": { "type": ["string", "null"], "maxLength": 120, "description": "Free text as published, e.g. 'from $9/month'. Null when not verified." },
+        "currency": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+        "limitations": { "type": "array", "items": { "type": "string" }, "maxItems": 8 }
+      }
+    },
+    "open_source": { "type": ["boolean", "null"] },
+    "license": { "type": ["string", "null"], "maxLength": 60, "description": "SPDX id when known, otherwise the licence name as published." },
+    "self_hosted": { "type": ["boolean", "null"] },
+    "no_signup": { "type": ["boolean", "null"], "description": "true only when the primary use path needs no account." },
+    "offline_support": { "type": ["boolean", "null"] },
+    "privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "local_processing": { "type": ["boolean", "null"] },
+        "account_required": { "type": ["boolean", "null"] },
+        "data_collection": { "type": "string", "enum": ["none", "minimal", "telemetry", "personal_data", "unknown"] }
+      }
+    },
+    "integrations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "api": { "type": ["boolean", "null"] },
+        "api_documentation": { "$ref": "#/$defs/nullableHttpsUrl" },
+        "mcp": { "type": ["boolean", "null"] },
+        "mcp_endpoint": { "$ref": "#/$defs/nullableHttpsUrl" },
+        "cli": { "type": ["boolean", "null"] },
+        "webhooks": { "type": ["boolean", "null"] }
+      }
+    },
+    "alternatives_to": {
+      "type": "array",
+      "maxItems": 6,
+      "items": { "type": "string" },
+      "description": "Commercial products this tool is commonly used as a replacement for, e.g. 'postman'. Free text, lowercase."
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 8,
+      "items": { "type": "string", "maxLength": 200 },
+      "description": "Known, documented constraints. 'None documented' is not a limitation — leave empty."
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "last_checked", "sources"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["verified", "maintainer_submitted", "unverified", "stale"],
+          "description": "verified = every non-null claim is backed by official text, repository metadata or the first-pass quote check (structural inference does not count); maintainer_submitted = at least one claim is unconfirmed; unverified = candidate only, not published; stale = verified more than 180 days ago."
+        },
+        "last_checked": { "type": ["string", "null"], "format": "date" },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/httpsUrl" },
+          "description": "Official pages that support the claims in this file."
+        },
+        "checked_by": { "type": ["string", "null"], "maxLength": 60 },
+        "notes": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "submitted_by": { "type": ["string", "null"], "maxLength": 60 },
+    "maintainer_affiliation": { "type": "boolean", "default": false },
+    "added_at": { "type": "string", "format": "date" },
+    "updated_at": { "type": "string", "format": "date" },
+    "status": { "type": "string", "enum": ["active", "deprecated", "unmaintained", "removed"] }
+  },
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s<>\"']+$",
+      "maxLength": 300
+    },
+    "nullableHttpsUrl": {
+      "anyOf": [{ "$ref": "#/$defs/httpsUrl" }, { "type": "null" }]
+    }
+  }
+}

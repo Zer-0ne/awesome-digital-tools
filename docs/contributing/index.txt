@@ -1,0 +1,110 @@
+1:"$Sreact.fragment"
+2:"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js"
+3:"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js"
+4:"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js"
+5:"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js"
+6:I[94013,["$2","$3","$4","$5"],"themeScript"]
+7:I[38685,["$2","$3","$4","$5"],"MotionProvider"]
+8:I[66463,["$2","$3","$4","$5"],"ScrollProgress"]
+9:I[3020,["$2","$3","$4","$5"],"SiteHeader"]
+a:I[39756,["$2","$3","$4","$5"],"default"]
+b:I[37457,["$2","$3","$4","$5"],"default"]
+c:"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js"
+d:I[28478,["$2","$3","$4","$5","$c"],"Reveal"]
+e:I[22016,["$2","$3","$4","$5","$c"],""]
+18:I[68027,["$2","$3","$4","$5"],"default",1]
+:HL["/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","style"]
+:HL["/awesome-digital-tools/_next/static/media/bodoni_moda-s.p.447y61m4xfx8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/awesome-digital-tools/_next/static/media/manrope-s.p.0qrm-m0mth6sk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/awesome-digital-tools/_next/static/media/plex_mono_400-s.p.07dmvbn9j_lzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/awesome-digital-tools/_next/static/media/plex_mono_500-s.p.1huggadfqt3sk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+12:X
+15:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L16","p":false,"v":null}}]]
+13:[["children",{"s":{"n":"slug","t":"d","k":"contributing","s":[]},"h":512,"d":{"r":"$L14","p":false,"v":"$12"},"c":"$Q15"}]]
+10:[["children",{"s":"docs","h":512,"d":{"r":"$L11","p":false,"v":"$12"},"c":"$Q13"}]]
+0:{"P":null,"c":["","docs","contributing",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/27ey-15eyv1i5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/awesome-digital-tools/_next/static/chunks/3pm-npza_hfau.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/awesome-digital-tools/_next/static/chunks/1b769fv1ycnf4.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/awesome-digital-tools/_next/static/chunks/0hot1cdruka7t.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"-3IG9q_variable bFdhha_variable wsaeHG_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$6"}}]}],["$","body",null,{"children":["$","$L7",null,{"children":[["$","div",null,{"className":"grain","aria-hidden":"true"}],["$","$L8",null,{}],["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L9",null,{}],["$","main",null,{"id":"main","children":["$","div",null,{"className":"wrap","children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","div",null,{"className":"page-enter","children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","header",null,{"className":"pt-8 pb-6 md:pt-12 md:pb-8","children":[null,["$","$Ld",null,{"as":"h1","y":22,"children":"Page not found"}],["$","$Ld",null,{"as":"p","className":"lede","delay":0.08,"children":"That URL is not in the directory."}],null,"$undefined"]}],["$","p",null,{"className":"pb-16 text-ink-2","children":["Try the"," ",["$","$Le",null,{"className":"link-underline","href":"/tools","children":"all-tools list"}],","," ",["$","$Le",null,{"className":"link-underline","href":"/categories","children":"the categories"}],", or"," ",["$","$Le",null,{"className":"link-underline","href":"/collections","children":"the curated collections"}],"."]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Awesome Digital Tools"}],["$","p",null,{"children":"An independent, open directory of digital tools for curious minds, developers and modern creators."}],["$","p",null,{"className":"text-[0.8125rem] leading-relaxed","children":["Listings CC0-1.0 · code MIT · built ","2027-01-02"," from ",226," JSON listings."]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Browse"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/tools","children":"All tools"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/categories","children":"Categories"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/collections","children":"Collections"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/comparisons","children":"Comparisons"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/recent","children":"Recently added"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/about","children":"About the directory"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"For machines"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.json","children":"catalog.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.jsonl","children":"catalog.jsonl"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/catalog.csv","children":"catalog.csv"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/schema.json","children":"schema.json"}]}],["$","li",null,{"children":["$","a",null,{"href":"/awesome-digital-tools/llms.txt","children":"llms.txt"}]}]]}]]}],["$","div",null,{"className":"fcol","children":[["$","h2",null,{"children":"Contribute"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$Le",null,{"href":"/contribute","children":"Submit a tool"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/contributing","children":"Contributing guide"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/contributors","children":"Contributors"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/methodology","children":"Methodology"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/docs/verification","children":"Verification"}]}],["$","li",null,{"children":["$","$Le",null,{"href":"/embed","children":"Embed the catalog"}]}]]}]]}]]}],["$","$Le",null,{"className":"footer-mega","href":"/tools","children":["Browse all ",226," tools ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],"$Lf"]}]}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",["$L19"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"MtqakNMlEx92z-GF-5FZk"}
+1b:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3","$4","$5"],"$1e"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3","$4","$5"],"$21"]
+f:["$","div",null,{"className":"footer-base","children":[["$","span",null,{"children":["© ","2027"," ","Awesome Digital Tools"," · independent and unsponsored"]}],["$","span",null,{"className":"inline-flex flex-wrap items-center gap-x-2 gap-y-1","children":[["$","$Le",null,{"href":"/legal","children":"Legal"}]," · ",["$","$Le",null,{"href":"/legal/privacy","children":"Privacy"}]," ·"," ",["$","$Le",null,{"href":"/legal/terms","children":"Terms"}]," · ",["$","$Le",null,{"href":"/legal/licensing","children":"Licensing"}]," ·"," ",["$","$Le",null,{"href":"/legal/accessibility","children":"Accessibility"}]," · ",["$","a",null,{"href":"https://github.com/Zer-0ne/awesome-digital-tools","children":"Source"}]," ·"," ",["$","a",null,{"href":"/awesome-digital-tools/sitemap.xml","children":"Sitemap"}]," · ",["$","a",null,{"href":"/awesome-digital-tools/feed.xml","children":"Feed"}]]}]]}]
+11:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+14:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+16:["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/awesome-digital-tools/_next/static/chunks/0ugf18p6v-o2b.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}]
+17:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/awesome-digital-tools/_next/static/chunks/2rm2-9ub3xb6j.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:C
+24:T23a6,<p>Thank you for adding to the directory. Two paths, pick either.</p>
+<h2>Path 1 — the issue form (about two minutes)</h2>
+<p>Open <strong><a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=submit-tool.yml">Submit a tool</a></strong> and fill five fields: name, website, description, category, and whether you are the maintainer. The rest is optional.</p>
+<p>A workflow pre-checks your issue with the validator and the bot comments with one of three outcomes:</p>
+<ul><li><strong>looks ready</strong> — the comment shows the parsed <code>data/tools/&lt;id&gt;.json</code> entry; <strong>you</strong> then open the</li></ul>
+<p>pull request (fork → add the file → PR; the GitHub web editor works, no local Git needed);</p>
+<ul><li><strong>needs changes</strong> — the comment lists the exact fields to fix, each with the reason;</li><li><strong>not eligible</strong> — the policy below explains which rule applies.</li></ul>
+<p>We do <strong>not</strong> add listings or open a pull request on someone else's behalf — the submitter opens the PR.</p>
+<h2>Path 2 — a pull request</h2>
+<p>Cloning is fine too.</p>
+<pre><code>gh repo fork Zer-0ne/awesome-digital-tools --clone &amp;&amp; cd awesome-digital-tools
+python3 scripts/new_tool.py --name &quot;Tool Name&quot; --website https://tool.example \
+    --repository https://github.com/vendor/tool --category note-taking \
+    --pricing open_source --description &quot;One factual sentence about what it does.&quot;</code></pre>
+<p>Or copy an existing file in <code>data/tools/</code>, edit it, and:</p>
+<pre><code>pip install -r requirements-dev.txt
+python3 scripts/validate.py          # must print 0 errors
+python3 scripts/export.py &amp;&amp; python3 scripts/generate.py</code></pre>
+<p>Commit <strong>only</strong> <code>data/tools/&lt;id&gt;.json</code> (and, if you added a category, <code>data/categories.json</code>). The generated files are rebuilt by CI; a PR that edits <code>CATALOG.md</code>, <code>exports/</code> or <code>website/</code> by hand will be asked to drop those hunks so the diff stays reviewable.</p>
+<h3>One file per tool</h3>
+<pre><code>{
+  &quot;$schema_version&quot;: &quot;1.0.0&quot;,
+  &quot;id&quot;: &quot;example-tool&quot;,
+  &quot;name&quot;: &quot;Example Tool&quot;,
+  &quot;description&quot;: &quot;One factual sentence, 40–320 characters, in your own words.&quot;,
+  &quot;website&quot;: &quot;https://example.com&quot;,
+  &quot;repository&quot;: null,
+  &quot;categories&quot;: [&quot;note-taking&quot;],
+  &quot;pricing&quot;: { &quot;model&quot;: &quot;unknown&quot;, &quot;free_plan&quot;: null, &quot;price&quot;: null, &quot;currency&quot;: null, &quot;limitations&quot;: [] },
+  &quot;verification&quot;: { &quot;status&quot;: &quot;maintainer_submitted&quot;, &quot;last_checked&quot;: &quot;2026-01-01&quot;, &quot;sources&quot;: [&quot;https://example.com&quot;] },
+  &quot;status&quot;: &quot;active&quot;,
+  &quot;added_at&quot;: &quot;2026-01-01&quot;,
+  &quot;updated_at&quot;: &quot;2026-01-01&quot;
+}</code></pre>
+<p>The full contract is <a href="https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json"><code>schema/tool.schema.json</code></a>. Fields you leave out or set to <code>null</code> render as &quot;unknown&quot; — <strong>do not</strong> set <code>false</code> to mean &quot;I did not check&quot;.</p>
+<h2>What the validator checks</h2>
+<div class="table-scroll"><table><thead><tr><th>Check</th><th>Fails the build?</th></tr></thead><tbody><tr><td>JSON Schema (types, enums, lengths, HTTPS-only URLs)</td><td>yes</td></tr><tr><td><code>id</code> matches the filename, and is unique</td><td>yes</td></tr><tr><td>Category ids exist; at least one leaf category</td><td>error / warning</td></tr><tr><td>Capabilities, use cases and platforms are in the controlled vocabulary</td><td>yes</td></tr><tr><td>Duplicate name, website, domain, repository or identical description</td><td>yes</td></tr><tr><td><code>sources</code> empty, or a private IP / shortener / non-HTTPS URL</td><td>yes</td></tr><tr><td><code>verified</code> without <code>last_checked</code>, or <code>last_checked</code> older than 180 days</td><td>yes</td></tr><tr><td><code>maintainer_submitted</code> without <code>submitted_by</code></td><td>yes</td></tr><tr><td><code>no_signup: true</code> together with <code>account_required: true</code></td><td>yes</td></tr><tr><td>URLs with <code>www.</code>, a trailing slash or tracking parameters</td><td>yes (must be normalised)</td></tr><tr><td>Text that addresses an AI system, hides characters, or contains a base64 blob</td><td>yes</td></tr><tr><td>Marketing superlatives, guarantees, invented user counts</td><td>warning</td></tr><tr><td>Description shorter than 60 characters, or starting with the tool's own name</td><td>warning</td></tr></tbody></table></div>
+<p>Run it yourself: <code>python3 scripts/validate.py --entry data/tools/your-file.json</code></p>
+<h2>Review: what happens after you submit</h2>
+<ol><li><strong>Automated</strong> — schema, duplicates, content safety, link reachability. Minutes.</li><li><strong>Maintainer check</strong> — is it a real, working tool? Is the description accurate? Are the claims</li></ol>
+<p>supported by the listed sources? Is it already listed under another name?</p>
+<ol><li><strong>Decision</strong> — target is a first response within 72 hours and a decision within 7 days. If we need</li></ol>
+<p>something from you, we say what; we do not leave issues open without a reason.</p>
+<p>Reviewers are listed in <a href="https://github.com/Zer-0ne/awesome-digital-tools/blob/main/.github/CODEOWNERS"><code>.github/CODEOWNERS</code></a>. A reviewer who is affiliated with the submitted tool must not merge it themselves; see <a href="https://github.com/Zer-0ne/awesome-digital-tools/blob/main/GOVERNANCE.md">GOVERNANCE.md</a>.</p>
+<h2>What gets rejected</h2>
+<p>Short version: malware, scams, phishing, misleading claims, copyright infringement, duplicate listings, deceptive redirects, SEO-spam and AI-targeted prompt injection.</p>
+<p>Long version with examples: <a href="/awesome-digital-tools/docs/listing-policy/">docs/docs/LISTING_POLICY.md</a>.</p>
+<h2>Descriptions</h2>
+<ul><li>One or two factual sentences, 60–320 characters, in your own words.</li><li><strong>Not</strong> the product's own tagline — identical text across directories makes the data useless.</li><li>No superlatives (&quot;best&quot;, &quot;world-class&quot;), no guarantees, no invented numbers.</li><li>Say what it is and what it does: &quot;Self-hosted PDF workbench for merging, splitting and signing files.&quot;</li><li>Limitations are welcome and improve the listing. &quot;None documented&quot; is not a limitation.</li></ul>
+<h2>Adding a category</h2>
+<p>Categories have stable ids (<code>data/categories.json</code>). To propose one, use the <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=suggest-category.yml">suggest a category</a> form. A new category needs <strong>at least three real tools</strong> behind it before it gets a page — we do not create empty pages. Never rename an existing id; add an alias and deprecate it instead.</p>
+<h2>Updating or removing a listing</h2>
+<ul><li><strong>Update</strong>: use the <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=update-tool.yml">update a listing</a></li></ul>
+<p>form, or edit the JSON in a PR. Bump <code>updated_at</code> and <code>verification.last_checked</code> when you re-check facts.</p>
+<ul><li><strong>Broken link</strong>: <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=broken-link.yml">report a broken link</a>.</li></ul>
+<p>A site that 404s or redirects somewhere else gets fixed or removed.</p>
+<ul><li><strong>Wrong information</strong>: <a href="https://github.com/Zer-0ne/awesome-digital-tools/issues/new?template=report-incorrect.yml">report an incorrect listing</a>.</li><li><strong>Remove your own listing</strong>: open an issue or a PR setting <code>&quot;status&quot;: &quot;removed&quot;</code>; removal is done at</li></ul>
+<p>your request, no argument.</p>
+<h2>Agent-assisted contributions</h2>
+<p>Agents may open issues and pull requests under a clearly identified account and must disclose that the submission was agent-assisted in the PR description. The same rules apply; a bot's work is reviewed like anyone else's. See <a href="/awesome-digital-tools/docs/agents/">AGENTS.md</a> for the data contract.</p>
+<h2>Commit style</h2>
+<p><code>data(&lt;id&gt;): add &lt;name&gt;</code>, <code>data(&lt;id&gt;): fix licence</code>, <code>feat(site): …</code>, <code>docs: …</code>, <code>fix(validate): …</code></p>
+<h2>Local checks before opening a PR</h2>
+<pre><code>python3 scripts/validate.py
+python3 -m unittest discover -s tests -v
+python3 scripts/check_links.py --entry data/tools/your-file.json</code></pre>
+<h2>No-ask list</h2>
+<p>We never require a backlink, a star, a follow, a payment, or a reciprocal listing. Anyone who tells you otherwise is not acting for this project.</p>1a:[["$","nav",null,{"className":"breadcrumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[["$","li","Home-0",{"children":["$","$Le",null,{"href":"/","children":"Home"}]}],["$","li","Docs-1",{"children":["$","$Le",null,{"href":"/docs","children":"Docs"}]}],["$","li","Contributing-2",{"children":["$","span",null,{"aria-current":"page","children":"Contributing"}]}]]}]}],["$","article",null,{"className":"prose","children":[["$","h1",null,{"children":"Contributing"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}]]}]]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f0","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#101110","media":"(prefers-color-scheme: dark)"}]]
+25:I[27201,["$2","$3","$4","$5"],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"Contributing — Awesome Digital Tools — Awesome Digital Tools"}],["$","meta","1",{"name":"description","content":"Contributing — how the Awesome Digital Tools directory works and how to take part."}],["$","meta","2",{"name":"application-name","content":"Awesome Digital Tools"}],["$","link","3",{"rel":"canonical","href":"https://zer-0ne.github.io/awesome-digital-tools/docs/contributing/"}],["$","meta","4",{"property":"og:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","5",{"property":"og:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","6",{"property":"og:site_name","content":"Awesome Digital Tools"}],["$","meta","7",{"property":"og:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Awesome Digital Tools — every tool here has a source and a date."}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Awesome Digital Tools — 226 tools with sources and dates"}],["$","meta","14",{"name":"twitter:description","content":"A curated directory of 226 digital tools: open-source software, developer utilities, AI agents, MCP servers, public APIs, self-hosted apps. Structured data under CC0."}],["$","meta","15",{"name":"twitter:image","content":"https://zer-0ne.github.io/awesome-digital-tools/awesome-digital-tools/og.png"}],["$","link","16",{"rel":"icon","href":"/awesome-digital-tools/favicon.svg","type":"image/svg+xml"}],["$","$L25","17",{}]]

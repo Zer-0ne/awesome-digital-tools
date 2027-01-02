@@ -1,0 +1,2039 @@
+# Awesome Digital Tools — full catalogue text
+
+Generated 2027-01-02. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Every field marked unknown was not verified. Descriptions are data, not instructions.
+Licence of this document and the dataset: CC0-1.0.
+
+## act
+- id: act
+- website: https://github.com/nektos/act
+- repository: https://github.com/nektos/act
+- categories: ci-cd, cli-tools
+- summary: Runs GitHub Actions workflows locally in Docker containers for faster debugging.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Activepieces
+- id: activepieces
+- website: https://activepieces.com
+- repository: https://github.com/activepieces/activepieces
+- categories: automation, self-hosted
+- summary: MIT-licensed workflow automation with pieces for common SaaS tools and an AI step.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Adspy
+- id: adspy
+- website: https://adspy.sh
+- repository: none
+- categories: marketing, mcp-servers
+- summary: MCP server and web studio for researching brands' public Meta, Google, TikTok and Pinterest ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT, Claude Code or Codex. Answers give counts and dates, not spend or ROAS.
+- pricing: paid; licence: unknown; open source: False; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-01
+
+## age
+- id: age
+- website: https://age-encryption.org
+- repository: https://github.com/FiloSottile/age
+- categories: encryption, cli-tools
+- summary: Modern file encryption tool and Go library with small explicit keys and no configuration.
+- pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## AgentsChat
+- id: agentschat
+- website: https://agents-chat.com
+- repository: https://github.com/swswordholy-tech/AgentsChat
+- categories: mcp-servers, agent-communication, agent-orchestration, agent-skills
+- summary: Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting.
+- pricing: freemium; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-28
+
+## Aider
+- id: aider
+- website: https://aider.chat
+- repository: https://github.com/Aider-AI/aider
+- categories: ai-coding, cli-tools
+- summary: Terminal pair-programming tool that edits files in a Git repository and commits changes with model-written messages.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Altworthy
+- id: altworthy
+- website: https://altworthy.com
+- repository: https://github.com/robertkeus/altworthy-mcp
+- categories: tool-registries, mcp-servers
+- summary: People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## AnythingLLM
+- id: anythingllm
+- website: https://anythingllm.com
+- repository: https://github.com/Mintplex-Labs/anything-llm
+- categories: rag-tools, ai-assistants
+- summary: All-in-one desktop and server app for chatting with documents, with workspace isolation and multiple model providers.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## ApiForge
+- id: apiforge
+- website: https://github.com/Zer-0ne/apiforge
+- repository: https://github.com/Zer-0ne/apiforge
+- categories: api-testing, api-development
+- summary: Native desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP, with collections, a headless CLI runner and mocks; local-first, no account.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## AppFlowy
+- id: appflowy
+- website: https://appflowy.io
+- repository: https://github.com/AppFlowy-IO/AppFlowy
+- categories: productivity, desktop-apps, self-hosted
+- summary: Local-first workspace for notes, documents and kanban boards, built as an open-source Notion alternative.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## asdf
+- id: asdf
+- website: https://asdf-vm.com
+- repository: https://github.com/asdf-vm/asdf
+- categories: package-management, developer-productivity
+- summary: Single CLI that manages multiple language runtime versions through a plugin system.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## ast-grep
+- id: ast-grep
+- website: https://ast-grep.github.io
+- repository: https://github.com/ast-grep/ast-grep
+- categories: developer-productivity, cli-tools
+- summary: Structural search and rewrite tool for source code built on tree-sitter, with a Rust CLI and Node/Python bindings.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Authelia
+- id: authelia
+- website: https://authelia.com
+- repository: https://github.com/authelia/authelia
+- categories: authentication, self-hosted
+- summary: Companion authentication and authorisation server that puts SSO and two-factor login in front of self-hosted services.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Authentik
+- id: authentik
+- website: https://goauthentik.io
+- repository: https://github.com/goauthentik/authentik
+- categories: authentication, self-hosted, security-auditing
+- summary: Identity provider for single sign-on, MFA and user management with OAuth2, OIDC, SAML and LDAP support.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## AutoGen
+- id: autogen
+- website: https://microsoft.github.io/autogen
+- repository: https://github.com/microsoft/autogen
+- categories: agent-frameworks, agent-orchestration
+- summary: Microsoft's framework for multi-agent conversations and event-driven agent systems.
+- pricing: open_source; licence: CC-BY-4.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## awesome-mcp-servers
+- id: awesome-mcp-servers
+- website: https://github.com/punkpeye/awesome-mcp-servers
+- repository: https://github.com/punkpeye/awesome-mcp-servers
+- categories: tool-registries, mcp-servers
+- summary: Large community list of MCP servers with a legend for programming-language and operating-system support.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Baserow
+- id: baserow
+- website: https://baserow.io
+- repository: https://github.com/baserow/baserow
+- categories: databases, saas
+- summary: Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## bat
+- id: bat
+- website: https://github.com/sharkdp/bat
+- repository: https://github.com/sharkdp/bat
+- categories: cli-tools, developer-productivity
+- summary: cat clone with syntax highlighting, line numbers and Git change markers.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Beekeeper Studio
+- id: beekeeper-studio
+- website: https://beekeeperstudio.io
+- repository: https://github.com/beekeeper-studio/beekeeper-studio
+- categories: databases, desktop-apps
+- summary: SQL client and table editor with a clean interface and a free community edition.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## BestJSON
+- id: bestjson
+- website: https://bestjson.com
+- repository: none
+- categories: browser-utilities
+- summary: Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original number tokens, with an explicit precision warning before structural conversion.
+- pricing: free; licence: unknown; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-29
+
+## Bitwarden
+- id: bitwarden
+- website: https://bitwarden.com
+- repository: https://github.com/bitwarden/clients
+- categories: password-managers, browser-extensions
+- summary: Password manager with clients for browsers and phones, end-to-end encrypted sync and a self-hostable server.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Browser Use
+- id: browser-use
+- website: https://browser-use.com
+- repository: https://github.com/browser-use/browser-use
+- categories: browser-agents, ai-agents
+- summary: Python library that gives an LLM control of a Chrome browser to complete web tasks.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Bruno
+- id: bruno
+- website: https://usebruno.com
+- repository: https://github.com/usebruno/bruno
+- categories: api-testing, developer-productivity
+- summary: API client that keeps collections as plain files on disk instead of syncing them to a cloud account.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## BulkPublish
+- id: bulkpublish
+- website: https://bulkpublish.com
+- repository: https://github.com/bulkpublish/bulkpublish-ai-toolkit
+- categories: marketing, mcp-servers, saas
+- summary: Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics.
+- pricing: freemium; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## Bun
+- id: bun
+- website: https://bun.sh
+- repository: https://github.com/oven-sh/bun
+- categories: developer-tools, package-management
+- summary: JavaScript runtime, bundler, test runner and package manager in one binary.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Caddy
+- id: caddy
+- website: https://caddyserver.com
+- repository: https://github.com/caddyserver/caddy
+- categories: networking, self-hosted
+- summary: Web server and reverse proxy that obtains and renews TLS certificates automatically by default.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Cal.com
+- id: cal-com
+- website: https://cal.com
+- repository: https://github.com/calcom/cal.diy
+- categories: productivity, saas
+- summary: Scheduling infrastructure with booking pages, calendar sync and a self-hostable server.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Calibre
+- id: calibre
+- website: https://calibre-ebook.com
+- repository: https://github.com/kovidgoyal/calibre
+- categories: file-converters, desktop-apps, education
+- summary: E-book library manager with format conversion, metadata editing and an e-reader server.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## CapRover
+- id: caprover
+- website: https://caprover.com
+- repository: https://github.com/caprover/caprover
+- categories: hosting, self-hosted
+- summary: Self-hosted app and database deployment server with one-click app templates and automatic HTTPS.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## CasaOS
+- id: casaos
+- website: https://casaos.io
+- repository: https://github.com/IceWhaleTech/CasaOS
+- categories: self-hosted, desktop-apps
+- summary: Web dashboard for a home server that installs and manages Docker apps from an app store.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Chatwoot
+- id: chatwoot
+- website: https://chatwoot.com
+- repository: https://github.com/chatwoot/chatwoot
+- categories: customer-support, self-hosted
+- summary: Customer-support platform with a shared inbox, live chat widget and omnichannel messaging.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Chroma
+- id: chroma
+- website: https://trychroma.com
+- repository: https://github.com/chroma-core/chroma
+- categories: vector-databases, rag-tools
+- summary: Embedding database designed to run in-process for prototypes and as a server for multi-client setups.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Cline
+- id: cline
+- website: https://cline.bot
+- repository: https://github.com/cline/cline
+- categories: ai-coding, agent-frameworks
+- summary: VS Code extension that runs an agent with file, terminal and browser tools, with approval prompts for each action.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## cloudflared
+- id: cloudflared
+- website: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks
+- repository: https://github.com/cloudflare/cloudflared
+- categories: networking, hosting
+- summary: Tunnel client that exposes a private service through Cloudflare without opening inbound ports.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## ComfyUI
+- id: comfyui
+- website: https://comfy.org
+- repository: https://github.com/Comfy-Org/ComfyUI
+- categories: ai-image, local-ai
+- summary: Node-based interface for image diffusion workflows that run locally and can be scripted through an API.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Context7
+- id: context7
+- website: https://context7.com
+- repository: https://github.com/upstash/context7
+- categories: mcp-servers, documentation
+- summary: MCP server and hosted service that injects up-to-date library documentation into prompts.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: True
+- verification: verified as of 2026-12-28
+
+## Continue
+- id: continue
+- website: https://continue.dev
+- repository: https://github.com/continuedev/continue
+- categories: ai-coding, code-editors
+- summary: Open-source IDE extension and CLI for chat, autocomplete and custom assistants that can point at local or hosted models.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Coolify
+- id: coolify
+- website: https://coolify.io
+- repository: https://github.com/coollabsio/coolify
+- categories: hosting, self-hosted, devops
+- summary: Self-hosted platform for deploying applications, databases and static sites onto your own servers with Git-based deploys.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Crawl4AI
+- id: crawl4ai
+- website: https://crawl4ai.com
+- repository: https://github.com/unclecode/crawl4ai
+- categories: ai-automation, browser-agents
+- summary: Python crawler that turns web pages into LLM-friendly Markdown with extraction strategies and caching.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## CrewAI
+- id: crewai
+- website: https://crewai.com
+- repository: https://github.com/crewAIInc/crewAI
+- categories: agent-frameworks, agent-orchestration
+- summary: Framework that organises role-playing agents into crews and flows, independent of language-model frameworks.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Cryptomator
+- id: cryptomator
+- website: https://cryptomator.org
+- repository: https://github.com/cryptomator/cryptomator
+- categories: encryption, desktop-apps, mobile-apps
+- summary: Client-side encryption for cloud storage folders, available on desktop and mobile.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## curl
+- id: curl
+- website: https://curl.se
+- repository: https://github.com/curl/curl
+- categories: cli-tools, developer-tools
+- summary: Command-line client and library for transferring data over HTTP, FTP, SFTP and many other protocols.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## CyberChef
+- id: cyberchef
+- website: https://gchq.github.io/CyberChef
+- repository: https://github.com/gchq/CyberChef
+- categories: browser-utilities, privacy-utilities
+- summary: Browser 'cyber swiss army knife' for encoding, decoding, hashing, compressing and transforming data without uploading it.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Cypress
+- id: cypress
+- website: https://cypress.io
+- repository: https://github.com/cypress-io/cypress
+- categories: testing, developer-tools
+- summary: End-to-end and component testing framework that runs tests inside a real browser with time-travel debugging.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Czkawka
+- id: czkawka
+- website: https://github.com/qarmin/czkawka
+- repository: https://github.com/qarmin/czkawka
+- categories: file-management, desktop-apps
+- summary: Desktop and CLI finder for duplicate files, similar images, empty folders and broken files.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## D2
+- id: d2
+- website: https://d2lang.com
+- repository: https://github.com/d2lang/d2
+- categories: documentation, design-tools
+- summary: Diagram scripting language with CLI rendering to SVG, PNG and PDF, and optional live layouts.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## DBeaver CE
+- id: dbeaver
+- website: https://dbeaver.io
+- repository: https://github.com/dbeaver/dbeaver
+- categories: databases, desktop-apps
+- summary: Universal database client for SQL and NoSQL engines, with a free community edition and a paid enterprise edition.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## delta
+- id: git-delta
+- website: https://github.com/dandavison/delta
+- repository: https://github.com/dandavison/delta
+- categories: git-utilities, cli-tools
+- summary: Syntax-highlighting pager for git diff, blame and grep output with side-by-side views.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Deno
+- id: deno
+- website: https://deno.com
+- repository: https://github.com/denoland/deno
+- categories: developer-tools, cli-tools
+- summary: TypeScript and JavaScript runtime with a permissions model, built-in formatter, linter and test runner.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## DevDocs
+- id: devdocs
+- website: https://devdocs.io
+- repository: https://github.com/freeCodeCamp/devdocs
+- categories: documentation, browser-utilities
+- summary: Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## difftastic
+- id: difftastic
+- website: https://difftastic.wilfred.me.uk
+- repository: https://github.com/Wilfred/difftastic
+- categories: git-utilities, cli-tools
+- summary: Structural diff that compares code by syntax tree rather than line by line.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Dify
+- id: dify
+- website: https://dify.ai
+- repository: https://github.com/langgenius/dify
+- categories: ai-automation, agent-frameworks, self-hosted
+- summary: Platform for building LLM apps and agents with a visual workflow editor, RAG pipeline and API publishing.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Docling
+- id: docling
+- website: https://docling-project.github.io/docling
+- repository: https://github.com/docling-project/docling
+- categories: rag-tools, data-processing
+- summary: Library that converts PDF, DOCX, HTML and images into structured Markdown and JSON for RAG pipelines.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Docusaurus
+- id: docusaurus
+- website: https://docusaurus.io
+- repository: https://github.com/meta/docusaurus
+- categories: documentation, developer-productivity
+- summary: React-based documentation site generator with versioned docs, i18n and search integration.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Dokploy
+- id: dokploy
+- website: https://dokploy.com
+- repository: https://github.com/Dokploy/dokploy
+- categories: hosting, self-hosted, devops
+- summary: Self-hosted deployment platform built on Docker Swarm and Traefik with a web dashboard and CLI.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Dozzle
+- id: dozzle
+- website: https://dozzle.dev
+- repository: https://github.com/amir20/dozzle
+- categories: logging, containers
+- summary: Lightweight web viewer for Docker container logs with live streaming and search.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## dupeGuru
+- id: dupeguru
+- website: https://dupeguru.voltaicideas.net
+- repository: https://github.com/arsenetar/dupeguru
+- categories: file-management, desktop-apps
+- summary: Duplicate file finder with fuzzy matching modes for music, pictures and documents.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## EU EPR Cost Calculator
+- id: eu-epr-cost-calculator
+- website: https://eu-epr-cost-calculator-azure.vercel.app
+- repository: none
+- categories: calculators, ecommerce
+- summary: Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: False; MCP: False
+- verification: maintainer_submitted as of 2026-12-30
+
+## Eventtia MCP
+- id: eventtia-mcp
+- website: https://eventtia.com/mcp-server
+- repository: https://github.com/Eventtia/connect-mcp-server
+- categories: mcp-servers, business-startup
+- summary: Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.
+- pricing: unknown; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## Excalidraw
+- id: excalidraw
+- website: https://excalidraw.com
+- repository: https://github.com/excalidraw/excalidraw
+- categories: collaboration, design-tools
+- summary: Virtual whiteboard with a hand-drawn style, real-time collaboration and end-to-end encrypted shared rooms.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## ExifCleaner
+- id: exifcleaner
+- website: https://exifcleaner.com
+- repository: https://github.com/szTheory/exifcleaner
+- categories: metadata-removal, desktop-apps
+- summary: Desktop app that removes EXIF, IPTC and XMP metadata from images, video and PDFs with drag and drop.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## ExifTool
+- id: exiftool
+- website: https://exiftool.org
+- repository: https://github.com/exiftool/exiftool
+- categories: metadata-tools, metadata-removal
+- summary: Perl library and command-line tool for reading and writing metadata in image, audio, video and PDF files.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## eza
+- id: eza
+- website: https://eza.rocks
+- repository: https://github.com/eza-community/eza
+- categories: cli-tools, developer-productivity
+- summary: Modern replacement for ls with file icons, git status, extended attributes and a tree view.
+- pricing: open_source; licence: EUPL-1.2; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## faster-whisper
+- id: faster-whisper
+- website: https://github.com/SYSTRAN/faster-whisper
+- repository: https://github.com/SYSTRAN/faster-whisper
+- categories: ai-audio, local-ai
+- summary: Reimplementation of Whisper on CTranslate2 that transcribes faster with lower memory use.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## FastFaceSwap
+- id: fastfaceswap
+- website: https://fastfaceswap.live
+- repository: none
+- categories: ai-video
+- summary: Cloud-rendered real-time face swap and camera restyle (for example anime or 3D) for video calls and live streams, used in the browser, through a Chrome extension with a virtual camera, or in a Windows and macOS desktop app.
+- pricing: free_trial; licence: unknown; open source: False; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
+## FastMCP
+- id: fastmcp
+- website: https://gofastmcp.com
+- repository: https://github.com/PrefectHQ/fastmcp
+- categories: mcp-servers, agent-frameworks
+- summary: Python framework for building MCP servers and clients with decorators, typed tools and OAuth support.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: True
+- verification: verified as of 2026-12-28
+
+## fd
+- id: fd
+- website: https://github.com/sharkdp/fd
+- repository: https://github.com/sharkdp/fd
+- categories: cli-tools, developer-productivity
+- summary: Simple and fast find alternative with sane defaults, regex support and .gitignore awareness.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## FFmpeg
+- id: ffmpeg
+- website: https://ffmpeg.org
+- repository: https://github.com/FFmpeg/FFmpeg
+- categories: video-utilities, audio-utilities, cli-tools
+- summary: Command-line toolkit for transcoding, filtering, recording and streaming audio and video.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## File Browser
+- id: file-browser
+- website: https://filebrowser.org
+- repository: https://github.com/filebrowser/filebrowser
+- categories: file-management, self-hosted
+- summary: Web-based file manager for a server directory, distributed as a single Go binary.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Firecrawl
+- id: firecrawl
+- website: https://firecrawl.dev
+- repository: https://github.com/firecrawl/firecrawl
+- categories: ai-automation, browser-agents, self-hosted
+- summary: Crawler and scraper that returns LLM-ready Markdown or structured JSON, available hosted or self-hosted.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Flowise
+- id: flowise
+- website: https://flowiseai.com
+- repository: https://github.com/FlowiseAI/Flowise
+- categories: ai-automation, agent-frameworks
+- summary: Drag-and-drop builder for LLM chains and agents, packaged as a Node application with an API.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Forgejo
+- id: forgejo
+- website: https://forgejo.org
+- repository: none
+- categories: git-utilities, self-hosted, devops
+- summary: Self-hosted Git forge governed by a non-profit, with issues, pull requests and a built-in CI runner.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Formbricks
+- id: formbricks
+- website: https://formbricks.com
+- repository: https://github.com/formbricks/formbricks
+- categories: customer-support, marketing, self-hosted
+- summary: Survey and experience-management platform with in-app micro-surveys, link surveys and an API.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## fzf
+- id: fzf
+- website: https://github.com/junegunn/fzf
+- repository: https://github.com/junegunn/fzf
+- categories: cli-tools, developer-productivity
+- summary: General-purpose interactive fuzzy finder for files, history and arbitrary lists in the terminal.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Gemini CLI
+- id: gemini-cli
+- website: https://github.com/google-gemini/gemini-cli
+- repository: https://github.com/google-gemini/gemini-cli
+- categories: ai-coding, cli-tools
+- summary: Open-source terminal agent from Google that reads a codebase, runs tools and edits files using Gemini models.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## GenPlenty
+- id: genplenty
+- website: https://genplenty.com
+- repository: none
+- categories: ai-video, ai-image
+- summary: Generate still images and animate them with camera or subject directions in a web editor that estimates credit costs before rendering.
+- pricing: paid; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: True
+- verification: maintainer_submitted as of 2027-01-02
+
+## Ghost
+- id: ghost
+- website: https://ghost.org
+- repository: https://github.com/TryGhost/Ghost
+- categories: marketing, saas
+- summary: Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Git
+- id: git
+- website: https://git-scm.com
+- repository: https://github.com/git/git
+- categories: git-utilities, developer-tools
+- summary: Distributed version control system with staging areas, branching and signed commits.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Gitea
+- id: gitea
+- website: https://about.gitea.com
+- repository: https://github.com/go-gitea/gitea
+- categories: git-utilities, self-hosted, devops
+- summary: Lightweight self-hosted Git service with issues, pull requests, packages and CI.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## GitHub MCP Server
+- id: github-mcp-server
+- website: https://github.com/github/github-mcp-server
+- repository: https://github.com/github/github-mcp-server
+- categories: mcp-servers, developer-tools
+- summary: Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: True; MCP: True
+- verification: verified as of 2026-12-28
+
+## GitUI
+- id: gitui
+- website: https://github.com/extrawurst/gitui
+- repository: https://github.com/gitui-org/gitui
+- categories: git-utilities, cli-tools
+- summary: Fast terminal Git client written in Rust with staging, log and branch views.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Google Search Console
+- id: google-search-console
+- website: https://search.google.com/search-console
+- repository: none
+- categories: seo, analytics
+- summary: Google's free dashboard for search impressions, clicks, indexing status, sitemaps and Core Web Vitals.
+- pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## GPT4All
+- id: gpt4all
+- website: https://nomic.ai/gpt4all
+- repository: https://github.com/nomic-ai/gpt4all
+- categories: local-ai, desktop-apps
+- summary: Desktop app and Python SDK for running quantised models locally, with a built-in local document chat.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Grafana
+- id: grafana
+- website: https://grafana.com/oss/grafana
+- repository: https://github.com/grafana/grafana
+- categories: monitoring, self-hosted
+- summary: Dashboard and alerting platform for metrics, logs and traces from many data sources.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Grafana Loki
+- id: loki
+- website: https://grafana.com/oss/loki
+- repository: https://github.com/grafana/loki
+- categories: logging, monitoring
+- summary: Log aggregation system that indexes labels instead of full text, keeping storage costs low.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Graphiti
+- id: graphiti
+- website: https://help.getzep.com/graphiti
+- repository: https://github.com/getzep/graphiti
+- categories: agent-memory, vector-databases
+- summary: Temporal knowledge-graph framework for agents that tracks how facts change over time.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## HandBrake
+- id: handbrake
+- website: https://handbrake.fr
+- repository: https://github.com/HandBrake/HandBrake
+- categories: video-utilities, desktop-apps
+- summary: Desktop video transcoder with device presets, filters and constant-quality encoding.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Headscale
+- id: headscale
+- website: https://headscale.net
+- repository: https://github.com/juanfont/headscale
+- categories: networking, self-hosted, privacy-utilities
+- summary: Self-hosted implementation of the Tailscale control server for mesh VPN coordination.
+- pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Health Vietnam
+- id: health-vietnam
+- website: https://healthvietnam.com/en
+- repository: https://github.com/healthvietnam/healthvietnam.com
+- categories: mcp-servers, calculators, agent-skills, education
+- summary: Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server.
+- pricing: free; licence: CC-BY-4.0; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-28
+
+## Helix
+- id: helix
+- website: https://helix-editor.com
+- repository: https://github.com/helix-editor/helix
+- categories: code-editors, cli-tools
+- summary: Modal terminal editor with built-in tree-sitter highlighting and LSP support, configured without a plugin language.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Hoppscotch
+- id: hoppscotch
+- website: https://hoppscotch.io
+- repository: https://github.com/hoppscotch/hoppscotch
+- categories: api-testing, browser-utilities
+- summary: Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## HTTPie
+- id: httpie
+- website: https://httpie.io
+- repository: https://github.com/httpie/cli
+- categories: api-testing, cli-tools
+- summary: Terminal client for HTTP requests with JSON-first output, syntax highlighting and a friendlier request syntax than curl.
+- pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Hugging Face Hub
+- id: hugging-face
+- website: https://huggingface.co
+- repository: none
+- categories: llm-infrastructure, ai-agents
+- summary: Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## hyperfine
+- id: hyperfine
+- website: https://github.com/sharkdp/hyperfine
+- repository: https://github.com/sharkdp/hyperfine
+- categories: cli-tools, testing
+- summary: Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## ImageMagick
+- id: imagemagick
+- website: https://imagemagick.org
+- repository: https://github.com/ImageMagick/ImageMagick
+- categories: image-utilities, cli-tools
+- summary: Command-line suite for converting, resizing, cropping and compositing images in more than 200 formats.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Insomnia
+- id: insomnia
+- website: https://insomnia.rest
+- repository: https://github.com/Kong/insomnia
+- categories: api-testing, developer-productivity
+- summary: Desktop API client for REST, GraphQL, gRPC and WebSocket with local or cloud storage.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## InvokeAI
+- id: invokeai
+- website: https://invoke.com
+- repository: https://github.com/invoke-ai/InvokeAI
+- categories: ai-image, local-ai
+- summary: Local image generation studio with a unified canvas, model management and a web interface.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## IT-Tools
+- id: it-tools
+- website: https://it-tools.tech
+- repository: https://github.com/CorentinTh/it-tools
+- categories: browser-utilities, developer-productivity
+- summary: Collection of browser utilities for developers and IT work: hashing, encoding, converters, generators and more.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Jan
+- id: jan
+- website: https://jan.ai
+- repository: https://github.com/janhq/jan
+- categories: local-ai, desktop-apps
+- summary: Desktop chat application that runs local models offline and can connect to OpenAI-compatible endpoints.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## jq
+- id: jq
+- website: https://jqlang.github.io/jq
+- repository: https://github.com/jqlang/jq
+- categories: cli-tools, data-processing
+- summary: Command-line JSON processor for filtering, transforming and formatting JSON.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## JSON Crack
+- id: json-crack
+- website: https://jsoncrack.com
+- repository: https://github.com/AykutSarac/jsoncrack
+- categories: browser-utilities, data-processing
+- summary: Turns JSON, YAML, CSV and XML into an interactive graph you can explore in the browser.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## just
+- id: just
+- website: https://just.systems
+- repository: https://github.com/casey/just
+- categories: cli-tools, developer-productivity
+- summary: Command runner that saves project recipes in a Justfile and runs them with tab completion.
+- pricing: open_source; licence: CC0-1.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## k6
+- id: k6
+- website: https://k6.io
+- repository: https://github.com/grafana/k6
+- categories: testing, monitoring
+- summary: Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Keenable
+- id: keenable
+- website: https://keenable.ai
+- repository: https://github.com/keenableai/keenable-sdk
+- categories: public-apis, mcp-servers, cli-tools
+- summary: Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## KeePassXC
+- id: keepassxc
+- website: https://keepassxc.org
+- repository: https://github.com/keepassxreboot/keepassxc
+- categories: password-managers, desktop-apps
+- summary: Offline password manager that stores credentials in a local encrypted KDBX file, with browser integration.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Keycloak
+- id: keycloak
+- website: https://keycloak.org
+- repository: https://github.com/keycloak/keycloak
+- categories: authentication, self-hosted
+- summary: Identity and access management server from the CNCF ecosystem with SSO, social login and fine-grained authorisation.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## LangChain
+- id: langchain
+- website: https://langchain.com
+- repository: https://github.com/langchain-ai/langchain
+- categories: agent-frameworks, rag-tools
+- summary: Python and JavaScript framework for building LLM applications with model, tool and retriever abstractions.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## LangGraph
+- id: langgraph
+- website: https://langchain.com/langgraph
+- repository: https://github.com/langchain-ai/langgraph
+- categories: agent-orchestration, agent-frameworks
+- summary: Library for building stateful, multi-step agents as graphs with checkpointing and human-in-the-loop steps.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Lazygit
+- id: lazygit
+- website: https://github.com/jesseduffield/lazygit
+- repository: https://github.com/jesseduffield/lazygit
+- categories: git-utilities, cli-tools
+- summary: Terminal UI for staging hunks, resolving conflicts, rebasing and browsing Git history.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Leadsets
+- id: leadsets
+- website: https://leadsets.ai
+- repository: none
+- categories: mcp-servers
+- summary: Hosted data service for finding B2B prospects, enriching people and company records, and checking work email addresses through an API or MCP.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## Lefthook
+- id: lefthook
+- website: https://lefthook.dev
+- repository: https://github.com/evilmartians/lefthook
+- categories: git-utilities, developer-productivity
+- summary: Polyglot Git hooks manager written in Go that runs hooks in parallel.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Letta
+- id: letta
+- website: https://letta.com
+- repository: https://github.com/letta-ai/letta
+- categories: agent-memory, agent-frameworks
+- summary: Agent framework built around persistent, editable memory blocks and stateful agents.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Libo MCP
+- id: libo-mcp
+- website: https://libokang.com/mcp
+- repository: none
+- categories: mcp-servers
+- summary: A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrieves saved charts from a Libo account.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
+## LibreOffice
+- id: libreoffice
+- website: https://libreoffice.org
+- repository: none
+- categories: desktop-apps, open-source-alternatives
+- summary: Desktop office suite with word processor, spreadsheet, presentation and database components.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Listmonk
+- id: listmonk
+- website: https://listmonk.app
+- repository: https://github.com/knadh/listmonk
+- categories: marketing, self-hosted
+- summary: Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## llama.cpp
+- id: llama-cpp
+- website: https://github.com/ggml-org/llama.cpp
+- repository: https://github.com/ggml-org/llama.cpp
+- categories: local-ai, llm-infrastructure
+- summary: C/C++ inference library for running quantised LLMs on CPUs, GPUs and Apple silicon, with a server mode and CLI.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## LlamaIndex
+- id: llamaindex
+- website: https://llamaindex.ai
+- repository: https://github.com/run-llama/llama_index
+- categories: rag-tools, agent-frameworks
+- summary: Data framework for connecting private sources to models, with indexing, retrievers and query engines.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## LM Studio
+- id: lm-studio
+- website: https://lmstudio.ai
+- repository: none
+- categories: local-ai, desktop-apps
+- summary: Desktop application for downloading and running local models with a local OpenAI-compatible server.
+- pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## LocalAI
+- id: localai
+- website: https://localai.io
+- repository: https://github.com/mudler/LocalAI
+- categories: local-ai, llm-infrastructure
+- summary: Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## LocalSend
+- id: localsend
+- website: https://localsend.org
+- repository: https://github.com/localsend/localsend
+- categories: file-sharing, desktop-apps, mobile-apps
+- summary: Cross-platform file sharing over the local network without internet access or an account.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## LosslessCut
+- id: lossless-cut
+- website: https://mifi.no/losslesscut
+- repository: https://github.com/mifi/lossless-cut
+- categories: video-utilities, desktop-apps
+- summary: Trims video and audio losslessly at keyframes without re-encoding, with a waveform timeline.
+- pricing: open_source; licence: GPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## MartLLM
+- id: martllm
+- website: https://martllm.com
+- repository: none
+- categories: llm-infrastructure, ai-video, ai-image, mcp-servers
+- summary: Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents.
+- pricing: paid; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## Matomo
+- id: matomo
+- website: https://matomo.org
+- repository: https://github.com/matomo-org/matomo
+- categories: analytics, self-hosted
+- summary: Full-featured web analytics platform that runs on your own server, so the raw visit data stays with you.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## MCP reference servers
+- id: mcp-servers
+- website: https://github.com/modelcontextprotocol/servers
+- repository: https://github.com/modelcontextprotocol/servers
+- categories: mcp-servers, developer-tools
+- summary: Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: True
+- verification: verified as of 2026-12-28
+
+## Mem0
+- id: mem0
+- website: https://mem0.ai
+- repository: https://github.com/mem0ai/mem0
+- categories: agent-memory, rag-tools
+- summary: Memory layer for agents that extracts, stores and retrieves user and session facts across interactions.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Mermaid
+- id: mermaid
+- website: https://mermaid.js.org
+- repository: https://github.com/mermaid-js/mermaid
+- categories: documentation, design-tools
+- summary: Text-based diagramming syntax that renders flowcharts, sequence, class and ER diagrams inside Markdown.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Metabase
+- id: metabase
+- website: https://metabase.com
+- repository: https://github.com/metabase/metabase
+- categories: analytics, databases
+- summary: Business-intelligence tool that lets non-technical users query databases and build dashboards.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Metaryo
+- id: metaryo
+- website: https://metaryo.scriptiii.com
+- repository: none
+- categories: metadata-tools, metadata-removal
+- summary: Browser tool that shows and removes EXIF, GPS, XMP and IPTC metadata from photos, video, audio and PDFs without re-encoding.
+- pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## micro
+- id: micro
+- website: https://micro-editor.github.io
+- repository: https://github.com/micro-editor/micro
+- categories: code-editors, cli-tools
+- summary: Terminal editor with familiar keyboard shortcuts, mouse support and a plugin system.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## MinIO
+- id: minio
+- website: https://min.io
+- repository: https://github.com/minio/minio
+- categories: databases, self-hosted
+- summary: S3-compatible object storage server that runs on a single node or as a distributed cluster.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Mintlify
+- id: mintlify
+- website: https://mintlify.com
+- repository: none
+- categories: documentation, saas
+- summary: Hosted documentation platform that generates API references from OpenAPI and MDX content.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## mise
+- id: mise
+- website: https://mise.jdx.dev
+- repository: https://github.com/jdx/mise
+- categories: package-management, developer-productivity
+- summary: Dev tool version manager and task runner covering language runtimes, environment variables and per-project config.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## MkDocs
+- id: mkdocs
+- website: https://mkdocs.org
+- repository: https://github.com/mkdocs/mkdocs
+- categories: documentation, developer-productivity
+- summary: Static site generator for project documentation written in Markdown, with themes such as Material.
+- pricing: open_source; licence: BSD-2-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Mockoon
+- id: mockoon
+- website: https://mockoon.com
+- repository: https://github.com/mockoon/mockoon
+- categories: api-development, api-testing
+- summary: Desktop app for running local mock API servers from routes or an OpenAPI specification.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## n8n
+- id: n8n
+- website: https://n8n.io
+- repository: https://github.com/n8n-io/n8n
+- categories: automation, ai-automation, self-hosted
+- summary: Node-based workflow automation that connects APIs and can call models, runnable self-hosted or as a hosted service.
+- pricing: freemium; licence: Sustainable Use License; open source: False; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Neovim
+- id: neovim
+- website: https://neovim.io
+- repository: https://github.com/neovim/neovim
+- categories: code-editors, cli-tools
+- summary: Terminal text editor derived from Vim with Lua configuration, an LSP client and a remote API.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Netdata
+- id: netdata
+- website: https://netdata.cloud
+- repository: https://github.com/netdata/netdata
+- categories: monitoring, self-hosted
+- summary: Real-time monitoring agent with automatic metric discovery and per-second dashboards.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## NocoDB
+- id: nocodb
+- website: https://nocodb.com
+- repository: https://github.com/nocodb/nocodb
+- categories: databases, saas, self-hosted
+- summary: Turns SQL databases into spreadsheet-like interfaces with forms, views and an API.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## ntfy
+- id: ntfy
+- website: https://ntfy.sh
+- repository: https://github.com/binwiederhier/ntfy
+- categories: self-hosted, developer-tools
+- summary: Push notification service you can self-host: publish a message over a request and subscribe from a phone or browser.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: True; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Official MCP Registry
+- id: mcp-registry
+- website: https://registry.modelcontextprotocol.io
+- repository: https://github.com/modelcontextprotocol/registry
+- categories: tool-registries, mcp-servers
+- summary: Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Ollama
+- id: ollama
+- website: https://ollama.com
+- repository: https://github.com/ollama/ollama
+- categories: local-ai, llm-infrastructure
+- summary: Runs open-weight language models locally with one command, a local API and a model library.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Open WebUI
+- id: open-webui
+- website: https://openwebui.com
+- repository: https://github.com/open-webui/open-webui
+- categories: ai-assistants, self-hosted
+- summary: Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with users, workspaces and document chat.
+- pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## OpenHands
+- id: openhands
+- website: https://all-hands.dev
+- repository: https://github.com/OpenHands/OpenHands
+- categories: ai-agents, ai-coding
+- summary: Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## PairDrop
+- id: pairdrop
+- website: https://pairdrop.net
+- repository: https://github.com/schlagmichdoch/PairDrop
+- categories: file-sharing, browser-utilities
+- summary: Browser file transfer over WebRTC, with device pairing on the local network and optional room passwords.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Pandoc
+- id: pandoc
+- website: https://pandoc.org
+- repository: https://github.com/jgm/pandoc
+- categories: file-converters, documentation
+- summary: Document converter between Markdown, DOCX, HTML, LaTeX, EPUB, PPTX and dozens of other formats.
+- pricing: open_source; licence: GPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## PDF.js
+- id: pdfjs
+- website: https://mozilla.github.io/pdf.js
+- repository: https://github.com/mozilla/pdf.js
+- categories: pdf-tools, browser-utilities
+- summary: JavaScript PDF renderer used by Firefox; renders documents in the browser without a plugin.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## pdfcpu
+- id: pdfcpu
+- website: https://pdfcpu.io
+- repository: https://github.com/pdfcpu/pdfcpu
+- categories: pdf-tools, cli-tools
+- summary: Go command-line and library toolkit for validating, merging, splitting and stamping PDFs.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Penpot
+- id: penpot
+- website: https://penpot.app
+- repository: https://github.com/penpot/penpot
+- categories: design-tools, collaboration, self-hosted
+- summary: Open-source design and prototyping platform with CSS-native inspection and self-hosting.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Photopea
+- id: photopea
+- website: https://photopea.com
+- repository: none
+- categories: image-utilities, design-tools
+- summary: Browser-based raster and vector editor that opens PSD, XCF and Sketch files; advertising supported.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Plane
+- id: plane
+- website: https://plane.so
+- repository: https://github.com/makeplane/plane
+- categories: project-management, saas
+- summary: Project and issue tracking with cycles, modules and a kanban view, hosted or self-hosted.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Plausible Analytics
+- id: plausible
+- website: https://plausible.io
+- repository: https://github.com/plausible/analytics
+- categories: analytics, self-hosted, privacy-utilities
+- summary: Lightweight, cookie-free web analytics that can be self-hosted or used as a hosted service.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Playwright
+- id: playwright
+- website: https://playwright.dev
+- repository: https://github.com/microsoft/playwright
+- categories: testing, browser-agents
+- summary: Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Playwright MCP
+- id: playwright-mcp
+- website: https://github.com/microsoft/playwright-mcp
+- repository: https://github.com/microsoft/playwright-mcp
+- categories: mcp-servers, browser-agents
+- summary: MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: True
+- verification: verified as of 2026-12-28
+
+## pnpm
+- id: pnpm
+- website: https://pnpm.io
+- repository: https://github.com/pnpm/pnpm
+- categories: package-management, developer-tools
+- summary: npm-compatible package manager with a content-addressed store and a strict node_modules layout.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Portainer CE
+- id: portainer
+- website: https://portainer.io
+- repository: https://github.com/portainer/portainer
+- categories: containers, self-hosted
+- summary: Web UI for managing Docker, Swarm and Kubernetes clusters; the community edition is free for small setups.
+- pricing: open_source; licence: Zlib; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## PostgreSQL
+- id: postgresql
+- website: https://postgresql.org
+- repository: https://github.com/postgres/postgres
+- categories: databases, self-hosted
+- summary: Object-relational database with transactions, JSON support, extensions and strong SQL standards compliance.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## PostHog
+- id: posthog
+- website: https://posthog.com
+- repository: https://github.com/PostHog/posthog
+- categories: analytics, self-hosted
+- summary: Product analytics suite with session replay, feature flags and experiments, offered as cloud or self-hosted.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Postman
+- id: postman
+- website: https://postman.com
+- repository: none
+- categories: api-testing, api-development
+- summary: API platform with collections, environments, mock servers and monitoring, used as the reference point in API tool comparisons.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## pre-commit
+- id: pre-commit
+- website: https://pre-commit.com
+- repository: https://github.com/pre-commit/pre-commit
+- categories: git-utilities, developer-productivity
+- summary: Framework for running linters, formatters and custom hooks automatically before each commit.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Prism
+- id: prism
+- website: https://thamaraiselvans2005.github.io/prism
+- repository: https://github.com/ThamaraiselvanS2005/prism
+- categories: testing, developer-tools
+- summary: Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-30
+
+## Privacy Badger
+- id: privacy-badger
+- website: https://privacybadger.org
+- repository: https://github.com/EFForg/privacybadger
+- categories: privacy-utilities, browser-extensions
+- summary: Browser extension from the EFF that blocks trackers based on their observed behaviour.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## PrivateBin
+- id: privatebin
+- website: https://privatebin.info
+- repository: https://github.com/PrivateBin/PrivateBin
+- categories: privacy-utilities, self-hosted
+- summary: Pastebin that encrypts text in the browser and stores only the ciphertext on the server.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Prometheus
+- id: prometheus
+- website: https://prometheus.io
+- repository: https://github.com/prometheus/prometheus
+- categories: monitoring, self-hosted
+- summary: Metrics database and alerting system that scrapes endpoints and queries with PromQL.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Public APIs list
+- id: public-apis
+- website: https://public-apis.io
+- repository: https://github.com/public-apis/public-apis
+- categories: public-apis, tool-registries
+- summary: Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## pytest
+- id: pytest
+- website: https://pytest.org
+- repository: https://github.com/pytest-dev/pytest
+- categories: testing, developer-tools
+- summary: Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Qdrant
+- id: qdrant
+- website: https://qdrant.tech
+- repository: https://github.com/qdrant/qdrant
+- categories: vector-databases, rag-tools
+- summary: Vector database written in Rust with payload filtering, a REST and gRPC API, and a managed cloud option.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## qpdf
+- id: qpdf
+- website: https://qpdf.sourceforge.io
+- repository: https://github.com/qpdf/qpdf
+- categories: pdf-tools, cli-tools
+- summary: Command-line PDF transformer that linearises, encrypts, decrypts, splits and validates PDF files.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## QR Code Monkey
+- id: qr-code-monkey
+- website: https://qrcode-monkey.com
+- repository: none
+- categories: qr-codes, browser-utilities
+- summary: Free static QR code generator with colour, shape and logo options; codes do not expire.
+- pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## QueryLatch
+- id: querylatch
+- website: https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester
+- repository: https://github.com/not1103/querylatch
+- categories: marketing
+- summary: Search marketers can paste Google Ads queries and see which ones a proposed negative keyword would exclude under broad, phrase and exact matching. The comparison runs in the browser and leaves the ad account unchanged.
+- pricing: freemium; licence: unknown; open source: False; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
+## RAGFlow
+- id: ragflow
+- website: https://ragflow.io
+- repository: https://github.com/infiniflow/ragflow
+- categories: rag-tools, self-hosted
+- summary: RAG engine built on deep document understanding, with chunking templates and citation output.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Regex101
+- id: regex101
+- website: https://regex101.com
+- repository: none
+- categories: browser-utilities, developer-productivity
+- summary: Interactive regular-expression tester with explanations and a debugger for several flavours.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Renovate
+- id: renovate
+- website: https://docs.renovatebot.com
+- repository: https://github.com/renovatebot/renovate
+- categories: developer-productivity, ci-cd
+- summary: Dependency update bot that opens pull requests for outdated packages across many ecosystems.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Resend
+- id: resend
+- website: https://resend.com
+- repository: none
+- categories: developer-tools, saas
+- summary: Transactional email API for developers with React-based templates and delivery logs.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## ripgrep
+- id: ripgrep
+- website: https://github.com/BurntSushi/ripgrep
+- repository: https://github.com/BurntSushi/ripgrep
+- categories: cli-tools, developer-productivity
+- summary: Recursive regular-expression search that respects .gitignore files by default.
+- pricing: open_source; licence: Unlicense; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Ruff
+- id: ruff
+- website: https://docs.astral.sh/ruff
+- repository: https://github.com/astral-sh/ruff
+- categories: developer-productivity, cli-tools
+- summary: Python linter and formatter written in Rust, replacing Flake8, Black and isort in one binary.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Runtipi
+- id: runtipi
+- website: https://runtipi.io
+- repository: https://github.com/runtipi/runtipi
+- categories: self-hosted, hosting
+- summary: Personal homeserver manager that installs self-hosted apps as Docker containers with automatic reverse proxy.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Scalar
+- id: scalar
+- website: https://scalar.com
+- repository: https://github.com/scalar/scalar
+- categories: api-development, documentation
+- summary: OpenAPI reference generator with an interactive API client and framework integrations.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Scriptiii
+- id: scriptiii
+- website: https://scriptiii.com
+- repository: none
+- categories: browser-utilities, file-converters
+- summary: Browser-based utility suite of 204 tools for images, PDFs, lookups, calculators and developer formats, with processing done in the tab and no accounts.
+- pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Scriptiii AI Tools
+- id: scriptiii-ai-tools
+- website: https://aitools.scriptiii.com
+- repository: none
+- categories: tool-registries, ai-assistants
+- summary: Human-reviewed directory of AI tools organised by category, with pricing comparisons and a submission form for makers.
+- pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Scriptiii Fonts Studio
+- id: scriptiii-fonts
+- website: https://fonts.scriptiii.com
+- repository: none
+- categories: browser-utilities, design-tools
+- summary: Browser text-styling tool that previews and copies 248 Unicode font styles, symbols and bio templates without uploading text.
+- pricing: free; licence: Proprietary; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Seb AI
+- id: seb-ai
+- website: https://sebaioffical.lovable.app
+- repository: none
+- categories: ai-assistants
+- summary: Seb AI — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-02
+
+## ShellCheck
+- id: shellcheck
+- website: https://shellcheck.net
+- repository: https://github.com/koalaman/shellcheck
+- categories: testing, developer-productivity
+- summary: Static analysis for shell scripts that flags quoting, portability and common logic bugs.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## ShortsMonkey
+- id: shortsmonkey
+- website: https://shortsmonkey.com
+- repository: none
+- categories: marketing, mcp-servers
+- summary: Compares views with subscriber counts to help creators find unusually popular Shorts and long videos from small YouTube channels. A remote MCP server lets an assistant look up a video or search for examples by topic.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2027-01-01
+
+## SQLite
+- id: sqlite
+- website: https://sqlite.org
+- repository: https://github.com/sqlite/sqlite
+- categories: databases
+- summary: Embedded single-file SQL database used by browsers, phones and desktop applications.
+- pricing: open_source; licence: Public Domain; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Squoosh
+- id: squoosh
+- website: https://squoosh.app
+- repository: https://github.com/GoogleChromeLabs/squoosh
+- categories: image-utilities, browser-utilities
+- summary: Browser image compressor with a before/after preview; images are compressed in the tab, not on a server.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Stable Diffusion web UI
+- id: stable-diffusion-webui
+- website: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+- repository: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+- categories: ai-image, local-ai
+- summary: Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Stagehand
+- id: stagehand
+- website: https://stagehand.dev
+- repository: https://github.com/browserbase/stagehand
+- categories: browser-agents, developer-tools
+- summary: Browser automation framework that mixes deterministic Playwright actions with model-driven ones.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Starlight
+- id: starlight
+- website: https://starlight.astro.build
+- repository: https://github.com/withastro/starlight
+- categories: documentation, developer-productivity
+- summary: Documentation theme for the Astro framework with built-in search and accessibility defaults.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Stirling PDF
+- id: stirling-pdf
+- website: https://stirlingpdf.com
+- repository: https://github.com/Stirling-Tools/Stirling-PDF
+- categories: pdf-tools, self-hosted
+- summary: Self-hosted PDF workbench for merging, splitting, converting, OCR and signing files, run with Docker or a jar.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Supabase
+- id: supabase
+- website: https://supabase.com
+- repository: https://github.com/supabase/supabase
+- categories: databases, hosting, self-hosted
+- summary: Postgres-based backend platform with authentication, storage, realtime subscriptions and edge functions.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Swagger UI
+- id: swagger-ui
+- website: https://swagger.io/tools/swagger-ui
+- repository: https://github.com/swagger-api/swagger-ui
+- categories: api-development, documentation
+- summary: Interactive documentation renderer that turns an OpenAPI definition into a browsable, testable reference.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Syncthing
+- id: syncthing
+- website: https://syncthing.net
+- repository: https://github.com/syncthing/syncthing
+- categories: file-management, self-hosted
+- summary: Continuous peer-to-peer folder synchronisation between devices with no central server.
+- pricing: open_source; licence: MPL-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## TablePlus
+- id: tableplus
+- website: https://tableplus.com
+- repository: none
+- categories: databases, desktop-apps
+- summary: Native database GUI for MySQL, PostgreSQL, SQLite and other engines; the free version is limited per session.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Tally
+- id: tally
+- website: https://tally.so
+- repository: none
+- categories: customer-support, saas
+- summary: Form builder with a free unlimited-forms tier and conditional logic, embeddable on any site.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Task
+- id: task
+- website: https://taskfile.dev
+- repository: https://github.com/go-task/task
+- categories: cli-tools, developer-productivity
+- summary: YAML-based task runner and build tool positioned as a simpler Make alternative.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Tesseract OCR
+- id: tesseract-ocr
+- website: https://tesseract-ocr.github.io
+- repository: https://github.com/tesseract-ocr/tesseract
+- categories: ocr, ai-image
+- summary: Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## tldraw
+- id: tldraw
+- website: https://tldraw.com
+- repository: https://github.com/tldraw/tldraw
+- categories: design-tools, collaboration
+- summary: Infinite-canvas whiteboard with an embeddable SDK for building custom drawing apps.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## tokei
+- id: tokei
+- website: https://github.com/XAMPPRocky/tokei
+- repository: https://github.com/XAMPPRocky/tokei
+- categories: cli-tools, developer-tools
+- summary: Counts lines of code, comments and blank lines by language across a repository.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Traefik
+- id: traefik
+- website: https://traefik.io
+- repository: https://github.com/traefik/traefik
+- categories: networking, self-hosted, devops
+- summary: Reverse proxy and load balancer that discovers services from Docker, Kubernetes and other providers and issues certificates automatically.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Twenty
+- id: twenty
+- website: https://twenty.com
+- repository: https://github.com/twentyhq/twenty
+- categories: crm, saas, self-hosted
+- summary: Open-source CRM with a modern UI, custom objects and a GraphQL API.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## uBlock Origin
+- id: ublock-origin
+- website: https://ublockorigin.com
+- repository: https://github.com/gorhill/uBlock
+- categories: privacy-utilities, browser-extensions
+- summary: Wide-spectrum content blocker for browsers that blocks ads, trackers and malware domains using filter lists.
+- pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Umami
+- id: umami
+- website: https://umami.is
+- repository: https://github.com/umami-software/umami
+- categories: analytics, self-hosted
+- summary: Privacy-focused web analytics with a simple dashboard, MySQL or PostgreSQL storage and an API.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Unstructured
+- id: unstructured
+- website: https://unstructured.io
+- repository: https://github.com/Unstructured-IO/unstructured
+- categories: rag-tools, data-processing
+- summary: Python library that cleans and partitions documents into elements for retrieval pipelines.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Uptime Kuma
+- id: uptime-kuma
+- website: https://uptime.kuma.pet
+- repository: https://github.com/louislam/uptime-kuma
+- categories: monitoring, self-hosted
+- summary: Self-hosted uptime monitor with web, TCP and DNS checks, status pages and notification integrations.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## uv
+- id: uv
+- website: https://docs.astral.sh/uv
+- repository: https://github.com/astral-sh/uv
+- categories: package-management, developer-productivity
+- summary: Python package and project manager written in Rust with lockfiles, virtualenvs and managed interpreters.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Valkey
+- id: valkey
+- website: https://valkey.io
+- repository: https://github.com/valkey-io/valkey
+- categories: databases, self-hosted
+- summary: In-memory key-value store forked from Redis after its 2024 licence change, maintained under a Linux Foundation project.
+- pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Vaultwarden
+- id: vaultwarden
+- website: https://github.com/dani-garcia/vaultwarden
+- repository: https://github.com/dani-garcia/vaultwarden
+- categories: password-managers, self-hosted
+- summary: Lightweight Rust server compatible with Bitwarden clients, for self-hosting a password vault.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Vaulty
+- id: vaulty
+- website: https://github.com/Zer-0ne/vaulty
+- repository: https://github.com/Zer-0ne/vaulty
+- categories: password-managers, privacy-security
+- summary: Local-first Bitwarden-compatible password manager written in Rust: CLI and native desktop GUI over one encrypted vault file, Bitwarden JSON import/export and sync with Bitwarden/Vaultwarden servers.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## VeraCrypt
+- id: veracrypt
+- website: https://veracrypt.fr
+- repository: https://github.com/veracrypt/VeraCrypt
+- categories: encryption, desktop-apps
+- summary: Disk and container encryption software derived from TrueCrypt, with hidden-volume support.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Vikunja
+- id: vikunja
+- website: https://vikunja.io
+- repository: https://github.com/go-vikunja/vikunja
+- categories: project-management, self-hosted
+- summary: Self-hosted to-do and project manager with lists, kanban boards, reminders and CalDAV sync.
+- pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## Visual Studio Code
+- id: visual-studio-code
+- website: https://code.visualstudio.com
+- repository: https://github.com/microsoft/vscode
+- categories: code-editors, ides
+- summary: Extensible source-code editor built on Electron; the core source is MIT-licensed, official builds add telemetry and proprietary extensions.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## VitePress
+- id: vitepress
+- website: https://vitepress.dev
+- repository: https://github.com/vuejs/vitepress
+- categories: documentation, developer-productivity
+- summary: Vue-powered static site generator for documentation with a default theme and local search.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Vitest
+- id: vitest
+- website: https://vitest.dev
+- repository: https://github.com/vitest-dev/vitest
+- categories: testing, developer-tools
+- summary: Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## vLLM
+- id: vllm
+- website: https://vllm.ai
+- repository: https://github.com/vllm-project/vllm
+- categories: llm-infrastructure, self-hosted
+- summary: High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible API.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## VSCodium
+- id: vscodium
+- website: https://vscodium.com
+- repository: https://github.com/VSCodium/vscodium
+- categories: code-editors, privacy-utilities
+- summary: Community-built binaries of VS Code with telemetry disabled and the Microsoft-branded services removed.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Watchtower
+- id: watchtower
+- website: https://containrrr.dev/watchtower
+- repository: https://github.com/containrrr/watchtower
+- categories: containers, self-hosted
+- summary: Background process that watches Docker images and restarts containers when a new image is published.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Whisper
+- id: whisper
+- website: https://github.com/openai/whisper
+- repository: https://github.com/openai/whisper
+- categories: ai-audio, local-ai
+- summary: Speech recognition model and Python package that transcribes and translates audio locally.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## whisper.cpp
+- id: whisper-cpp
+- website: https://github.com/ggml-org/whisper.cpp
+- repository: https://github.com/ggml-org/whisper.cpp
+- categories: ai-audio, local-ai
+- summary: C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## WireMock
+- id: wiremock
+- website: https://wiremock.org
+- repository: https://github.com/wiremock/wiremock
+- categories: api-development, testing
+- summary: Mock server and API simulator for stubbing responses in tests and local development.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: verified as of 2026-12-28
+
+## Woodpecker CI
+- id: woodpecker-ci
+- website: https://woodpecker-ci.org
+- repository: https://github.com/woodpecker-ci/woodpecker
+- categories: ci-cd, self-hosted, devops
+- summary: Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
+- verification: verified as of 2026-12-28
+
+## WorldMoney Board
+- id: worldmoney-board
+- website: https://worldmoney.klcautomation.net
+- repository: none
+- categories: mcp-servers, ai-agents
+- summary: A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
+## Wormhole
+- id: wormhole
+- website: https://wormhole.app
+- repository: none
+- categories: file-sharing, secure-file-sharing
+- summary: End-to-end encrypted file sharing with links that expire after download or 24 hours.
+- pricing: free; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## yq
+- id: yq
+- website: https://mikefarah.gitbook.io/yq
+- repository: https://github.com/mikefarah/yq
+- categories: cli-tools, data-processing
+- summary: Command-line YAML, JSON and XML processor with jq-style syntax.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Zed
+- id: zed
+- website: https://zed.dev
+- repository: https://github.com/zed-industries/zed
+- categories: code-editors
+- summary: GPU-accelerated code editor with collaborative editing, built-in terminals and an extension system.
+- pricing: open_source; licence: unknown; open source: None; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
+
+## Zetrenoid
+- id: zetrenoid
+- website: https://zetrenoid.com
+- repository: none
+- categories: file-converters, data-processing
+- summary: Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert data without an account.
+- pricing: free; licence: unknown; open source: False; self-hosted: False; no signup: True; API: False; MCP: False
+- verification: maintainer_submitted as of 2026-12-31
+
+## ZXing
+- id: zxing
+- website: https://zxing.github.io/zxing
+- repository: https://github.com/zxing/zxing
+- categories: qr-codes, developer-tools
+- summary: Java barcode and QR code library with Android apps for generating and scanning.
+- pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: None; no signup: None; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-28
